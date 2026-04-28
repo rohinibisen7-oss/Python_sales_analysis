@@ -1,0 +1,1201 @@
+order_id,customer_id,order_date,ship_date,delivery_date,product,category,price,quantity,payment_method,payment_status,customer_age,customer_gender,city,state,discount,profit,returned,total_revenue,year,day_name,month_name
+1000,C0000,2024-08-02,2024-08-02,2024-02-13,Pen,Fashion,5241,1,Cash,Completed,30,Female,Bangalore,WB,100,1688,Yes,5241,2024.0,Friday,August
+1001,C0001,,,2024-03-05,Tablet,Fashion,5628,4,UPI,Pending,30,Male,Kolkata,WB,50,921,No,22512,,,
+1002,C0002,,,2024-02-02,Watch,Furniture,819,4,UPI,Failed,30,Male,Mumbai,TN,100,855,Yes,3276,,,
+1003,C0003,2024-02-01,2024-02-01,2024-01-05,Shoes,unknown,4605,2,Credit Card,Pending,39,others,Pune,MH,-56,302,Yes,9210,2024.0,Thursday,February
+1004,C0004,,,2024-02-16,T-shirt,Fashion,8716,3,Debit Card,Pending,30,Female,Bangalore,TN,-12,1549,Yes,26148,,,
+1005,C0005,,,2024-03-07,T-shirt,Home,1949,3,Debit Card,Completed,30,Male,Mumbai,TS,-12,1558,Yes,5847,,,
+1006,C0006,,,2024-02-29,Shoes,Electronics,11130,3,UPI,Pending,35,others,Hyderabad,TN,0,437,No,-32146,,,
+1007,C0007,,,2024-01-30,Tablet,Stationery,10283,1,Debit Card,Pending,30,Female,Bangalore,TN,100,614,Yes,10283,,,
+1008,C0008,2024-02-01,2024-02-01,2024-01-10,Backpack,Fashion,9720,4,Credit Card,Completed,30,Female,Delhi,DL,0,84,No,-26656,2024.0,Thursday,February
+1009,C0009,,,2024-01-20,Water Bottle,unknown,1635,4,UPI,Completed,21,Male,Unknown,MH,0,1024,No,6540,,,
+1010,C0010,2024-02-01,2024-02-01,2024-01-07,Water Bottle,Electronics,3893,2,Credit Card,Completed,46,Male,Chennai,MH,0,752,Yes,7786,2024.0,Thursday,February
+1011,C0011,,,2024-01-25,Headphones,Home,211,2,Cash,Completed,53,others,Mumbai,TN,0,319,Yes,422,,,
+1012,C0012,,,2024-02-08,Office Chair,Electronics,1066,2,Debit Card,Completed,30,others,Delhi,MH,-56,1798,Yes,2132,,,
+1013,C0013,,,2024-01-20,Desk Lamp,Electronics,928,1,Credit Card,Pending,30,others,Hyderabad,TS,0,1995,No,928,,,
+1014,C0014,,,2024-01-28,Pen,Stationery,5326,3,Credit Card,Pending,30,Male,Mumbai,WB,50,1930,No,15978,,,
+1015,C0015,2024-07-01,,2024-01-10,Headphones,Home,2077,4,Credit Card,Completed,30,others,Mumbai,WB,0,1136,Yes,8308,2024.0,Monday,July
+1016,C0016,2024-11-01,2024-11-01,2024-01-16,Office Chair,Home,441,3,Cash,Completed,52,others,Bangalore,KA,50,338,Yes,1323,2024.0,Friday,November
+1017,C0017,,,2024-03-03,T-shirt,Stationery,10520,2,Credit Card,Failed,58,Male,Delhi,TN,0,1101,Yes,21040,,,
+1018,C0018,2024-07-01,2024-07-01,2024-01-13,Desk Lamp,Fashion,3154,4,Cash,Completed,30,others,Chennai,TN,0,1647,Yes,12616,2024.0,Monday,July
+1019,C0019,,,2024-01-29,Headphones,Home,2781,4,Credit Card,Failed,39,Male,Hyderabad,WB,50,1620,No,11124,,,
+1020,C0020,2024-01-01,2024-01-01,2024-01-10,Pen,Home,8160,2,UPI,Pending,30,Male,Mumbai,KA,50,1842,No,16320,2024.0,Monday,January
+1021,C0021,2024-05-01,2024-05-01,2024-01-11,Notebook,Furniture,4538,3,UPI,Pending,32,others,Kolkata,KA,0,1931,No,13614,2024.0,Wednesday,May
+1022,C0022,2024-11-02,2024-11-02,2024-02-16,Laptop Stand,Fashion,913,3,UPI,Pending,49,Male,Hyderabad,KA,50,1973,Yes,2739,2024.0,Saturday,November
+1023,C0023,,,2024-02-06,Office Chair,Electronics,1728,3,Credit Card,Pending,30,others,Kolkata,DL,-12,1109,Yes,5184,,,
+1024,C0024,,,2024-01-20,T-shirt,Stationery,11556,2,Cash,Failed,45,others,Mumbai,TS,50,627,Yes,23112,,,
+1025,C0025,2024-11-02,,2024-02-14,Keyboard,unknown,11302,2,UPI,Failed,45,others,Hyderabad,WB,0,1101,No,22604,2024.0,Saturday,November
+1026,C0026,,,2024-02-19,Headphones,Stationery,1713,2,Credit Card,Pending,30,others,Hyderabad,WB,-12,1546,Yes,3426,,,
+1027,C0027,2024-08-02,2024-08-02,2024-02-12,Laptop Stand,Electronics,13746,1,UPI,Completed,30,others,Mumbai,MH,-12,682,No,13746,2024.0,Friday,August
+1028,C0028,,,2024-02-24,Shoes,Stationery,9524,3,Debit Card,Failed,30,Male,Unknown,DL,-12,1529,No,28572,,,
+1029,C0029,,,2024-02-03,Wireless Mouse,Furniture,13595,4,UPI,Failed,30,Female,Hyderabad,TN,0,1900,No,-11156,,,
+1030,C0030,,,2024-02-29,Headphones,Electronics,5282,2,Credit Card,Pending,30,Male,Delhi,WB,-12,1583,No,10564,,,
+1031,C0031,2024-08-02,2024-08-02,2024-02-14,Pen,Electronics,7330,1,Credit Card,Pending,30,Male,Bangalore,TS,-12,748,Yes,7330,2024.0,Friday,August
+1032,C0032,,,2024-02-23,Tablet,Furniture,14605,2,Cash,Pending,30,Female,Hyderabad,WB,0,1809,Yes,29210,,,
+1033,C0033,2024-02-02,2024-02-02,2024-02-07,Pen,unknown,13999,2,UPI,Pending,43,Male,Mumbai,TN,-12,1745,Yes,27998,2024.0,Friday,February
+1034,C0034,2024-06-01,2024-06-01,2024-01-14,Shoes,Furniture,3560,3,UPI,Completed,30,Female,Chennai,TS,-56,816,No,10680,2024.0,Saturday,June
+1035,C0035,2024-07-02,2024-07-02,2024-02-13,Tablet,Fashion,7827,2,Debit Card,Failed,30,others,Hyderabad,TN,0,1980,No,15654,2024.0,Tuesday,July
+1036,C0036,,,2024-02-20,Water Bottle,unknown,9389,3,Credit Card,Failed,30,others,Bangalore,WB,-56,513,Yes,28167,,,
+1037,C0037,,,2024-02-06,Water Bottle,Stationery,2861,3,Credit Card,Failed,30,Female,Delhi,KA,-12,1024,Yes,8583,,,
+1038,C0038,,,2024-01-25,Office Chair,unknown,13872,3,Credit Card,Pending,30,Male,Hyderabad,MH,0,913,Yes,-23920,,,
+1039,C0039,2024-07-01,2024-07-01,2024-01-10,Desk Lamp,Fashion,2009,4,Credit Card,Pending,56,Female,Bangalore,MH,0,387,No,8036,2024.0,Monday,July
+1040,C0040,2024-09-02,,2024-02-14,T-shirt,unknown,8205,1,UPI,Completed,42,Male,Bangalore,TN,0,200,Yes,8205,2024.0,Monday,September
+1041,C0041,,,2024-02-05,Pen,Furniture,13972,3,Cash,Failed,30,others,Kolkata,TS,50,395,No,-23620,,,
+1042,C0042,,,2024-02-23,Office Chair,Furniture,11885,1,Cash,Failed,30,Male,Hyderabad,WB,-56,946,Yes,11885,,,
+1043,C0043,,,2024-02-24,Headphones,Electronics,4598,1,Credit Card,Pending,30,Female,Kolkata,TS,100,1064,Yes,4598,,,
+1044,C0044,2024-09-01,,2024-01-14,Shoes,Stationery,9924,4,Credit Card,Pending,30,others,Bangalore,TN,0,1204,Yes,-25840,2024.0,Sunday,September
+1045,C0045,,,2024-01-24,Backpack,unknown,12233,4,Credit Card,Pending,30,others,Mumbai,DL,0,1698,Yes,-16604,,,
+1046,C0046,2024-08-01,2024-08-01,2024-01-15,Shoes,Electronics,8495,3,Debit Card,Pending,30,others,Delhi,KA,0,148,No,25485,2024.0,Thursday,August
+1047,C0047,,,2024-01-29,Keyboard,Home,14257,2,Cash,Completed,30,others,Chennai,TS,0,1779,Yes,28514,,,
+1048,C0048,,,2024-03-03,Tablet,Electronics,14042,4,UPI,Failed,30,Female,Delhi,KA,0,1024,Yes,-9368,,,
+1049,C0049,2024-04-01,2024-04-01,2024-01-11,Office Chair,Furniture,4961,4,Credit Card,Pending,30,Female,Pune,TN,0,1024,Yes,19844,2024.0,Monday,April
+1050,C0050,2024-07-01,,2024-01-12,Pen,Fashion,4785,1,UPI,Completed,30,Female,Unknown,WB,50,1004,No,4785,2024.0,Monday,July
+1051,C0051,,,2024-02-28,Notebook,Furniture,8804,2,UPI,Completed,30,Female,Hyderabad,DL,0,1356,Yes,17608,,,
+1052,C0052,,,2024-02-04,T-shirt,Home,4943,1,Cash,Completed,30,Male,Delhi,WB,-12,928,Yes,4943,,,
+1053,C0053,2024-02-02,2024-02-02,2024-02-08,Notebook,Electronics,8046,4,Debit Card,Completed,36,Male,Unknown,KA,50,1589,Yes,32184,2024.0,Friday,February
+1054,C0054,2024-04-02,2024-04-02,2024-02-07,Tablet,unknown,7389,4,UPI,Pending,30,Female,Chennai,DL,100,526,No,29556,2024.0,Tuesday,April
+1055,C0055,,,2024-02-20,Headphones,Home,14106,1,Credit Card,Failed,41,others,Chennai,WB,-56,1422,Yes,14106,,,
+1056,C0056,,,2024-02-26,Wireless Mouse,Furniture,656,3,Debit Card,Pending,50,Female,Delhi,TS,-56,1189,No,1968,,,
+1057,C0057,,,2024-01-26,Wireless Mouse,Electronics,3377,3,Cash,Failed,30,Male,Chennai,MH,0,1866,No,10131,,,
+1058,C0058,2024-11-02,2024-11-02,2024-02-17,Watch,Electronics,5492,4,Debit Card,Pending,41,Male,Chennai,TN,100,675,Yes,21968,2024.0,Saturday,November
+1059,C0059,2024-01-02,2024-01-02,2024-02-07,Desk Lamp,Home,7856,3,Debit Card,Completed,59,others,Pune,MH,-12,1459,No,23568,2024.0,Tuesday,January
+1060,C0060,,,2024-01-29,Desk Lamp,Stationery,7610,3,Cash,Completed,56,others,Bangalore,TN,-56,1550,Yes,22830,,,
+1061,C0061,2024-11-02,2024-11-02,2024-02-17,Office Chair,unknown,6036,2,Credit Card,Pending,42,others,Chennai,WB,-56,457,Yes,12072,2024.0,Saturday,November
+1062,C0062,,,2024-01-17,T-shirt,Home,12373,1,Cash,Failed,37,Female,Kolkata,DL,-12,370,No,12373,,,
+1063,C0063,2024-08-01,2024-08-01,2024-01-15,Shoes,unknown,6052,3,Credit Card,Completed,32,Male,Chennai,KA,0,1165,No,18156,2024.0,Thursday,August
+1064,C0064,2024-03-02,,2024-02-09,Keyboard,Home,11978,2,Debit Card,Pending,30,Male,Hyderabad,TS,0,363,Yes,23956,2024.0,Saturday,March
+1065,C0065,,,2024-03-02,Notebook,Fashion,9957,2,UPI,Pending,30,Male,Pune,TN,0,1856,Yes,19914,,,
+1066,C0066,,,2024-03-02,Water Bottle,Electronics,10902,1,Cash,Failed,25,Male,Kolkata,WB,-12,1126,No,10902,,,
+1067,C0067,,,2024-03-06,Headphones,unknown,4919,1,Debit Card,Completed,30,Male,Bangalore,TS,100,1024,Yes,4919,,,
+1068,C0068,,,2024-02-27,Pen,unknown,7016,4,Cash,Failed,30,others,Unknown,WB,0,318,No,28064,,,
+1069,C0069,,,2024-02-25,Laptop Stand,Furniture,4802,4,Cash,Failed,30,others,Chennai,DL,0,1677,No,19208,,,
+1070,C0070,,,2024-03-04,Water Bottle,Electronics,8982,2,Debit Card,Pending,30,Male,Chennai,KA,-12,1200,No,17964,,,
+1071,C0071,2024-09-01,2024-09-01,2024-01-12,Tablet,unknown,1131,2,Debit Card,Failed,30,others,Pune,KA,100,1824,Yes,2262,2024.0,Sunday,September
+1072,C0072,2024-03-02,,2024-02-07,Desk Lamp,Fashion,12825,1,Credit Card,Failed,30,Male,Kolkata,WB,50,1345,Yes,12825,2024.0,Saturday,March
+1073,C0073,2024-08-02,2024-08-02,2024-02-17,Office Chair,Fashion,7054,3,UPI,Pending,30,Female,Mumbai,TN,100,1024,No,21162,2024.0,Friday,August
+1074,C0074,2024-12-01,2024-12-01,2024-01-18,Backpack,Electronics,13334,2,Credit Card,Failed,46,others,Unknown,DL,100,1293,No,26668,2024.0,Sunday,December
+1075,C0075,2024-05-01,2024-05-01,2024-01-10,T-shirt,Home,2191,2,Cash,Failed,22,Female,Bangalore,DL,-12,1277,Yes,4382,2024.0,Wednesday,May
+1076,C0076,,,2024-01-21,Tablet,Furniture,2529,1,Cash,Pending,30,others,Unknown,TN,100,1685,No,2529,,,
+1077,C0077,2024-02-02,2024-02-02,2024-02-10,Desk Lamp,Electronics,10312,2,UPI,Failed,27,others,Kolkata,MH,50,1831,No,20624,2024.0,Friday,February
+1078,C0078,2024-05-01,2024-05-01,2024-01-12,Notebook,unknown,7440,2,Cash,Failed,30,Female,Chennai,TN,0,491,Yes,14880,2024.0,Wednesday,May
+1079,C0079,2024-01-02,2024-01-02,2024-02-08,Keyboard,Furniture,4661,4,UPI,Failed,30,Male,Bangalore,TN,100,385,Yes,18644,2024.0,Tuesday,January
+1080,C0080,,,2024-02-28,Wireless Mouse,unknown,9137,4,Cash,Pending,44,Male,Chennai,TS,-12,901,Yes,-28988,,,
+1081,C0081,,,2024-01-30,Laptop Stand,Fashion,2477,1,UPI,Pending,30,Female,Pune,MH,100,1006,No,2477,,,
+1082,C0082,,,2024-02-29,Tablet,unknown,5437,3,Credit Card,Pending,30,Male,Bangalore,TN,50,1490,No,16311,,,
+1083,C0083,2024-09-02,2024-09-02,2024-02-15,Wireless Mouse,Furniture,7773,1,UPI,Pending,30,others,Unknown,MH,0,61,No,7773,2024.0,Monday,September
+1084,C0084,,,2024-02-05,Office Chair,Furniture,10788,2,Credit Card,Completed,30,others,Mumbai,DL,50,776,No,21576,,,
+1085,C0085,,,2024-01-25,Office Chair,Fashion,9867,2,Credit Card,Pending,30,others,Delhi,KA,-56,164,Yes,19734,,,
+1086,C0086,2024-10-02,2024-10-02,2024-02-18,Notebook,unknown,875,1,Debit Card,Failed,30,Male,Unknown,DL,-12,462,No,875,2024.0,Wednesday,October
+1087,C0087,,,2024-03-03,Watch,Stationery,7214,1,Cash,Failed,53,Male,Delhi,MH,0,1467,Yes,7214,,,
+1088,C0088,2024-06-02,2024-06-02,2024-02-11,Backpack,Furniture,1172,4,Debit Card,Pending,30,Male,Bangalore,TS,-12,1027,Yes,4688,2024.0,Sunday,June
+1089,C0089,,,2024-02-27,Headphones,Home,12093,1,UPI,Completed,30,Male,Bangalore,TS,-56,328,No,12093,,,
+1090,C0090,,,2024-01-30,Keyboard,Fashion,5967,1,Credit Card,Completed,30,Male,Bangalore,MH,0,1953,Yes,5967,,,
+1091,C0091,,,2024-02-02,Wireless Mouse,Fashion,748,3,Cash,Failed,30,Male,Unknown,TS,0,1024,Yes,2244,,,
+1092,C0092,2024-12-01,,2024-01-15,Wireless Mouse,Home,8132,4,Cash,Failed,30,others,Hyderabad,DL,50,504,No,32528,2024.0,Sunday,December
+1093,C0093,,,2024-02-04,Keyboard,Home,4996,2,UPI,Completed,33,others,Bangalore,KA,0,1024,Yes,9992,,,
+1094,C0094,,,2024-02-27,Keyboard,Home,4541,1,UPI,Failed,30,Male,Mumbai,MH,0,1557,Yes,4541,,,
+1095,C0095,,,2024-02-27,Headphones,Furniture,1112,1,Credit Card,Pending,30,others,Hyderabad,TS,-56,1259,Yes,1112,,,
+1096,C0096,2024-08-02,2024-08-02,2024-02-13,Backpack,Furniture,9398,3,Debit Card,Pending,40,others,Hyderabad,KA,50,782,Yes,28194,2024.0,Friday,August
+1097,C0097,2024-12-02,,2024-02-18,Backpack,Furniture,4896,4,Debit Card,Completed,30,Male,Bangalore,TS,0,1147,No,19584,2024.0,Monday,December
+1098,C0098,,,2024-03-05,Water Bottle,Stationery,11543,3,Credit Card,Pending,30,Female,Unknown,KA,-12,1241,No,-30907,,,
+1099,C0099,2024-11-02,2024-11-02,2024-02-15,Backpack,Home,6988,2,Credit Card,Pending,30,others,Delhi,WB,0,1590,No,13976,2024.0,Saturday,November
+1100,C0100,,,2024-02-03,Backpack,Fashion,11961,4,Debit Card,Completed,30,Male,Mumbai,TN,-56,1415,No,-17692,,,
+1101,C0101,,,2024-02-24,Pen,unknown,1374,4,Cash,Pending,30,others,Hyderabad,WB,50,1143,Yes,5496,,,
+1102,C0102,,,2024-03-07,Watch,Furniture,6638,4,Debit Card,Pending,56,others,Unknown,MH,0,140,Yes,26552,,,
+1103,C0103,2024-10-01,2024-10-01,2024-01-16,Keyboard,Stationery,12376,2,Credit Card,Pending,30,others,Chennai,WB,-12,222,Yes,24752,2024.0,Tuesday,October
+1104,C0104,,,2024-01-20,Shoes,Home,3759,2,UPI,Failed,30,Male,Kolkata,DL,-56,1024,No,7518,,,
+1105,C0105,,,2024-01-31,Backpack,Home,10200,1,Cash,Pending,30,Female,Chennai,KA,-12,1024,Yes,10200,,,
+1106,C0106,,,2024-01-17,Shoes,Stationery,1264,4,Cash,Completed,30,Female,Hyderabad,DL,50,873,No,5056,,,
+1107,C0107,2024-02-02,2024-02-02,2024-02-10,Pen,Fashion,183,2,Cash,Failed,30,Male,Delhi,MH,50,222,No,366,2024.0,Friday,February
+1108,C0108,,,2024-02-23,Notebook,unknown,12540,4,Debit Card,Pending,30,Male,Chennai,TN,-12,1749,Yes,-15376,,,
+1109,C0109,2024-04-02,2024-04-02,2024-02-12,Water Bottle,Furniture,11754,2,Credit Card,Pending,30,Male,Pune,DL,0,1378,No,23508,2024.0,Tuesday,April
+1110,C0110,,,2024-01-19,Wireless Mouse,Electronics,9638,2,Debit Card,Pending,30,Female,Kolkata,KA,0,705,No,19276,,,
+1111,C0111,,,2024-01-28,Tablet,Stationery,13373,2,UPI,Failed,49,others,Chennai,WB,0,833,No,26746,,,
+1112,C0112,2024-08-01,2024-08-01,2024-01-15,Headphones,unknown,7625,4,UPI,Pending,30,Female,Unknown,KA,50,1195,Yes,30500,2024.0,Thursday,August
+1113,C0113,,,2024-02-02,Shoes,Furniture,7533,2,Cash,Pending,30,Male,Unknown,TS,0,781,No,15066,,,
+1114,C0114,2024-06-02,2024-06-02,2024-02-12,Office Chair,Furniture,3825,3,Debit Card,Pending,30,others,Delhi,MH,0,1274,No,11475,2024.0,Sunday,June
+1115,C0115,2024-02-02,2024-02-02,2024-02-08,Water Bottle,Fashion,10750,4,Cash,Failed,30,others,Hyderabad,KA,-56,958,Yes,-22536,2024.0,Friday,February
+1116,C0116,,,2024-02-24,T-shirt,Electronics,12727,2,Debit Card,Pending,22,Female,Chennai,DL,0,1888,No,25454,,,
+1117,C0117,,,2024-01-30,Office Chair,Stationery,2921,2,Credit Card,Pending,30,Male,Delhi,TN,0,1024,Yes,5842,,,
+1118,C0118,,,2024-02-27,Desk Lamp,Home,2243,4,Credit Card,Pending,28,others,Kolkata,TS,0,902,No,8972,,,
+1119,C0119,,,2024-01-31,Notebook,Home,3975,3,Debit Card,Failed,30,Female,Bangalore,WB,-12,738,No,11925,,,
+1120,C0120,,,2024-01-17,T-shirt,Furniture,10394,3,Credit Card,Pending,18,others,Bangalore,TN,-12,454,No,31182,,,
+1121,C0121,,,2024-02-25,Office Chair,Electronics,2050,1,Debit Card,Failed,48,Female,Delhi,MH,-12,1718,Yes,2050,,,
+1122,C0122,2024-07-02,2024-07-02,2024-02-16,Shoes,Electronics,7240,1,Debit Card,Failed,54,Female,Unknown,WB,0,763,Yes,7240,2024.0,Tuesday,July
+1123,C0123,2024-10-01,2024-10-01,2024-01-15,Notebook,Home,7295,1,Debit Card,Failed,30,others,Delhi,MH,-12,100,No,7295,2024.0,Tuesday,October
+1124,C0124,,,2024-02-20,T-shirt,unknown,5615,1,Credit Card,Failed,30,Female,Mumbai,TN,100,1873,Yes,5615,,,
+1125,C0125,2024-03-02,,2024-02-09,Wireless Mouse,Stationery,299,2,Credit Card,Pending,30,others,Hyderabad,WB,50,1964,Yes,598,2024.0,Saturday,March
+1126,C0126,,,2024-02-25,Headphones,Electronics,8630,2,UPI,Completed,30,Female,Pune,MH,-12,812,Yes,17260,,,
+1127,C0127,,,2024-03-04,T-shirt,Furniture,7046,2,UPI,Failed,30,others,Bangalore,DL,-56,124,No,14092,,,
+1128,C0128,,,2024-02-28,Pen,Electronics,6931,2,Debit Card,Completed,30,others,Mumbai,TS,0,1923,Yes,13862,,,
+1129,C0129,,,2024-02-06,Headphones,Electronics,10724,3,UPI,Failed,30,Male,Chennai,TN,-12,1024,No,32172,,,
+1130,C0130,,,2024-02-24,Laptop Stand,Electronics,9600,4,UPI,Failed,30,others,Delhi,WB,-56,808,No,-27136,,,
+1131,C0131,2024-11-02,,2024-02-16,Office Chair,unknown,2230,1,UPI,Pending,30,others,Hyderabad,TN,50,187,Yes,2230,2024.0,Saturday,November
+1132,C0132,,,2024-02-29,Office Chair,unknown,2882,4,Credit Card,Pending,30,others,Unknown,DL,0,1033,No,11528,,,
+1133,C0133,2024-05-01,2024-05-01,2024-01-13,T-shirt,unknown,5619,1,UPI,Failed,30,Female,Bangalore,DL,0,1956,No,5619,2024.0,Wednesday,May
+1134,C0134,,,2024-02-21,Headphones,Fashion,11687,4,Debit Card,Completed,25,Female,Kolkata,TN,50,949,No,-18788,,,
+1135,C0135,2024-09-02,2024-09-02,2024-02-14,Headphones,Fashion,1937,3,Cash,Pending,30,others,Hyderabad,KA,0,142,Yes,5811,2024.0,Monday,September
+1136,C0136,2024-01-02,2024-01-02,2024-02-09,Notebook,Furniture,6827,3,Cash,Failed,30,Female,Mumbai,WB,-56,1862,Yes,20481,2024.0,Tuesday,January
+1137,C0137,2024-05-01,2024-05-01,2024-01-12,Notebook,Fashion,4827,1,Debit Card,Completed,30,Female,Delhi,TS,-12,1478,Yes,4827,2024.0,Wednesday,May
+1138,C0138,2024-06-01,2024-06-01,2024-01-13,Watch,Furniture,6426,4,Credit Card,Pending,43,Female,Hyderabad,DL,50,1119,No,25704,2024.0,Saturday,June
+1139,C0139,2024-03-02,2024-03-02,2024-02-07,Watch,Home,14174,3,UPI,Pending,30,others,Delhi,WB,-12,843,Yes,-23014,2024.0,Saturday,March
+1140,C0140,,,2024-03-02,Keyboard,unknown,10503,3,Credit Card,Pending,30,Female,Mumbai,KA,-12,156,No,31509,,,
+1141,C0141,,,2024-02-20,Notebook,Fashion,13387,4,Cash,Completed,18,Female,Unknown,KA,0,57,Yes,-11988,,,
+1142,C0142,,,2024-02-27,Notebook,Furniture,5861,3,Debit Card,Failed,30,Female,Bangalore,MH,0,575,No,17583,,,
+1143,C0143,,,2024-02-01,Wireless Mouse,Electronics,414,2,Credit Card,Failed,30,others,Hyderabad,KA,0,748,No,828,,,
+1144,C0144,,,2024-03-03,Wireless Mouse,Home,1696,3,Debit Card,Pending,30,Female,Pune,DL,50,1579,Yes,5088,,,
+1145,C0145,2024-07-02,2024-07-02,2024-02-14,Wireless Mouse,unknown,3136,4,Debit Card,Pending,42,Male,Hyderabad,TN,0,1704,No,12544,2024.0,Tuesday,July
+1146,C0146,2024-06-02,2024-06-02,2024-02-10,Headphones,Stationery,1346,3,UPI,Pending,30,Female,Hyderabad,TS,-12,1547,Yes,4038,2024.0,Sunday,June
+1147,C0147,,,2024-02-16,Notebook,Home,3646,4,Cash,Completed,30,others,Kolkata,WB,-56,1653,Yes,14584,,,
+1148,C0148,2024-10-01,2024-10-01,2024-01-15,Water Bottle,Fashion,10398,2,Cash,Pending,53,others,Delhi,TN,100,160,No,20796,2024.0,Tuesday,October
+1149,C0149,,,2024-01-26,Office Chair,Stationery,6941,3,Cash,Pending,59,Female,Mumbai,DL,0,474,Yes,20823,,,
+1150,C0150,2024-06-02,2024-06-02,2024-02-13,Watch,Fashion,5451,4,Debit Card,Completed,30,others,Mumbai,TS,-12,1516,Yes,21804,2024.0,Sunday,June
+1151,C0151,,,2024-03-05,Headphones,Electronics,14327,1,Debit Card,Pending,30,Male,Mumbai,DL,-56,1510,No,14327,,,
+1152,C0152,,,2024-01-28,Desk Lamp,Home,11663,3,Cash,Failed,47,Female,Delhi,WB,0,1680,Yes,-30547,,,
+1153,C0153,,,2024-01-29,T-shirt,Home,13096,3,Cash,Pending,48,others,Hyderabad,TN,-12,1113,No,-26248,,,
+1154,C0154,2024-06-02,,2024-02-12,Shoes,Stationery,8709,4,Cash,Pending,30,Male,Chennai,KA,0,53,Yes,-30700,2024.0,Sunday,June
+1155,C0155,,,2024-01-19,Pen,Furniture,13967,4,Credit Card,Pending,30,Female,Hyderabad,TS,0,996,Yes,-9668,,,
+1156,C0156,,,2024-03-03,Keyboard,Furniture,13753,2,Credit Card,Pending,30,Female,Hyderabad,TS,100,375,Yes,27506,,,
+1157,C0157,,,2024-02-02,T-shirt,Home,10052,4,UPI,Completed,30,others,Mumbai,KA,-12,581,No,-25328,,,
+1158,C0158,,,2024-02-23,Notebook,Electronics,6283,2,Credit Card,Pending,30,Female,Unknown,KA,0,1878,No,12566,,,
+1159,C0159,2024-11-01,2024-11-01,2024-01-19,Water Bottle,Furniture,7038,3,UPI,Completed,30,Female,Mumbai,TS,0,1746,Yes,21114,2024.0,Friday,November
+1160,C0160,2024-06-01,2024-06-01,2024-01-11,Backpack,Home,310,3,Debit Card,Pending,27,Female,Delhi,MH,-12,221,No,930,2024.0,Saturday,June
+1161,C0161,2024-02-01,2024-02-01,2024-01-06,Pen,Fashion,1669,1,Credit Card,Failed,54,Female,Hyderabad,DL,50,378,No,1669,2024.0,Thursday,February
+1162,C0162,,,2024-01-22,Laptop Stand,Furniture,11200,4,Credit Card,Pending,30,others,Pune,MH,-56,1492,Yes,-20736,,,
+1163,C0163,,,2024-02-04,Tablet,Stationery,1654,2,UPI,Pending,31,Female,Mumbai,MH,0,1958,Yes,3308,,,
+1164,C0164,,,2024-03-01,Desk Lamp,Stationery,2685,3,UPI,Completed,30,Male,Kolkata,MH,-56,562,Yes,8055,,,
+1165,C0165,2024-09-02,2024-09-02,2024-02-16,Wireless Mouse,Home,6001,1,Credit Card,Completed,25,others,Bangalore,TS,50,1852,Yes,6001,2024.0,Monday,September
+1166,C0166,2024-10-02,,2024-02-16,Pen,Home,6991,3,Credit Card,Completed,30,Male,Hyderabad,TS,-12,1238,Yes,20973,2024.0,Wednesday,October
+1167,C0167,2024-05-01,2024-05-01,2024-01-12,Office Chair,unknown,127,2,UPI,Completed,30,Female,Chennai,TS,50,650,No,254,2024.0,Wednesday,May
+1168,C0168,,,2024-02-18,Pen,Home,10691,4,Credit Card,Pending,25,Female,Mumbai,MH,-12,1368,No,-22772,,,
+1169,C0169,2024-09-02,2024-09-02,2024-02-15,Headphones,Stationery,7854,2,Credit Card,Completed,30,others,Hyderabad,TS,50,1096,Yes,15708,2024.0,Monday,September
+1170,C0170,,,2024-01-18,Notebook,Electronics,2242,1,Cash,Completed,19,Male,Chennai,DL,-12,870,No,2242,,,
+1171,C0171,2024-09-02,,2024-02-16,Tablet,Home,8439,2,UPI,Completed,30,Male,Mumbai,TS,50,440,Yes,16878,2024.0,Monday,September
+1172,C0172,,,2024-02-27,Office Chair,Home,5792,1,Cash,Completed,50,Male,Hyderabad,TS,-12,527,No,5792,,,
+1173,C0173,2024-08-02,2024-08-02,2024-02-16,Tablet,Home,2254,2,Credit Card,Failed,50,Male,Mumbai,KA,100,1070,No,4508,2024.0,Friday,August
+1174,C0174,2024-06-02,2024-06-02,2024-02-11,Office Chair,Stationery,5423,4,Credit Card,Pending,39,others,Pune,KA,50,1907,No,21692,2024.0,Sunday,June
+1175,C0175,2024-10-01,2024-10-01,2024-01-15,Desk Lamp,Stationery,1915,1,Debit Card,Completed,30,others,Mumbai,WB,0,1982,Yes,1915,2024.0,Tuesday,October
+1176,C0176,,,2024-02-08,Office Chair,Electronics,14238,4,Cash,Completed,32,Female,Kolkata,TN,100,1230,No,-8584,,,
+1177,C0177,2024-08-01,2024-08-01,2024-01-15,T-shirt,Electronics,14432,4,Cash,Completed,30,Female,Pune,WB,50,1758,Yes,-7808,2024.0,Thursday,August
+1178,C0178,2024-02-01,2024-02-01,2024-01-09,Wireless Mouse,unknown,6948,4,Cash,Pending,30,others,Unknown,WB,100,843,Yes,27792,2024.0,Thursday,February
+1179,C0179,2024-12-02,2024-12-02,2024-02-21,Headphones,Furniture,5829,3,Cash,Failed,30,Male,Pune,MH,0,921,Yes,17487,2024.0,Monday,December
+1180,C0180,2024-07-02,2024-07-02,2024-02-12,Wireless Mouse,Furniture,10591,3,Credit Card,Failed,30,others,Unknown,KA,0,267,No,31773,2024.0,Tuesday,July
+1181,C0181,,,2024-01-18,Office Chair,unknown,1034,1,Credit Card,Completed,57,Male,Mumbai,MH,0,877,No,1034,,,
+1182,C0182,2024-12-02,2024-12-02,2024-02-19,Keyboard,Fashion,6009,3,UPI,Failed,30,Male,Pune,TN,0,1058,Yes,18027,2024.0,Monday,December
+1183,C0183,,,2024-02-03,Water Bottle,unknown,6074,2,Debit Card,Completed,30,Female,Chennai,KA,-56,1024,Yes,12148,,,
+1184,C0184,,,2024-01-19,Watch,Stationery,13768,1,Debit Card,Failed,30,Male,Delhi,MH,0,1478,No,13768,,,
+1185,C0185,,,2024-02-02,Shoes,Stationery,9447,3,Cash,Completed,18,Male,Kolkata,MH,0,1904,Yes,28341,,,
+1186,C0186,,,2024-03-01,Desk Lamp,Stationery,5081,3,UPI,Pending,38,others,Unknown,DL,-12,1504,No,15243,,,
+1187,C0187,2024-09-01,,2024-01-12,Notebook,Home,8443,4,UPI,Completed,30,others,Hyderabad,WB,0,986,No,-31764,2024.0,Sunday,September
+1188,C0188,2024-04-02,2024-04-02,2024-02-12,Keyboard,Stationery,586,2,UPI,Completed,28,Female,Pune,KA,0,1879,Yes,1172,2024.0,Tuesday,April
+1189,C0189,2024-02-01,2024-02-01,2024-01-08,Desk Lamp,unknown,8716,2,Debit Card,Pending,44,Male,Hyderabad,DL,50,1602,No,17432,2024.0,Thursday,February
+1190,C0190,2024-12-02,,2024-02-20,Keyboard,Fashion,13100,3,Credit Card,Failed,30,others,Delhi,MH,-56,74,Yes,-26236,2024.0,Monday,December
+1191,C0191,2024-07-01,,2024-01-15,Wireless Mouse,unknown,6025,1,UPI,Failed,46,Female,Chennai,WB,0,112,No,6025,2024.0,Monday,July
+1192,C0192,2024-12-02,2024-12-02,2024-02-17,Backpack,Furniture,10445,2,Credit Card,Pending,30,Male,Unknown,MH,-56,1122,No,20890,2024.0,Monday,December
+1193,C0193,2024-07-01,,2024-01-13,T-shirt,Furniture,3482,1,Debit Card,Failed,30,Male,Kolkata,DL,-56,1703,Yes,3482,2024.0,Monday,July
+1194,C0194,,,2024-01-31,Wireless Mouse,Fashion,13721,1,Debit Card,Completed,24,Male,Mumbai,TN,50,1024,Yes,13721,,,
+1195,C0195,2024-01-01,2024-01-01,2024-01-06,Watch,unknown,8108,4,Credit Card,Pending,36,Female,Unknown,MH,-56,1391,Yes,32432,2024.0,Monday,January
+1196,C0196,2024-01-02,,2024-02-09,Tablet,Furniture,11618,1,UPI,Completed,30,others,Chennai,MH,100,335,Yes,11618,2024.0,Tuesday,January
+1197,C0197,,,2024-01-22,Notebook,Fashion,818,2,Debit Card,Completed,30,others,Delhi,MH,0,551,No,1636,,,
+1198,C0198,,,2024-02-01,Pen,unknown,11535,2,Credit Card,Failed,30,Female,Chennai,DL,-56,1970,Yes,23070,,,
+1199,C0199,2024-08-01,2024-08-01,2024-01-13,Office Chair,unknown,13137,2,Debit Card,Pending,30,others,Kolkata,WB,0,1951,Yes,26274,2024.0,Thursday,August
+1200,C0200,2024-03-02,2024-03-02,2024-02-09,Watch,Home,10065,2,Cash,Pending,24,Female,Mumbai,DL,100,1422,Yes,20130,2024.0,Saturday,March
+1201,C0201,2024-08-01,2024-08-01,2024-01-11,Pen,Stationery,11048,3,Cash,Pending,30,Female,Hyderabad,TS,-56,492,Yes,-32392,2024.0,Thursday,August
+1202,C0202,2024-08-01,2024-08-01,2024-01-12,Office Chair,Home,3360,1,UPI,Pending,20,Female,Delhi,TS,0,1124,Yes,3360,2024.0,Thursday,August
+1203,C0203,2024-02-02,2024-02-02,2024-02-08,Headphones,Stationery,8020,4,Cash,Failed,30,Female,Unknown,WB,50,1024,Yes,32080,2024.0,Friday,February
+1204,C0204,,,2024-01-20,Keyboard,Fashion,12225,4,Cash,Completed,30,Female,Pune,TS,-56,231,Yes,-16636,,,
+1205,C0205,,,2024-01-26,Laptop Stand,Fashion,6200,2,Debit Card,Failed,24,Female,Hyderabad,MH,100,1746,Yes,12400,,,
+1206,C0206,,,2024-01-28,Wireless Mouse,Home,3745,1,Cash,Failed,30,others,Unknown,WB,100,1621,No,3745,,,
+1207,C0207,,,2024-02-03,Watch,Stationery,10162,3,Debit Card,Failed,30,Female,Delhi,KA,50,1989,Yes,30486,,,
+1208,C0208,2024-11-01,2024-11-01,2024-01-16,Pen,Fashion,13044,3,UPI,Failed,30,Male,Mumbai,MH,-12,1605,No,-26404,2024.0,Friday,November
+1209,C0209,2024-05-01,2024-05-01,2024-01-08,Backpack,Electronics,13414,4,Debit Card,Failed,30,others,Kolkata,KA,-56,1573,Yes,-11880,2024.0,Wednesday,May
+1210,C0210,,,2024-03-05,T-shirt,Electronics,13641,1,Credit Card,Pending,30,Female,Kolkata,DL,0,1231,No,13641,,,
+1211,C0211,,,2024-03-01,Headphones,unknown,12195,3,UPI,Pending,30,others,Hyderabad,TN,0,575,Yes,-28951,,,
+1212,C0212,2024-09-01,,2024-01-17,Backpack,Electronics,1354,3,Cash,Completed,30,others,Delhi,DL,0,1831,Yes,4062,2024.0,Sunday,September
+1213,C0213,,,2024-01-30,Backpack,Electronics,6859,2,Credit Card,Completed,30,Male,Mumbai,WB,-56,1024,Yes,13718,,,
+1214,C0214,,,2024-02-22,T-shirt,Home,124,2,Debit Card,Pending,30,others,Delhi,WB,-12,1024,No,248,,,
+1215,C0215,,,2024-01-28,Backpack,unknown,8282,2,Credit Card,Failed,51,Female,Bangalore,TS,-56,1090,No,16564,,,
+1216,C0216,2024-06-02,2024-06-02,2024-02-10,Shoes,Electronics,12925,3,Credit Card,Pending,30,Female,Kolkata,TN,100,391,No,-26761,2024.0,Sunday,June
+1217,C0217,,,2024-01-26,Wireless Mouse,Fashion,695,3,UPI,Pending,57,Male,Kolkata,WB,50,1024,No,2085,,,
+1218,C0218,2024-03-02,2024-03-02,2024-02-06,Headphones,Fashion,8696,2,Cash,Failed,30,others,Unknown,TS,0,971,Yes,17392,2024.0,Saturday,March
+1219,C0219,,,2024-01-26,Desk Lamp,Stationery,3679,4,Debit Card,Pending,19,others,Bangalore,WB,50,1069,No,14716,,,
+1220,C0220,,,2024-02-28,Watch,unknown,2916,1,Cash,Failed,30,Male,Bangalore,TS,-12,1444,Yes,2916,,,
+1221,C0221,,,2024-02-02,Notebook,Fashion,3900,4,Debit Card,Failed,28,Female,Hyderabad,TS,0,1585,No,15600,,,
+1222,C0222,2024-05-02,2024-05-02,2024-02-10,Desk Lamp,unknown,11096,4,UPI,Failed,30,Female,Delhi,TS,0,1383,No,-21152,2024.0,Thursday,May
+1223,C0223,2024-03-02,2024-03-02,2024-02-12,Water Bottle,unknown,7529,1,Debit Card,Pending,30,others,Kolkata,WB,-12,800,Yes,7529,2024.0,Saturday,March
+1224,C0224,,,2024-01-27,Keyboard,Stationery,12162,2,Debit Card,Failed,30,Female,Kolkata,TN,50,1024,No,24324,,,
+1225,C0225,2024-09-01,2024-09-01,2024-01-14,Notebook,Furniture,1574,1,UPI,Failed,26,Male,Pune,WB,0,345,Yes,1574,2024.0,Sunday,September
+1226,C0226,,,2024-01-20,Laptop Stand,Stationery,110,3,Cash,Completed,30,Male,Chennai,MH,50,91,No,330,,,
+1227,C0227,,,2024-02-01,Headphones,Stationery,12468,2,Credit Card,Failed,30,others,Delhi,TN,-12,157,Yes,24936,,,
+1228,C0228,,,2024-02-19,Desk Lamp,Electronics,6717,3,Debit Card,Pending,30,others,Delhi,TS,0,1117,No,20151,,,
+1229,C0229,,,2024-03-04,Watch,Fashion,3054,1,Cash,Completed,30,Male,Mumbai,MH,100,1642,Yes,3054,,,
+1230,C0230,,,2024-03-01,Pen,Electronics,1391,4,UPI,Completed,30,Female,Mumbai,TS,50,388,No,5564,,,
+1231,C0231,2024-08-01,2024-08-01,2024-01-17,Pen,Home,11394,3,Cash,Pending,30,Female,Kolkata,WB,-12,423,Yes,-31354,2024.0,Thursday,August
+1232,C0232,,,2024-01-20,Shoes,Stationery,6659,1,Cash,Pending,30,Female,Delhi,DL,0,1024,No,6659,,,
+1233,C0233,,,2024-01-21,Shoes,Stationery,8730,1,Debit Card,Failed,43,Female,Pune,KA,-12,96,No,8730,,,
+1234,C0234,2024-01-02,2024-01-02,2024-02-05,Backpack,Stationery,12232,2,Credit Card,Completed,30,others,Delhi,WB,-56,1159,Yes,24464,2024.0,Tuesday,January
+1235,C0235,,,2024-03-07,Tablet,Fashion,7736,1,UPI,Completed,30,Female,Unknown,DL,-56,1024,No,7736,,,
+1236,C0236,,,2024-02-28,Laptop Stand,Fashion,6787,3,Debit Card,Pending,47,Female,Chennai,DL,0,421,No,20361,,,
+1237,C0237,2024-08-02,2024-08-02,2024-02-14,Desk Lamp,Furniture,1516,2,Debit Card,Completed,30,Male,Hyderabad,TS,0,1346,No,3032,2024.0,Friday,August
+1238,C0238,,,2024-01-21,Wireless Mouse,Fashion,2717,4,Cash,Pending,51,others,Delhi,WB,50,180,Yes,10868,,,
+1239,C0239,2024-06-02,2024-06-02,2024-02-12,Tablet,Furniture,4328,3,Credit Card,Pending,30,others,Bangalore,KA,0,1024,Yes,12984,2024.0,Sunday,June
+1240,C0240,,,2024-01-21,Office Chair,Stationery,5518,2,Cash,Completed,30,Female,Bangalore,KA,100,1470,No,11036,,,
+1241,C0241,,,2024-01-25,Tablet,Fashion,13787,4,Credit Card,Failed,30,Female,Kolkata,WB,100,360,Yes,-10388,,,
+1242,C0242,2024-04-02,,2024-02-09,Keyboard,Stationery,10703,3,UPI,Failed,30,Female,Bangalore,WB,0,1214,No,32109,2024.0,Tuesday,April
+1243,C0243,,,2024-01-25,Shoes,Stationery,7256,2,Credit Card,Failed,30,Female,Kolkata,DL,-56,1007,Yes,14512,,,
+1244,C0244,,,2024-02-25,Tablet,unknown,13085,1,Credit Card,Completed,30,Male,Mumbai,KA,100,1513,Yes,13085,,,
+1245,C0245,,,2024-02-18,Keyboard,Furniture,4411,2,Credit Card,Pending,42,others,Chennai,MH,50,1432,Yes,8822,,,
+1246,C0246,,,2024-01-23,Keyboard,Fashion,3810,3,Cash,Completed,30,others,Hyderabad,WB,0,425,No,11430,,,
+1247,C0247,,,2024-02-06,Pen,Stationery,195,2,Credit Card,Completed,54,Male,Pune,MH,-56,1024,Yes,390,,,
+1248,C0248,,,2024-02-01,Headphones,unknown,8223,3,Credit Card,Pending,30,others,Kolkata,TN,50,448,Yes,24669,,,
+1249,C0249,,,2024-02-24,Laptop Stand,Fashion,10476,2,Cash,Pending,54,Female,Mumbai,DL,0,1024,No,20952,,,
+1250,C0250,2024-06-02,2024-06-02,2024-02-14,Office Chair,Furniture,4855,3,Cash,Failed,30,Female,Delhi,TN,50,60,No,14565,2024.0,Sunday,June
+1251,C0251,,,2024-01-17,Keyboard,Electronics,7928,4,Credit Card,Completed,30,others,Hyderabad,TS,-12,1644,No,31712,,,
+1252,C0252,2024-08-01,2024-08-01,2024-01-15,Desk Lamp,Home,3614,2,Debit Card,Failed,30,Male,Mumbai,TN,50,1180,Yes,7228,2024.0,Thursday,August
+1253,C0253,2024-03-02,2024-03-02,2024-02-07,Shoes,Fashion,986,1,Debit Card,Failed,30,Female,Kolkata,DL,0,1961,Yes,986,2024.0,Saturday,March
+1254,C0254,2024-06-01,,2024-01-13,Laptop Stand,Stationery,8295,3,Debit Card,Completed,40,Male,Mumbai,DL,-12,738,No,24885,2024.0,Saturday,June
+1255,C0255,2024-09-01,,2024-01-17,Water Bottle,Furniture,1963,1,Cash,Completed,59,others,Kolkata,TS,0,468,Yes,1963,2024.0,Sunday,September
+1256,C0256,,,2024-02-23,Headphones,Stationery,14601,3,Credit Card,Completed,49,Male,Unknown,TS,0,1812,Yes,-21733,,,
+1257,C0257,2024-07-02,2024-07-02,2024-02-14,Watch,Fashion,10272,1,UPI,Failed,26,Male,Mumbai,TN,0,629,No,10272,2024.0,Tuesday,July
+1258,C0258,,,2024-01-18,Water Bottle,Furniture,1340,1,Debit Card,Completed,30,Male,Mumbai,DL,0,684,No,1340,,,
+1259,C0259,,,2024-01-31,Wireless Mouse,Home,1268,1,UPI,Failed,30,Female,Chennai,TS,100,1405,No,1268,,,
+1260,C0260,2024-11-02,2024-11-02,2024-02-14,Laptop Stand,Fashion,9660,3,Credit Card,Failed,30,others,Delhi,TN,-12,1033,No,28980,2024.0,Saturday,November
+1261,C0261,,,2024-03-07,Laptop Stand,unknown,4022,4,UPI,Completed,30,others,Kolkata,DL,0,963,Yes,16088,,,
+1262,C0262,2024-06-01,2024-06-01,2024-01-12,Shoes,Home,9953,1,Credit Card,Completed,30,others,Delhi,TN,0,1024,No,9953,2024.0,Saturday,June
+1263,C0263,2024-05-01,2024-05-01,2024-01-08,Pen,Stationery,5283,4,Credit Card,Failed,30,others,Pune,TN,0,367,Yes,21132,2024.0,Wednesday,May
+1264,C0264,,,2024-02-04,Water Bottle,Electronics,13684,4,Credit Card,Pending,30,others,Mumbai,KA,0,1939,No,-10800,,,
+1265,C0265,2024-09-02,2024-09-02,2024-02-18,Watch,Furniture,14110,1,Debit Card,Failed,30,Male,Unknown,KA,-12,1024,No,14110,2024.0,Monday,September
+1266,C0266,,,2024-02-01,T-shirt,Furniture,14738,3,UPI,Failed,30,Male,Unknown,WB,0,1024,No,-21322,,,
+1267,C0267,,,2024-01-22,Backpack,Home,9958,2,UPI,Pending,30,others,Mumbai,DL,-56,240,No,19916,,,
+1268,C0268,,,2024-02-03,Pen,Furniture,6200,1,UPI,Pending,30,Female,Delhi,TS,-12,584,No,6200,,,
+1269,C0269,2024-11-02,2024-11-02,2024-02-17,Office Chair,Electronics,11750,2,Cash,Failed,30,others,Kolkata,KA,0,131,No,23500,2024.0,Saturday,November
+1270,C0270,2024-05-02,,2024-02-13,Pen,Stationery,10254,4,UPI,Completed,56,Female,Bangalore,KA,-56,1024,Yes,-24520,2024.0,Thursday,May
+1271,C0271,2024-02-01,,2024-01-07,Pen,Electronics,1186,1,UPI,Completed,30,Male,Unknown,MH,0,409,No,1186,2024.0,Thursday,February
+1272,C0272,,,2024-02-07,Watch,Fashion,4593,4,UPI,Completed,52,Male,Pune,MH,0,1057,No,18372,,,
+1273,C0273,2024-06-01,2024-06-01,2024-01-12,T-shirt,Fashion,5402,4,Debit Card,Completed,30,others,Pune,TN,-12,1904,Yes,21608,2024.0,Saturday,June
+1274,C0274,,,2024-02-06,Watch,Fashion,5134,2,UPI,Failed,30,others,Delhi,TN,100,965,No,10268,,,
+1275,C0275,2024-01-02,2024-01-02,2024-02-08,Laptop Stand,Home,13068,4,Debit Card,Completed,30,Female,Hyderabad,DL,0,573,Yes,-13264,2024.0,Tuesday,January
+1276,C0276,,,2024-01-26,Tablet,Home,9127,1,Debit Card,Completed,30,Female,Unknown,DL,0,523,Yes,9127,,,
+1277,C0277,,,2024-03-02,Laptop Stand,Home,2403,2,Cash,Pending,30,Male,Delhi,TS,-56,765,No,4806,,,
+1278,C0278,2024-05-02,2024-05-02,2024-02-12,Keyboard,Home,5093,1,Debit Card,Failed,30,Male,Unknown,DL,-12,1080,Yes,5093,2024.0,Thursday,May
+1279,C0279,,,2024-02-03,Watch,unknown,7863,3,Cash,Completed,32,Female,Delhi,WB,-12,996,Yes,23589,,,
+1280,C0280,2024-11-01,2024-11-01,2024-01-16,Shoes,Electronics,11795,2,Credit Card,Pending,30,Female,Delhi,WB,50,1358,No,23590,2024.0,Friday,November
+1281,C0281,2024-04-01,,2024-01-09,Watch,Electronics,6590,1,Credit Card,Completed,30,Male,Kolkata,WB,50,1344,No,6590,2024.0,Monday,April
+1282,C0282,,,2024-03-02,Backpack,Stationery,1148,4,UPI,Failed,30,Male,Pune,TN,0,1203,Yes,4592,,,
+1283,C0283,,,2024-02-23,Tablet,Electronics,3143,3,Credit Card,Completed,30,Female,Unknown,TS,0,1780,No,9429,,,
+1284,C0284,,,2024-01-24,Notebook,Stationery,11753,4,Cash,Failed,30,others,Kolkata,TS,-12,70,No,-18524,,,
+1285,C0285,,,2024-02-21,Watch,Stationery,4229,2,Debit Card,Pending,36,Female,Delhi,DL,50,1526,Yes,8458,,,
+1286,C0286,2024-03-01,2024-03-01,2024-01-08,Headphones,Stationery,12907,4,Cash,Completed,30,Male,Unknown,DL,100,1600,Yes,-13908,2024.0,Friday,March
+1287,C0287,2024-03-02,2024-03-02,2024-02-08,Headphones,Home,10097,1,Debit Card,Pending,30,Male,Hyderabad,WB,-56,1024,Yes,10097,2024.0,Saturday,March
+1288,C0288,,,2024-01-31,Notebook,Home,2305,3,Debit Card,Completed,30,Female,Delhi,WB,-56,1133,Yes,6915,,,
+1289,C0289,,,2024-02-18,Notebook,Stationery,3726,1,Cash,Completed,30,others,Unknown,DL,-12,1024,Yes,3726,,,
+1290,C0290,,,2024-01-21,Laptop Stand,unknown,14373,3,Cash,Pending,30,Female,Chennai,TS,50,398,No,-22417,,,
+1291,C0291,,,2024-02-19,Office Chair,Home,4523,3,Debit Card,Failed,37,others,Hyderabad,MH,0,1631,Yes,13569,,,
+1292,C0292,,,2024-01-18,Backpack,Stationery,12207,4,Credit Card,Completed,30,others,Pune,MH,0,1813,Yes,-16708,,,
+1293,C0293,2024-09-01,2024-09-01,2024-01-13,Office Chair,Stationery,7149,3,Credit Card,Failed,30,Female,Chennai,WB,-56,1063,No,21447,2024.0,Sunday,September
+1294,C0294,,,2024-02-26,Desk Lamp,unknown,5513,4,Credit Card,Pending,30,others,Bangalore,TS,100,1137,Yes,22052,,,
+1295,C0295,,,2024-01-20,Headphones,Stationery,8515,2,Debit Card,Pending,30,others,Pune,TN,0,1439,Yes,17030,,,
+1296,C0296,,,2024-02-23,Pen,Electronics,5470,1,Credit Card,Failed,50,Male,Kolkata,MH,-12,151,No,5470,,,
+1297,C0297,2024-10-02,2024-10-02,2024-02-17,Pen,Electronics,13449,1,Credit Card,Pending,30,Female,Pune,WB,-56,637,No,13449,2024.0,Wednesday,October
+1298,C0298,,,2024-03-04,Headphones,Home,2770,2,Credit Card,Failed,30,others,Mumbai,DL,-12,291,Yes,5540,,,
+1299,C0299,,,2024-03-04,Water Bottle,Home,6418,1,Credit Card,Pending,30,others,Mumbai,TS,50,1999,No,6418,,,
+1300,C0300,2024-02-02,2024-02-02,2024-02-08,Pen,Home,7883,2,Credit Card,Completed,56,Female,Bangalore,KA,0,243,Yes,15766,2024.0,Friday,February
+1301,C0301,2024-07-02,2024-07-02,2024-02-13,Wireless Mouse,Electronics,1759,2,UPI,Pending,32,others,Unknown,DL,100,1043,Yes,3518,2024.0,Tuesday,July
+1302,C0302,2024-11-02,2024-11-02,2024-02-19,Wireless Mouse,unknown,13666,4,Debit Card,Pending,28,Male,Hyderabad,TN,-12,366,No,-10872,2024.0,Saturday,November
+1303,C0303,2024-03-01,2024-03-01,2024-01-08,Headphones,unknown,6967,1,Credit Card,Pending,30,others,Pune,TN,-56,272,Yes,6967,2024.0,Friday,March
+1304,C0304,2024-01-02,2024-01-02,2024-02-05,Desk Lamp,Fashion,8957,4,Cash,Completed,30,Female,Pune,TN,50,1763,Yes,-29708,2024.0,Tuesday,January
+1305,C0305,,,2024-02-04,Wireless Mouse,Electronics,13679,3,Credit Card,Pending,30,Male,Chennai,TN,100,508,Yes,-24499,,,
+1306,C0306,,,2024-01-25,Shoes,Furniture,71,2,Cash,Pending,20,Female,Chennai,TN,100,1200,No,142,,,
+1307,C0307,2024-10-02,2024-10-02,2024-02-16,Pen,Home,7229,3,Cash,Failed,29,Male,Kolkata,TS,-56,958,Yes,21687,2024.0,Wednesday,October
+1308,C0308,,,2024-01-30,Tablet,Furniture,10411,3,Debit Card,Pending,53,Female,Bangalore,KA,0,1024,Yes,31233,,,
+1309,C0309,,,2024-02-21,Notebook,Furniture,4840,4,Credit Card,Failed,35,others,Pune,WB,50,963,No,19360,,,
+1310,C0310,,,2024-01-27,Laptop Stand,unknown,8553,1,UPI,Failed,20,Male,Kolkata,WB,-56,973,No,8553,,,
+1311,C0311,2024-10-01,2024-10-01,2024-01-17,Headphones,Furniture,12782,1,Cash,Pending,30,Male,Chennai,WB,100,402,Yes,12782,2024.0,Tuesday,October
+1312,C0312,2024-07-01,,2024-01-14,T-shirt,unknown,208,2,UPI,Pending,30,others,Hyderabad,KA,100,453,Yes,416,2024.0,Monday,July
+1313,C0313,2024-06-02,2024-06-02,2024-02-13,Headphones,unknown,1005,4,Debit Card,Failed,30,others,Kolkata,DL,-12,1690,Yes,4020,2024.0,Sunday,June
+1314,C0314,2024-05-02,2024-05-02,2024-02-13,Water Bottle,Fashion,5681,4,Debit Card,Completed,30,Male,Kolkata,WB,0,384,Yes,22724,2024.0,Thursday,May
+1315,C0315,2024-03-02,2024-03-02,2024-02-08,Wireless Mouse,Furniture,13092,3,UPI,Pending,30,Male,Chennai,DL,50,1716,No,-26260,2024.0,Saturday,March
+1316,C0316,,,2024-02-22,Pen,Electronics,3008,1,Debit Card,Completed,52,Male,Mumbai,DL,0,843,Yes,3008,,,
+1317,C0317,2024-08-01,2024-08-01,2024-01-13,Office Chair,Fashion,9181,2,Cash,Failed,31,Female,Kolkata,MH,-12,51,No,18362,2024.0,Thursday,August
+1318,C0318,,,2024-03-02,Watch,Stationery,12247,1,Cash,Pending,30,others,Chennai,WB,0,367,Yes,12247,,,
+1319,C0319,,,2024-02-26,T-shirt,Electronics,3205,2,Cash,Completed,30,others,Bangalore,WB,0,887,Yes,6410,,,
+1320,C0320,,,2024-01-22,Shoes,Stationery,10282,4,Cash,Pending,30,Male,Hyderabad,KA,0,1236,No,-24408,,,
+1321,C0321,2024-06-02,2024-06-02,2024-02-09,Watch,Fashion,5593,4,Debit Card,Completed,30,Male,Delhi,KA,0,350,Yes,22372,2024.0,Sunday,June
+1322,C0322,,,2024-01-30,Shoes,Home,3131,3,Credit Card,Completed,30,others,Unknown,WB,0,641,Yes,9393,,,
+1323,C0323,2024-10-01,2024-10-01,2024-01-14,T-shirt,Electronics,11133,2,UPI,Pending,30,others,Hyderabad,KA,-56,1330,No,22266,2024.0,Tuesday,October
+1324,C0324,2024-05-01,2024-05-01,2024-01-13,Keyboard,Stationery,6706,1,UPI,Pending,30,Female,Mumbai,DL,0,1357,No,6706,2024.0,Wednesday,May
+1325,C0325,,,2024-03-06,Headphones,Electronics,2784,1,Debit Card,Completed,29,others,Chennai,DL,-56,214,Yes,2784,,,
+1326,C0326,,,2024-02-24,Desk Lamp,unknown,14185,4,UPI,Failed,32,others,Bangalore,KA,50,1975,No,-8796,,,
+1327,C0327,,,2024-02-22,Headphones,Home,1989,2,UPI,Completed,30,Female,Delhi,KA,50,1715,No,3978,,,
+1328,C0328,2024-09-01,2024-09-01,2024-01-18,Shoes,Home,9285,2,UPI,Failed,30,Female,Mumbai,TS,-56,1074,No,18570,2024.0,Sunday,September
+1329,C0329,,,2024-03-04,Pen,Stationery,12070,3,Credit Card,Pending,30,others,Kolkata,MH,-56,1234,Yes,-29326,,,
+1330,C0330,,,2024-02-26,Desk Lamp,Home,4635,4,Credit Card,Completed,30,others,Pune,TN,0,1324,Yes,18540,,,
+1331,C0331,2024-12-02,,2024-02-17,Notebook,Home,12554,2,Credit Card,Pending,30,Female,Bangalore,TN,0,1258,No,25108,2024.0,Monday,December
+1332,C0332,2024-08-02,2024-08-02,2024-02-15,Shoes,Electronics,3299,3,UPI,Pending,55,Female,Chennai,DL,100,1925,No,9897,2024.0,Friday,August
+1333,C0333,,,2024-01-31,Laptop Stand,Electronics,12645,4,Debit Card,Completed,59,Male,Chennai,TN,0,941,No,-14956,,,
+1334,C0334,,,2024-03-03,Headphones,unknown,8370,3,Debit Card,Failed,30,others,Hyderabad,MH,0,718,Yes,25110,,,
+1335,C0335,2024-01-02,,2024-02-09,Wireless Mouse,Stationery,9760,2,Debit Card,Completed,51,Female,Delhi,TN,0,1266,Yes,19520,2024.0,Tuesday,January
+1336,C0336,,,2024-03-01,Desk Lamp,Fashion,10716,2,Debit Card,Failed,47,Female,Bangalore,DL,-56,163,No,21432,,,
+1337,C0337,,,2024-01-22,T-shirt,unknown,3769,3,Cash,Completed,30,others,Unknown,WB,50,1954,Yes,11307,,,
+1338,C0338,2024-12-01,,2024-01-17,Pen,Electronics,4959,4,Credit Card,Completed,50,Male,Kolkata,TS,0,1024,No,19836,2024.0,Sunday,December
+1339,C0339,2024-01-01,2024-01-01,2024-01-10,Shoes,unknown,9569,1,Credit Card,Pending,30,others,Bangalore,DL,0,1675,Yes,9569,2024.0,Monday,January
+1340,C0340,,,2024-02-02,Tablet,Fashion,753,2,Credit Card,Pending,30,others,Bangalore,WB,0,1234,Yes,1506,,,
+1341,C0341,2024-10-02,2024-10-02,2024-02-17,Tablet,Stationery,10874,1,UPI,Completed,30,Male,Unknown,TS,-56,1232,No,10874,2024.0,Wednesday,October
+1342,C0342,2024-10-02,2024-10-02,2024-02-18,Wireless Mouse,Home,11923,1,Cash,Failed,30,Male,Kolkata,TN,0,543,Yes,11923,2024.0,Wednesday,October
+1343,C0343,2024-04-01,2024-04-01,2024-01-10,T-shirt,Furniture,3603,2,Debit Card,Completed,30,others,Chennai,WB,0,1050,No,7206,2024.0,Monday,April
+1344,C0344,,,2024-02-01,Watch,Electronics,5500,1,Cash,Pending,41,Male,Unknown,TS,-56,871,No,5500,,,
+1345,C0345,2024-07-01,2024-07-01,2024-01-14,Wireless Mouse,Stationery,3776,1,Cash,Pending,30,Male,Delhi,TN,0,760,Yes,3776,2024.0,Monday,July
+1346,C0346,,,2024-01-20,Pen,unknown,2925,1,Credit Card,Completed,30,Female,Hyderabad,WB,0,1490,No,2925,,,
+1347,C0347,,,2024-02-23,Keyboard,Home,6109,2,Cash,Pending,30,others,Mumbai,DL,-56,1340,No,12218,,,
+1348,C0348,2024-04-02,,2024-02-09,T-shirt,Furniture,9203,2,UPI,Failed,30,others,Pune,DL,-56,1076,Yes,18406,2024.0,Tuesday,April
+1349,C0349,,,2024-01-26,Wireless Mouse,Furniture,10743,4,Credit Card,Failed,30,others,Hyderabad,DL,0,1227,Yes,-22564,,,
+1350,C0350,,,2024-01-29,Laptop Stand,Home,4449,1,Cash,Completed,30,others,Chennai,MH,100,1373,No,4449,,,
+1351,C0351,2024-05-02,2024-05-02,2024-02-12,Shoes,Electronics,9185,3,Debit Card,Completed,23,Female,Kolkata,MH,-56,1887,Yes,27555,2024.0,Thursday,May
+1352,C0352,,,2024-02-26,Pen,Fashion,9246,1,Cash,Pending,30,Female,Chennai,DL,-56,668,No,9246,,,
+1353,C0353,,,2024-03-04,Water Bottle,Electronics,5293,3,Cash,Failed,42,Male,Chennai,KA,0,1877,Yes,15879,,,
+1354,C0354,2024-11-01,2024-11-01,2024-01-19,Desk Lamp,Stationery,13126,1,Debit Card,Failed,30,Male,Kolkata,TS,-12,836,Yes,13126,2024.0,Friday,November
+1355,C0355,2024-03-02,,2024-02-11,Backpack,Fashion,1013,4,Cash,Pending,44,Female,Unknown,KA,0,1742,Yes,4052,2024.0,Saturday,March
+1356,C0356,,,2024-02-22,Pen,Electronics,5589,2,Credit Card,Completed,30,others,Unknown,KA,100,51,No,11178,,,
+1357,C0357,,,2024-02-24,Laptop Stand,Fashion,2187,1,Credit Card,Failed,47,Male,Kolkata,TN,-56,1532,Yes,2187,,,
+1358,C0358,2024-07-01,2024-07-01,2024-01-15,Notebook,Electronics,13400,1,Credit Card,Completed,48,Female,Hyderabad,TN,-56,1656,No,13400,2024.0,Monday,July
+1359,C0359,,,2024-02-29,Wireless Mouse,Electronics,8686,2,Credit Card,Completed,30,Male,Bangalore,TS,0,1157,No,17372,,,
+1360,C0360,2024-04-01,2024-04-01,2024-01-08,T-shirt,Stationery,5341,4,Cash,Failed,30,others,Pune,KA,0,608,Yes,21364,2024.0,Monday,April
+1361,C0361,,,2024-03-06,Desk Lamp,Fashion,6919,4,UPI,Completed,30,Male,Chennai,DL,-56,1099,Yes,27676,,,
+1362,C0362,2024-09-01,2024-09-01,2024-01-15,Pen,Fashion,13321,2,UPI,Pending,30,others,Bangalore,DL,-56,633,Yes,26642,2024.0,Sunday,September
+1363,C0363,,,2024-01-28,Backpack,Fashion,13196,1,Cash,Failed,21,Male,Bangalore,TN,50,99,Yes,13196,,,
+1364,C0364,,,2024-02-01,Pen,unknown,7277,3,Debit Card,Failed,27,Male,Delhi,KA,-56,906,No,21831,,,
+1365,C0365,,,2024-01-26,Desk Lamp,Fashion,3090,3,UPI,Pending,30,Male,Mumbai,TN,-12,736,No,9270,,,
+1366,C0366,,,2024-02-26,Notebook,unknown,1299,1,Credit Card,Pending,38,others,Mumbai,MH,0,711,Yes,1299,,,
+1367,C0367,,,2024-02-22,Pen,Fashion,1037,3,Debit Card,Pending,30,Female,Kolkata,WB,0,1596,No,3111,,,
+1368,C0368,2024-10-01,2024-10-01,2024-01-17,Wireless Mouse,Home,6702,1,Cash,Failed,42,Male,Hyderabad,KA,0,819,No,6702,2024.0,Tuesday,October
+1369,C0369,2024-04-02,2024-04-02,2024-02-13,Notebook,unknown,11971,3,Debit Card,Pending,30,Male,Mumbai,DL,-12,1447,No,-29623,2024.0,Tuesday,April
+1370,C0370,2024-08-02,,2024-02-11,Desk Lamp,Fashion,6652,3,Debit Card,Failed,30,others,Pune,TS,0,749,No,19956,2024.0,Friday,August
+1371,C0371,,,2024-02-23,Shoes,Stationery,1291,2,Cash,Completed,30,Female,Delhi,MH,0,337,Yes,2582,,,
+1372,C0372,2024-08-02,2024-08-02,2024-02-14,Tablet,unknown,13081,1,UPI,Pending,30,Male,Unknown,KA,-12,1749,Yes,13081,2024.0,Friday,August
+1373,C0373,2024-03-01,2024-03-01,2024-01-06,Water Bottle,Electronics,10156,2,Debit Card,Failed,30,others,Unknown,TS,0,1048,No,20312,2024.0,Friday,March
+1374,C0374,2024-04-01,2024-04-01,2024-01-07,Pen,Home,3763,4,Cash,Failed,22,Female,Bangalore,KA,-56,1024,Yes,15052,2024.0,Monday,April
+1375,C0375,,,2024-02-22,Desk Lamp,Furniture,11065,2,UPI,Failed,30,Male,Delhi,WB,50,1635,No,22130,,,
+1376,C0376,2024-03-01,2024-03-01,2024-01-10,Laptop Stand,Home,2478,2,UPI,Failed,30,Female,Unknown,TN,-56,391,Yes,4956,2024.0,Friday,March
+1377,C0377,2024-06-01,2024-06-01,2024-01-13,Headphones,unknown,2867,2,Cash,Failed,34,Male,Mumbai,DL,-12,1876,No,5734,2024.0,Saturday,June
+1378,C0378,2024-03-02,,2024-02-11,Keyboard,Fashion,711,4,Debit Card,Pending,30,Male,Unknown,TS,-12,502,No,2844,2024.0,Saturday,March
+1379,C0379,,,2024-01-16,Tablet,Stationery,12648,4,UPI,Completed,30,Male,Unknown,TN,-12,495,No,-14944,,,
+1380,C0380,,,2024-02-05,Notebook,Stationery,12994,4,Credit Card,Pending,30,others,Kolkata,TS,50,1721,Yes,-13560,,,
+1381,C0381,,,2024-01-29,T-shirt,Electronics,7496,4,Credit Card,Failed,30,others,Hyderabad,TS,-12,1024,No,29984,,,
+1382,C0382,,,2024-02-29,Notebook,Fashion,12185,4,Credit Card,Completed,18,Male,Unknown,WB,-12,1706,Yes,-16796,,,
+1383,C0383,,,2024-02-05,Headphones,Home,4087,2,UPI,Failed,30,others,Kolkata,KA,50,505,No,8174,,,
+1384,C0384,2024-08-02,,2024-02-15,Office Chair,Home,11073,4,Cash,Completed,55,Female,Unknown,DL,0,1573,Yes,-21244,2024.0,Friday,August
+1385,C0385,2024-03-02,2024-03-02,2024-02-09,Tablet,Home,4626,3,Debit Card,Failed,30,others,Kolkata,TN,50,410,Yes,13878,2024.0,Saturday,March
+1386,C0386,,,2024-01-27,Headphones,Stationery,2546,3,UPI,Completed,30,others,Kolkata,MH,-56,1024,Yes,7638,,,
+1387,C0387,,,2024-02-26,T-shirt,Furniture,3317,2,Debit Card,Completed,23,Female,Hyderabad,DL,0,1492,Yes,6634,,,
+1388,C0388,,,2024-01-30,T-shirt,Stationery,8485,2,UPI,Pending,30,others,Pune,MH,-56,1024,Yes,16970,,,
+1389,C0389,,,2024-02-20,Headphones,unknown,10967,2,UPI,Failed,30,Female,Chennai,DL,-56,1231,Yes,21934,,,
+1390,C0390,,,2024-01-30,Keyboard,Electronics,12161,3,Debit Card,Completed,30,Male,Bangalore,WB,50,122,Yes,-29053,,,
+1391,C0391,,,2024-01-20,Watch,Fashion,6771,3,Credit Card,Pending,19,Male,Bangalore,WB,100,980,Yes,20313,,,
+1392,C0392,,,2024-01-25,Water Bottle,Electronics,6147,4,UPI,Pending,30,others,Hyderabad,KA,-56,1610,Yes,24588,,,
+1393,C0393,2024-02-01,2024-02-01,2024-01-09,Wireless Mouse,Stationery,13650,4,Credit Card,Failed,30,Female,Pune,KA,0,1855,No,-10936,2024.0,Thursday,February
+1394,C0394,2024-01-01,,2024-01-09,Notebook,unknown,11188,3,Debit Card,Completed,58,others,Delhi,TS,-56,951,No,-31972,2024.0,Monday,January
+1395,C0395,,,2024-02-01,Notebook,unknown,2579,4,Credit Card,Pending,30,Female,Unknown,TS,0,1024,No,10316,,,
+1396,C0396,2024-03-02,2024-03-02,2024-02-09,Watch,Stationery,7390,4,UPI,Pending,30,others,Hyderabad,KA,-56,1873,Yes,29560,2024.0,Saturday,March
+1397,C0397,2024-01-02,,2024-02-07,Office Chair,Furniture,5827,1,UPI,Failed,23,others,Mumbai,DL,0,721,No,5827,2024.0,Tuesday,January
+1398,C0398,,,2024-02-04,Tablet,Stationery,5229,3,Cash,Failed,30,Male,Pune,WB,0,336,No,15687,,,
+1399,C0399,,,2024-02-25,Pen,Home,10195,2,UPI,Pending,30,others,Kolkata,TN,50,691,No,20390,,,
+1400,C0400,2024-11-01,2024-11-01,2024-01-19,Shoes,Fashion,10192,4,UPI,Failed,30,Female,Delhi,KA,100,506,No,-24768,2024.0,Friday,November
+1401,C0401,,,2024-01-28,Keyboard,Stationery,13460,1,Cash,Pending,30,Male,Chennai,KA,-12,1229,Yes,13460,,,
+1402,C0402,,,2024-02-23,T-shirt,Fashion,8850,4,Credit Card,Failed,30,Male,Chennai,KA,50,1688,Yes,-30136,,,
+1403,C0403,2024-09-02,,2024-02-16,Keyboard,Stationery,1432,4,Debit Card,Completed,30,Male,Chennai,TS,0,869,Yes,5728,2024.0,Monday,September
+1404,C0404,2024-05-02,2024-05-02,2024-02-10,Backpack,Furniture,9750,4,Debit Card,Completed,30,others,Kolkata,TN,-56,568,No,-26536,2024.0,Thursday,May
+1405,C0405,,,2024-02-04,Wireless Mouse,Home,6190,2,UPI,Failed,30,Male,Delhi,WB,-56,559,No,12380,,,
+1406,C0406,,,2024-03-01,Laptop Stand,Stationery,6598,2,UPI,Completed,30,others,Chennai,KA,50,1664,Yes,13196,,,
+1407,C0407,,,2024-01-26,Wireless Mouse,Home,6057,3,Cash,Pending,22,Male,Kolkata,KA,-56,1024,Yes,18171,,,
+1408,C0408,2024-01-01,2024-01-01,2024-01-08,Office Chair,Electronics,10251,2,Debit Card,Pending,30,Male,Delhi,WB,50,1766,Yes,20502,2024.0,Monday,January
+1409,C0409,,,2024-01-25,T-shirt,unknown,721,4,Cash,Completed,30,Male,Delhi,TS,100,1024,No,2884,,,
+1410,C0410,2024-04-02,2024-04-02,2024-02-10,Pen,Fashion,10684,3,Credit Card,Failed,30,Male,Unknown,TS,-12,357,No,32052,2024.0,Tuesday,April
+1411,C0411,,,2024-02-28,Watch,Electronics,10799,4,Credit Card,Pending,30,Female,Unknown,TS,-56,1637,No,-22340,,,
+1412,C0412,,,2024-02-23,Water Bottle,Furniture,14106,1,Cash,Failed,30,Male,Mumbai,KA,0,1495,Yes,14106,,,
+1413,C0413,2024-11-02,,2024-02-15,Keyboard,Stationery,10686,1,UPI,Completed,58,Female,Bangalore,KA,0,1024,No,10686,2024.0,Saturday,November
+1414,C0414,,,2024-01-20,Desk Lamp,Electronics,6322,2,Cash,Failed,30,Male,Kolkata,TS,-56,1170,No,12644,,,
+1415,C0415,2024-10-01,2024-10-01,2024-01-15,Office Chair,unknown,12337,4,Cash,Failed,30,Female,Kolkata,KA,0,838,No,-16188,2024.0,Tuesday,October
+1416,C0416,,,2024-02-03,Notebook,Home,825,3,UPI,Pending,30,Female,Mumbai,WB,-56,249,No,2475,,,
+1417,C0417,,,2024-02-23,Backpack,Stationery,7149,3,Credit Card,Pending,30,Male,Kolkata,MH,0,1024,No,21447,,,
+1418,C0418,,,2024-02-23,Office Chair,unknown,13777,4,Debit Card,Completed,30,Male,Unknown,DL,0,136,Yes,-10428,,,
+1419,C0419,2024-06-02,2024-06-02,2024-02-09,Keyboard,Home,12424,3,Debit Card,Completed,30,Male,Mumbai,KA,100,1694,Yes,-28264,2024.0,Sunday,June
+1420,C0420,,,2024-02-25,Watch,Fashion,1718,4,Credit Card,Pending,30,others,Mumbai,TN,100,281,No,6872,,,
+1421,C0421,,,2024-03-06,Shoes,Electronics,9916,4,Cash,Pending,32,others,Delhi,KA,-12,1284,No,-25872,,,
+1422,C0422,2024-07-01,2024-07-01,2024-01-15,Headphones,Fashion,8804,3,Credit Card,Pending,30,Male,Kolkata,DL,0,1024,No,26412,2024.0,Monday,July
+1423,C0423,2024-05-01,2024-05-01,2024-01-10,Backpack,Stationery,9815,3,Credit Card,Failed,49,Female,Bangalore,TS,0,417,No,29445,2024.0,Wednesday,May
+1424,C0424,,,2024-01-31,Pen,Electronics,2426,2,Credit Card,Pending,30,Female,Bangalore,KA,-56,995,No,4852,,,
+1425,C0425,2024-03-01,2024-03-01,2024-01-09,Shoes,Electronics,7029,2,Cash,Pending,58,Male,Bangalore,WB,-56,218,No,14058,2024.0,Friday,March
+1426,C0426,,,2024-01-30,Desk Lamp,Electronics,14139,1,UPI,Pending,30,Female,Unknown,WB,-56,701,Yes,14139,,,
+1427,C0427,,,2024-02-04,Keyboard,Home,9958,4,Debit Card,Failed,30,Male,Unknown,TN,0,1024,No,-25704,,,
+1428,C0428,,,2024-01-22,Desk Lamp,Fashion,571,3,Credit Card,Pending,30,Male,Kolkata,TN,-56,985,No,1713,,,
+1429,C0429,,,2024-01-23,Laptop Stand,unknown,5834,4,Credit Card,Failed,30,others,Mumbai,TS,100,173,No,23336,,,
+1430,C0430,,,2024-03-02,Office Chair,Furniture,11079,4,UPI,Completed,30,Male,Chennai,TS,-56,1024,Yes,-21220,,,
+1431,C0431,,,2024-01-26,Notebook,Home,11601,3,Credit Card,Failed,30,Male,Mumbai,TN,-56,171,No,-30733,,,
+1432,C0432,2024-01-02,2024-01-02,2024-02-05,Office Chair,Home,4925,1,Cash,Failed,30,Male,Kolkata,DL,0,1024,No,4925,2024.0,Tuesday,January
+1433,C0433,,,2024-01-28,T-shirt,Electronics,14265,2,Cash,Completed,30,others,Unknown,TS,100,287,Yes,28530,,,
+1434,C0434,2024-07-01,,2024-01-15,Backpack,Home,10001,3,Cash,Completed,30,others,Pune,KA,-12,711,No,30003,2024.0,Monday,July
+1435,C0435,2024-12-02,2024-12-02,2024-02-18,Pen,Home,12110,1,Cash,Pending,30,Male,Unknown,DL,0,819,Yes,12110,2024.0,Monday,December
+1436,C0436,,,2024-02-04,Laptop Stand,Home,8524,2,Credit Card,Pending,30,Female,Delhi,TN,-12,1024,Yes,17048,,,
+1437,C0437,,,2024-01-23,T-shirt,Fashion,8702,2,Debit Card,Pending,54,others,Hyderabad,KA,-56,1024,Yes,17404,,,
+1438,C0438,2024-02-02,2024-02-02,2024-02-09,Notebook,Fashion,72,1,Debit Card,Pending,47,others,Hyderabad,TN,0,1880,Yes,72,2024.0,Friday,February
+1439,C0439,,,2024-02-18,T-shirt,Furniture,7345,1,Credit Card,Failed,25,Male,Bangalore,MH,50,411,No,7345,,,
+1440,C0440,,,2024-03-04,Backpack,Stationery,9526,3,UPI,Pending,30,others,Delhi,MH,-12,1973,No,28578,,,
+1441,C0441,2024-09-02,2024-09-02,2024-02-15,T-shirt,Stationery,8083,3,UPI,Failed,42,Male,Kolkata,MH,50,1083,Yes,24249,2024.0,Monday,September
+1442,C0442,,,2024-01-27,Water Bottle,unknown,9164,2,Debit Card,Failed,30,others,Chennai,TN,0,161,Yes,18328,,,
+1443,C0443,,,2024-01-19,Tablet,unknown,3029,2,Cash,Failed,59,others,Pune,TN,-12,651,No,6058,,,
+1444,C0444,,,2024-03-05,Pen,unknown,10498,2,Cash,Pending,30,others,Unknown,MH,50,1706,Yes,20996,,,
+1445,C0445,2024-03-02,,2024-02-06,Keyboard,Home,2684,4,Credit Card,Completed,48,Female,Pune,MH,-56,1064,No,10736,2024.0,Saturday,March
+1446,C0446,2024-06-01,2024-06-01,2024-01-15,Headphones,Stationery,747,4,UPI,Failed,21,Female,Hyderabad,MH,-56,1024,Yes,2988,2024.0,Saturday,June
+1447,C0447,,,2024-01-26,Backpack,Electronics,7371,1,Credit Card,Pending,30,Male,Pune,TS,0,1542,Yes,7371,,,
+1448,C0448,,,2024-03-03,Shoes,Stationery,14587,2,UPI,Failed,30,Female,Unknown,TS,-56,237,Yes,29174,,,
+1449,C0449,,,2024-03-03,Keyboard,Electronics,10562,3,Credit Card,Completed,24,others,Chennai,DL,0,565,No,31686,,,
+1450,C0450,,,2024-02-04,Keyboard,unknown,4481,2,Cash,Pending,21,Female,Delhi,WB,0,1961,No,8962,,,
+1451,C0451,,,2024-01-29,Desk Lamp,unknown,14276,3,Cash,Pending,30,Male,Hyderabad,TS,0,1890,No,-22708,,,
+1452,C0452,,,2024-02-24,Watch,Electronics,13437,2,UPI,Failed,55,others,Kolkata,TN,50,1190,No,26874,,,
+1453,C0453,,,2024-02-09,Wireless Mouse,unknown,13077,2,UPI,Failed,30,Male,Bangalore,DL,50,1219,Yes,26154,,,
+1454,C0454,,,2024-02-26,Pen,Stationery,8717,3,Credit Card,Pending,30,Female,Pune,DL,100,1898,Yes,26151,,,
+1455,C0455,,,2024-03-08,T-shirt,Furniture,12498,1,Credit Card,Completed,30,Female,Kolkata,KA,0,1333,No,12498,,,
+1456,C0456,,,2024-01-27,Shoes,Home,8640,2,UPI,Completed,30,Male,Pune,TN,-12,173,No,17280,,,
+1457,C0457,2024-11-01,2024-11-01,2024-01-16,Desk Lamp,Electronics,12939,4,UPI,Pending,30,others,Bangalore,MH,0,1578,Yes,-13780,2024.0,Friday,November
+1458,C0458,,,2024-02-25,Shoes,Electronics,2147,3,Cash,Pending,30,Male,Unknown,TN,50,1692,No,6441,,,
+1459,C0459,,,2024-02-26,Backpack,Electronics,2807,1,Debit Card,Completed,36,Female,Bangalore,MH,50,1499,Yes,2807,,,
+1460,C0460,2024-04-02,2024-04-02,2024-02-09,Keyboard,Electronics,12918,1,Cash,Pending,30,Male,Hyderabad,TS,0,98,Yes,12918,2024.0,Tuesday,April
+1461,C0461,,,2024-01-29,Office Chair,Furniture,10645,2,Debit Card,Pending,30,Female,Chennai,DL,0,1333,No,21290,,,
+1462,C0462,2024-08-02,,2024-02-14,Water Bottle,Home,3028,1,Cash,Completed,30,others,Pune,TS,100,1386,No,3028,2024.0,Friday,August
+1463,C0463,2024-05-02,2024-05-02,2024-02-09,Pen,Furniture,13543,2,Debit Card,Completed,30,Male,Delhi,TS,50,1669,No,27086,2024.0,Thursday,May
+1464,C0464,,,2024-01-30,Watch,Fashion,6918,2,UPI,Completed,30,Female,Delhi,KA,100,925,No,13836,,,
+1465,C0465,2024-11-02,2024-11-02,2024-02-18,Water Bottle,Home,5048,3,Debit Card,Pending,30,others,Mumbai,MH,100,319,Yes,15144,2024.0,Saturday,November
+1466,C0466,,,2024-03-01,Backpack,unknown,7946,1,Cash,Pending,23,others,Pune,TN,-56,1629,No,7946,,,
+1467,C0467,2024-09-01,2024-09-01,2024-01-15,Headphones,unknown,9961,3,Credit Card,Pending,30,Female,Kolkata,TS,100,1923,No,29883,2024.0,Sunday,September
+1468,C0468,,,2024-03-03,T-shirt,Fashion,14581,2,Debit Card,Pending,50,Female,Hyderabad,MH,50,1592,No,29162,,,
+1469,C0469,2024-06-01,2024-06-01,2024-01-12,Pen,Furniture,721,4,Debit Card,Pending,30,others,Delhi,WB,0,1024,Yes,2884,2024.0,Saturday,June
+1470,C0470,,,2024-01-29,Backpack,Electronics,1499,2,Cash,Failed,30,Male,Hyderabad,DL,100,1386,Yes,2998,,,
+1471,C0471,2024-06-02,2024-06-02,2024-02-14,T-shirt,Furniture,13443,1,Debit Card,Failed,30,others,Hyderabad,TS,100,1672,No,13443,2024.0,Sunday,June
+1472,C0472,,,2024-01-29,Headphones,Electronics,1988,3,Credit Card,Completed,42,Female,Chennai,DL,100,902,Yes,5964,,,
+1473,C0473,2024-12-01,2024-12-01,2024-01-19,Water Bottle,Electronics,8666,1,UPI,Completed,21,others,Kolkata,DL,0,944,Yes,8666,2024.0,Sunday,December
+1474,C0474,2024-11-02,,2024-02-14,Laptop Stand,Furniture,12930,4,Debit Card,Completed,30,Male,Hyderabad,TS,50,77,No,-13816,2024.0,Saturday,November
+1475,C0475,,,2024-03-03,Backpack,Furniture,6616,2,Credit Card,Pending,34,Male,Kolkata,MH,50,1683,No,13232,,,
+1476,C0476,2024-06-01,2024-06-01,2024-01-11,Water Bottle,Stationery,3698,2,Credit Card,Failed,38,others,Hyderabad,TS,0,1590,No,7396,2024.0,Saturday,June
+1477,C0477,2024-02-01,2024-02-01,2024-01-06,Pen,Furniture,3187,2,UPI,Failed,51,Male,Delhi,WB,0,1217,Yes,6374,2024.0,Thursday,February
+1478,C0478,,,2024-02-26,Notebook,unknown,3800,2,Debit Card,Pending,30,Female,Hyderabad,MH,0,393,Yes,7600,,,
+1479,C0479,,,2024-02-23,Headphones,Furniture,4716,2,Debit Card,Failed,52,Female,Delhi,DL,100,1024,Yes,9432,,,
+1480,C0480,,,2024-02-25,Desk Lamp,Stationery,5105,4,Cash,Failed,24,Male,Pune,DL,100,326,Yes,20420,,,
+1481,C0481,,,2024-01-27,Headphones,Fashion,14239,4,Credit Card,Failed,39,Male,Mumbai,MH,100,1728,Yes,-8580,,,
+1482,C0482,,,2024-03-02,T-shirt,Home,14989,2,Debit Card,Failed,30,Male,Pune,DL,-56,1454,No,29978,,,
+1483,C0483,2024-10-02,2024-10-02,2024-02-17,Notebook,Furniture,7243,1,Cash,Pending,30,Female,Kolkata,KA,-56,1994,No,7243,2024.0,Wednesday,October
+1484,C0484,,,2024-03-02,Wireless Mouse,Electronics,10233,4,Cash,Completed,30,others,Delhi,TN,0,1627,Yes,-24604,,,
+1485,C0485,,,2024-02-29,Water Bottle,Furniture,10056,1,UPI,Pending,30,Female,Delhi,MH,0,758,Yes,10056,,,
+1486,C0486,,,2024-02-28,Headphones,Furniture,11899,4,UPI,Failed,30,Male,Delhi,TN,-56,557,No,-17940,,,
+1487,C0487,,,2024-02-03,Water Bottle,Stationery,8726,1,Debit Card,Failed,30,Male,Unknown,KA,50,616,Yes,8726,,,
+1488,C0488,2024-09-01,2024-09-01,2024-01-15,Office Chair,Stationery,14939,4,Debit Card,Completed,30,Female,Unknown,TN,100,1527,No,-5780,2024.0,Sunday,September
+1489,C0489,2024-12-01,2024-12-01,2024-01-18,T-shirt,Electronics,11166,3,Debit Card,Completed,30,Female,Chennai,MH,-12,1699,No,-32038,2024.0,Sunday,December
+1490,C0490,2024-12-02,2024-12-02,2024-02-16,Desk Lamp,Furniture,10509,1,Debit Card,Pending,30,Male,Hyderabad,TN,-12,662,Yes,10509,2024.0,Monday,December
+1491,C0491,2024-01-02,2024-01-02,2024-02-10,Office Chair,unknown,2357,2,Debit Card,Pending,30,others,Pune,TS,100,415,No,4714,2024.0,Tuesday,January
+1492,C0492,,,2024-02-28,Headphones,Home,13885,3,Debit Card,Completed,33,Male,Pune,DL,50,1202,Yes,-23881,,,
+1493,C0493,,,2024-02-23,Headphones,Electronics,3654,2,UPI,Completed,30,Female,Delhi,KA,-56,1235,Yes,7308,,,
+1494,C0494,2024-04-01,2024-04-01,2024-01-09,T-shirt,Stationery,14096,3,Credit Card,Completed,30,Male,Kolkata,TS,-12,1910,No,-23248,2024.0,Monday,April
+1495,C0495,,,2024-01-30,Laptop Stand,Furniture,10485,1,Cash,Failed,37,others,Kolkata,TN,-12,979,Yes,10485,,,
+1496,C0496,,,2024-02-03,Watch,Stationery,276,1,Debit Card,Completed,30,Male,Delhi,DL,50,1550,Yes,276,,,
+1497,C0497,2024-09-01,,2024-01-14,T-shirt,Furniture,695,3,UPI,Completed,30,others,Bangalore,WB,-12,1523,Yes,2085,2024.0,Sunday,September
+1498,C0498,,,2024-02-23,Water Bottle,Stationery,13587,2,Debit Card,Pending,30,Female,Pune,KA,0,1024,Yes,27174,,,
+1499,C0499,2024-12-01,2024-12-01,2024-01-17,Shoes,Electronics,4129,1,Cash,Completed,45,Male,Pune,MH,0,1833,No,4129,2024.0,Sunday,December
+1500,C0500,,,2024-01-30,Desk Lamp,Stationery,9222,3,UPI,Failed,30,Female,Unknown,DL,0,90,No,27666,,,
+1501,C0501,,,2024-02-26,Keyboard,Home,5483,3,UPI,Pending,30,Male,Pune,WB,-12,1249,Yes,16449,,,
+1502,C0502,,,2024-01-29,Keyboard,Home,6813,3,Debit Card,Failed,47,Female,Delhi,WB,0,1856,Yes,20439,,,
+1503,C0503,,,2024-02-01,Shoes,Electronics,8965,1,Credit Card,Completed,30,others,Mumbai,KA,100,1024,Yes,8965,,,
+1504,C0504,2024-03-02,2024-03-02,2024-02-09,Shoes,Stationery,9177,4,Debit Card,Failed,45,Male,Chennai,MH,0,1120,Yes,-28828,2024.0,Saturday,March
+1505,C0505,2024-08-02,2024-08-02,2024-02-12,Laptop Stand,Fashion,5829,4,Credit Card,Failed,30,others,Hyderabad,TS,0,1017,Yes,23316,2024.0,Friday,August
+1506,C0506,,,2024-03-02,Backpack,Fashion,6709,2,Cash,Pending,30,Male,Pune,WB,-12,1888,No,13418,,,
+1507,C0507,2024-07-02,2024-07-02,2024-02-16,Backpack,Electronics,6420,1,Credit Card,Completed,30,Female,Chennai,KA,0,509,No,6420,2024.0,Tuesday,July
+1508,C0508,,,2024-01-22,Backpack,Home,12180,4,Credit Card,Failed,30,Male,Bangalore,TN,0,1280,Yes,-16816,,,
+1509,C0509,,,2024-01-23,T-shirt,Furniture,4791,3,Cash,Completed,30,Female,Delhi,TN,50,1024,Yes,14373,,,
+1510,C0510,,,2024-01-30,Backpack,Stationery,1427,4,Debit Card,Failed,55,Male,Bangalore,TS,0,191,No,5708,,,
+1511,C0511,2024-05-02,2024-05-02,2024-02-10,Tablet,unknown,14020,2,Debit Card,Failed,31,others,Pune,KA,-12,1580,Yes,28040,2024.0,Thursday,May
+1512,C0512,,,2024-01-23,Keyboard,Fashion,473,4,Credit Card,Failed,30,others,Pune,WB,-56,203,Yes,1892,,,
+1513,C0513,2024-07-02,,2024-02-12,T-shirt,Electronics,4228,2,Credit Card,Failed,30,Female,Delhi,TS,0,1499,Yes,8456,2024.0,Tuesday,July
+1514,C0514,,,2024-01-25,Tablet,Fashion,5125,1,UPI,Pending,30,others,Hyderabad,DL,100,1791,No,5125,,,
+1515,C0515,2024-09-01,2024-09-01,2024-01-17,Shoes,Home,13736,1,Debit Card,Pending,36,Male,Unknown,MH,0,992,No,13736,2024.0,Sunday,September
+1516,C0516,,,2024-02-29,Desk Lamp,Stationery,14190,4,Cash,Failed,57,Female,Delhi,TS,50,514,No,-8776,,,
+1517,C0517,,,2024-02-02,Watch,Stationery,11689,4,Debit Card,Failed,30,others,Chennai,TS,-56,1727,No,-18780,,,
+1518,C0518,2024-11-01,2024-11-01,2024-01-16,Notebook,Stationery,11290,3,Credit Card,Pending,30,Female,Kolkata,MH,50,1024,No,-31666,2024.0,Friday,November
+1519,C0519,,,2024-02-05,Keyboard,Furniture,8309,4,Cash,Failed,30,others,Unknown,TS,0,563,No,-32300,,,
+1520,C0520,2024-10-02,,2024-02-13,Pen,Furniture,13993,3,Debit Card,Failed,30,Male,Unknown,WB,50,1024,No,-23557,2024.0,Wednesday,October
+1521,C0521,,,2024-02-02,Wireless Mouse,Stationery,2529,2,Cash,Pending,30,Female,Pune,MH,0,1108,Yes,5058,,,
+1522,C0522,2024-11-01,,2024-01-16,Office Chair,Home,1542,3,Cash,Pending,30,others,Delhi,TS,100,1398,Yes,4626,2024.0,Friday,November
+1523,C0523,,,2024-02-22,Wireless Mouse,Stationery,7901,1,Debit Card,Failed,30,Male,Mumbai,KA,-12,1518,No,7901,,,
+1524,C0524,2024-09-01,,2024-01-14,Backpack,Electronics,4627,4,Debit Card,Failed,30,Male,Bangalore,TS,50,1024,Yes,18508,2024.0,Sunday,September
+1525,C0525,2024-01-01,2024-01-01,2024-01-07,Tablet,Fashion,6631,4,Credit Card,Completed,32,others,Chennai,MH,0,1946,No,26524,2024.0,Monday,January
+1526,C0526,,,2024-01-26,Keyboard,Fashion,6798,2,UPI,Failed,30,Male,Bangalore,DL,-56,582,Yes,13596,,,
+1527,C0527,,,2024-02-27,Pen,unknown,12842,1,Credit Card,Completed,30,others,Unknown,MH,0,1896,No,12842,,,
+1528,C0528,2024-07-01,,2024-01-14,Tablet,Home,8820,2,Credit Card,Failed,19,Male,Unknown,WB,100,1235,No,17640,2024.0,Monday,July
+1529,C0529,,,2024-02-01,Shoes,unknown,10034,4,Debit Card,Failed,30,others,Kolkata,TN,0,1335,Yes,-25400,,,
+1530,C0530,,,2024-01-26,Shoes,Home,10178,1,Credit Card,Pending,30,others,Pune,WB,50,311,Yes,10178,,,
+1531,C0531,,,2024-02-02,Wireless Mouse,Fashion,3501,2,UPI,Pending,18,others,Hyderabad,DL,-12,490,No,7002,,,
+1532,C0532,,,2024-02-01,Shoes,Electronics,13204,4,UPI,Failed,31,others,Hyderabad,DL,0,1364,Yes,-12720,,,
+1533,C0533,,,2024-02-23,Headphones,Fashion,14185,1,Debit Card,Pending,30,others,Hyderabad,TN,-12,750,No,14185,,,
+1534,C0534,2024-07-02,2024-07-02,2024-02-10,Headphones,unknown,9455,4,Debit Card,Pending,30,Female,Unknown,TS,-12,941,Yes,-27716,2024.0,Tuesday,July
+1535,C0535,2024-02-02,2024-02-02,2024-02-10,Shoes,Furniture,3878,1,UPI,Completed,30,others,Unknown,DL,-12,1436,Yes,3878,2024.0,Friday,February
+1536,C0536,,,2024-02-27,Water Bottle,Electronics,1850,4,UPI,Completed,30,Male,Delhi,WB,0,866,No,7400,,,
+1537,C0537,2024-10-02,2024-10-02,2024-02-17,T-shirt,Electronics,2916,3,Debit Card,Failed,56,Male,Hyderabad,KA,50,232,No,8748,2024.0,Wednesday,October
+1538,C0538,2024-10-02,2024-10-02,2024-02-19,Backpack,Home,5873,3,UPI,Pending,36,others,Pune,KA,0,956,No,17619,2024.0,Wednesday,October
+1539,C0539,,,2024-01-22,Tablet,Furniture,12338,4,Cash,Pending,30,Male,Kolkata,MH,0,1405,Yes,-16184,,,
+1540,C0540,2024-08-01,2024-08-01,2024-01-15,Desk Lamp,Stationery,9374,4,UPI,Pending,30,Female,Delhi,WB,50,1374,Yes,-28040,2024.0,Thursday,August
+1541,C0541,,,2024-02-03,Desk Lamp,Home,3371,1,UPI,Pending,25,others,Chennai,TN,100,1226,No,3371,,,
+1542,C0542,,,2024-02-04,Shoes,Furniture,6624,3,Debit Card,Completed,30,Male,Bangalore,DL,100,899,No,19872,,,
+1543,C0543,,,2024-01-25,Desk Lamp,unknown,1039,1,Cash,Completed,30,Male,Mumbai,TN,-12,643,Yes,1039,,,
+1544,C0544,2024-06-02,2024-06-02,2024-02-14,Office Chair,Fashion,985,4,UPI,Completed,30,Male,Chennai,TN,0,381,No,3940,2024.0,Sunday,June
+1545,C0545,,,2024-03-03,Shoes,Home,12248,2,Debit Card,Completed,46,Male,Mumbai,TN,100,154,No,24496,,,
+1546,C0546,2024-10-01,,2024-01-16,T-shirt,Electronics,10108,1,Cash,Completed,27,Male,Hyderabad,WB,0,1024,No,10108,2024.0,Tuesday,October
+1547,C0547,,,2024-01-20,Desk Lamp,Electronics,11431,1,Debit Card,Completed,56,others,Bangalore,DL,50,1613,No,11431,,,
+1548,C0548,2024-03-01,2024-03-01,2024-01-09,Shoes,Electronics,12966,2,Debit Card,Pending,30,Female,Kolkata,DL,0,1024,No,25932,2024.0,Friday,March
+1549,C0549,2024-07-02,2024-07-02,2024-02-13,Keyboard,unknown,13442,1,Debit Card,Completed,30,others,Unknown,TS,0,468,No,13442,2024.0,Tuesday,July
+1550,C0550,2024-12-02,2024-12-02,2024-02-19,Desk Lamp,unknown,2048,2,Debit Card,Completed,30,Female,Hyderabad,KA,50,1286,No,4096,2024.0,Monday,December
+1551,C0551,,,2024-02-23,Desk Lamp,unknown,7496,4,UPI,Completed,55,Male,Bangalore,TS,0,1869,Yes,29984,,,
+1552,C0552,,,2024-01-27,Desk Lamp,Home,14019,4,UPI,Failed,52,others,Hyderabad,MH,0,1502,No,-9460,,,
+1553,C0553,,,2024-03-02,Keyboard,Fashion,10263,2,Debit Card,Pending,30,Female,Mumbai,WB,100,1024,Yes,20526,,,
+1554,C0554,,,2024-03-06,Water Bottle,Furniture,2292,4,Credit Card,Pending,32,others,Delhi,DL,100,1114,Yes,9168,,,
+1555,C0555,,,2024-01-29,Laptop Stand,Home,1191,4,UPI,Pending,50,others,Chennai,KA,-12,1993,No,4764,,,
+1556,C0556,2024-08-02,2024-08-02,2024-02-15,Tablet,Furniture,11222,3,Cash,Completed,21,Female,Hyderabad,DL,0,470,No,-31870,2024.0,Friday,August
+1557,C0557,,,2024-02-28,Headphones,unknown,2656,4,Cash,Pending,30,Female,Pune,KA,-12,1742,Yes,10624,,,
+1558,C0558,2024-10-01,2024-10-01,2024-01-17,Tablet,Stationery,1492,3,Cash,Pending,30,Female,Mumbai,TS,-12,1548,Yes,4476,2024.0,Tuesday,October
+1559,C0559,2024-11-01,,2024-01-14,Pen,Stationery,1879,4,Cash,Completed,30,Female,Kolkata,TS,100,1465,Yes,7516,2024.0,Friday,November
+1560,C0560,2024-03-02,2024-03-02,2024-02-07,Water Bottle,Home,1104,4,Cash,Pending,30,Female,Chennai,TN,0,975,No,4416,2024.0,Saturday,March
+1561,C0561,,,2024-03-03,Tablet,Stationery,6268,1,Cash,Completed,21,Female,Chennai,MH,0,1024,No,6268,,,
+1562,C0562,,,2024-02-02,Desk Lamp,Electronics,6641,3,Debit Card,Completed,30,others,Delhi,WB,0,1024,No,19923,,,
+1563,C0563,,,2024-02-26,Tablet,Fashion,6318,3,UPI,Failed,30,others,Kolkata,TS,0,534,Yes,18954,,,
+1564,C0564,,,2024-03-05,Wireless Mouse,Home,6363,4,UPI,Failed,30,others,Mumbai,DL,-12,1108,No,25452,,,
+1565,C0565,,,2024-01-30,Pen,Home,835,4,Credit Card,Failed,30,Female,Delhi,KA,50,418,Yes,3340,,,
+1566,C0566,,,2024-02-03,Backpack,Home,14816,2,Debit Card,Pending,30,Female,Kolkata,DL,50,158,No,29632,,,
+1567,C0567,2024-01-02,2024-01-02,2024-02-08,Desk Lamp,Electronics,11382,1,Cash,Pending,30,Male,Kolkata,TS,100,1024,No,11382,2024.0,Tuesday,January
+1568,C0568,,,2024-02-22,T-shirt,Electronics,8606,2,UPI,Completed,30,others,Mumbai,KA,0,996,Yes,17212,,,
+1569,C0569,2024-03-01,2024-03-01,2024-01-08,Shoes,Home,1489,1,UPI,Pending,38,Female,Bangalore,MH,0,991,No,1489,2024.0,Friday,March
+1570,C0570,,,2024-02-19,Office Chair,Electronics,188,3,UPI,Pending,30,Female,Hyderabad,TN,-56,1572,Yes,564,,,
+1571,C0571,2024-01-01,2024-01-01,2024-01-10,T-shirt,Home,6676,1,Credit Card,Pending,51,Male,Unknown,TN,-56,188,Yes,6676,2024.0,Monday,January
+1572,C0572,2024-05-02,2024-05-02,2024-02-14,Pen,unknown,6466,3,Debit Card,Failed,35,Female,Mumbai,TN,-12,153,No,19398,2024.0,Thursday,May
+1573,C0573,,,2024-01-26,Shoes,unknown,2884,1,Debit Card,Failed,30,Male,Chennai,DL,-56,1926,No,2884,,,
+1574,C0574,2024-08-01,,2024-01-11,Water Bottle,Home,2710,4,UPI,Failed,30,Female,Hyderabad,TS,0,113,No,10840,2024.0,Thursday,August
+1575,C0575,,,2024-01-31,Wireless Mouse,Furniture,8508,2,Cash,Failed,30,Male,Delhi,KA,0,295,Yes,17016,,,
+1576,C0576,,,2024-01-27,Notebook,Electronics,9752,4,Cash,Completed,22,Male,Unknown,DL,50,1026,No,-26528,,,
+1577,C0577,,,2024-02-29,Pen,Stationery,13943,1,Credit Card,Completed,30,others,Hyderabad,TN,50,715,Yes,13943,,,
+1578,C0578,,,2024-02-22,Keyboard,Furniture,5397,2,Debit Card,Failed,30,Male,Kolkata,WB,-12,1024,Yes,10794,,,
+1579,C0579,2024-02-02,,2024-02-08,Notebook,Electronics,13052,4,Credit Card,Completed,34,Male,Chennai,KA,0,1024,No,-13328,2024.0,Friday,February
+1580,C0580,,,2024-02-25,Desk Lamp,Stationery,12419,4,Cash,Pending,30,others,Unknown,DL,0,952,No,-15860,,,
+1581,C0581,,,2024-02-19,Tablet,Furniture,1913,4,Debit Card,Completed,34,Male,Kolkata,KA,100,1024,Yes,7652,,,
+1582,C0582,,,2024-01-20,Wireless Mouse,Fashion,3985,4,Credit Card,Pending,30,others,Mumbai,TN,0,1648,No,15940,,,
+1583,C0583,2024-07-02,,2024-02-14,T-shirt,unknown,7030,1,UPI,Completed,48,others,Pune,TN,100,769,Yes,7030,2024.0,Tuesday,July
+1584,C0584,,,2024-02-27,Shoes,Furniture,5895,3,UPI,Pending,30,Female,Kolkata,KA,0,1639,No,17685,,,
+1585,C0585,2024-10-01,2024-10-01,2024-01-18,Shoes,Stationery,2049,4,Credit Card,Pending,30,others,Bangalore,KA,100,1754,No,8196,2024.0,Tuesday,October
+1586,C0586,,,2024-01-29,Notebook,Electronics,7951,3,Cash,Failed,30,others,Delhi,WB,100,68,Yes,23853,,,
+1587,C0587,,,2024-02-23,Backpack,Home,11801,3,UPI,Pending,30,Female,Hyderabad,MH,-12,1024,No,-30133,,,
+1588,C0588,2024-07-01,,2024-01-12,T-shirt,unknown,3413,1,UPI,Failed,30,Female,Unknown,MH,0,50,Yes,3413,2024.0,Monday,July
+1589,C0589,,,2024-01-22,Watch,unknown,10009,4,Cash,Pending,30,Male,Bangalore,TN,-56,237,Yes,-25500,,,
+1590,C0590,2024-09-01,2024-09-01,2024-01-14,Office Chair,Fashion,3797,3,Debit Card,Failed,19,Female,Unknown,KA,0,752,Yes,11391,2024.0,Sunday,September
+1591,C0591,2024-09-02,2024-09-02,2024-02-14,T-shirt,Furniture,4947,2,Credit Card,Failed,31,others,Bangalore,WB,0,1457,Yes,9894,2024.0,Monday,September
+1592,C0592,2024-04-01,,2024-01-10,Shoes,Fashion,3476,4,Cash,Completed,20,others,Pune,KA,0,959,No,13904,2024.0,Monday,April
+1593,C0593,,,2024-03-07,Shoes,Electronics,10257,2,Debit Card,Pending,30,Female,Mumbai,WB,0,1196,No,20514,,,
+1594,C0594,2024-07-02,2024-07-02,2024-02-11,Office Chair,Stationery,10664,2,Credit Card,Completed,30,others,Pune,WB,0,1453,No,21328,2024.0,Tuesday,July
+1595,C0595,,,2024-01-23,Notebook,Stationery,6515,2,UPI,Pending,30,Male,Kolkata,MH,-56,1086,No,13030,,,
+1596,C0596,,,2024-03-04,Notebook,Fashion,5459,3,Debit Card,Completed,20,others,Delhi,KA,0,953,Yes,16377,,,
+1597,C0597,,,2024-01-29,Notebook,unknown,3751,1,Credit Card,Completed,56,Male,Delhi,WB,-12,1638,Yes,3751,,,
+1598,C0598,2024-08-02,2024-08-02,2024-02-11,Desk Lamp,Furniture,5839,1,UPI,Completed,30,Male,Chennai,TS,100,1024,No,5839,2024.0,Friday,August
+1599,C0599,,,2024-01-30,T-shirt,Stationery,12100,1,Credit Card,Pending,30,Male,Unknown,TN,0,775,Yes,12100,,,
+1600,C0600,,,2024-02-04,Tablet,Furniture,7701,4,Debit Card,Pending,30,Female,Kolkata,KA,50,1024,No,30804,,,
+1601,C0601,2024-01-02,2024-01-02,2024-02-06,Laptop Stand,Electronics,6605,2,Cash,Failed,30,Male,Kolkata,DL,0,896,No,13210,2024.0,Tuesday,January
+1602,C0602,,,2024-01-29,Shoes,Furniture,1278,3,Debit Card,Completed,30,Male,Unknown,TS,0,825,Yes,3834,,,
+1603,C0603,,,2024-01-24,Shoes,Home,4995,4,Debit Card,Pending,51,Male,Hyderabad,MH,100,1712,No,19980,,,
+1604,C0604,2024-11-01,2024-11-01,2024-01-17,Keyboard,Fashion,7808,1,Credit Card,Failed,30,Female,Unknown,TS,100,1024,Yes,7808,2024.0,Friday,November
+1605,C0605,,,2024-02-26,Wireless Mouse,Home,1859,4,Cash,Failed,30,Female,Unknown,TS,0,343,No,7436,,,
+1606,C0606,,,2024-01-23,Watch,Fashion,14137,1,Credit Card,Pending,30,Male,Chennai,MH,100,374,No,14137,,,
+1607,C0607,,,2024-02-20,Office Chair,Electronics,8909,3,Credit Card,Failed,30,others,Delhi,KA,-12,1692,Yes,26727,,,
+1608,C0608,,,2024-01-24,Headphones,Furniture,5843,4,Credit Card,Completed,21,others,Bangalore,KA,50,661,Yes,23372,,,
+1609,C0609,,,2024-01-25,Headphones,Electronics,10430,3,Cash,Completed,23,Male,Mumbai,DL,0,673,No,31290,,,
+1610,C0610,,,2024-03-05,Wireless Mouse,Home,10690,2,Credit Card,Completed,30,others,Unknown,TS,50,267,Yes,21380,,,
+1611,C0611,,,2024-02-04,Pen,Furniture,10252,1,Credit Card,Completed,30,Male,Chennai,TN,0,224,Yes,10252,,,
+1612,C0612,,,2024-01-30,Desk Lamp,Electronics,284,1,Debit Card,Failed,30,Female,Chennai,WB,0,978,Yes,284,,,
+1613,C0613,,,2024-01-29,Water Bottle,Furniture,11765,3,Credit Card,Completed,30,Male,Mumbai,TS,-12,1679,Yes,-30241,,,
+1614,C0614,2024-09-01,,2024-01-15,Backpack,unknown,7172,3,Debit Card,Pending,29,others,Delhi,WB,-56,1366,No,21516,2024.0,Sunday,September
+1615,C0615,2024-11-02,,2024-02-18,Wireless Mouse,Home,5671,4,Cash,Failed,30,others,Delhi,TS,100,589,No,22684,2024.0,Saturday,November
+1616,C0616,2024-10-02,2024-10-02,2024-02-16,Water Bottle,unknown,7985,2,UPI,Pending,30,others,Mumbai,KA,50,1024,No,15970,2024.0,Wednesday,October
+1617,C0617,,,2024-02-19,Keyboard,Furniture,5624,1,Credit Card,Completed,30,others,Pune,WB,50,259,No,5624,,,
+1618,C0618,2024-06-02,2024-06-02,2024-02-12,Desk Lamp,unknown,10320,2,Cash,Failed,30,Male,Bangalore,DL,50,698,Yes,20640,2024.0,Sunday,June
+1619,C0619,2024-09-01,2024-09-01,2024-01-15,Desk Lamp,Fashion,3943,4,Cash,Pending,30,others,Pune,DL,100,1173,Yes,15772,2024.0,Sunday,September
+1620,C0620,,,2024-02-23,T-shirt,Electronics,1822,2,Debit Card,Failed,30,Male,Mumbai,KA,-12,1801,No,3644,,,
+1621,C0621,2024-08-01,2024-08-01,2024-01-16,Shoes,Home,14659,3,UPI,Pending,30,others,Bangalore,TN,50,375,No,-21559,2024.0,Thursday,August
+1622,C0622,,,2024-02-19,Tablet,Fashion,14873,2,UPI,Failed,30,Male,Unknown,TN,-12,405,No,29746,,,
+1623,C0623,,,2024-01-28,Keyboard,Home,1598,1,Cash,Failed,30,others,Hyderabad,TS,50,614,No,1598,,,
+1624,C0624,,,2024-02-22,Pen,unknown,11899,2,Cash,Failed,30,Male,Chennai,DL,-12,1750,No,23798,,,
+1625,C0625,2024-07-02,2024-07-02,2024-02-11,Wireless Mouse,Electronics,7061,2,Cash,Failed,27,Male,Unknown,TN,100,724,Yes,14122,2024.0,Tuesday,July
+1626,C0626,,,2024-01-30,Desk Lamp,Fashion,12093,2,Credit Card,Completed,30,others,Chennai,TN,100,590,Yes,24186,,,
+1627,C0627,2024-12-02,2024-12-02,2024-02-18,Watch,Electronics,1451,4,Credit Card,Failed,30,others,Chennai,TS,-12,1024,No,5804,2024.0,Monday,December
+1628,C0628,2024-07-02,2024-07-02,2024-02-13,T-shirt,Furniture,4264,4,Credit Card,Pending,33,Male,Unknown,KA,100,1760,No,17056,2024.0,Tuesday,July
+1629,C0629,,,2024-01-24,Shoes,Stationery,3916,2,Cash,Pending,30,others,Chennai,TS,0,1772,Yes,7832,,,
+1630,C0630,,,2024-02-20,Wireless Mouse,Furniture,9939,1,Cash,Pending,30,others,Chennai,WB,-56,1464,Yes,9939,,,
+1631,C0631,2024-01-02,2024-01-02,2024-02-04,Desk Lamp,Fashion,8274,3,UPI,Failed,30,others,Bangalore,TS,-56,805,No,24822,2024.0,Tuesday,January
+1632,C0632,,,2024-03-04,Water Bottle,unknown,13889,4,UPI,Failed,30,Male,Bangalore,TS,0,1022,No,-9980,,,
+1633,C0633,2024-07-01,2024-07-01,2024-01-14,Shoes,Stationery,4602,4,Debit Card,Pending,28,Male,Bangalore,WB,50,825,No,18408,2024.0,Monday,July
+1634,C0634,2024-02-02,2024-02-02,2024-02-07,Pen,Electronics,11817,4,Cash,Pending,30,Male,Chennai,KA,0,1132,Yes,-18268,2024.0,Friday,February
+1635,C0635,2024-04-01,,2024-01-13,T-shirt,Fashion,8730,1,Cash,Failed,30,others,Bangalore,DL,0,1299,No,8730,2024.0,Monday,April
+1636,C0636,,,2024-02-03,Backpack,Fashion,6664,4,UPI,Pending,30,Male,Unknown,KA,50,565,No,26656,,,
+1637,C0637,,,2024-02-02,T-shirt,Fashion,10089,4,Credit Card,Pending,30,Female,Pune,DL,0,483,No,-25180,,,
+1638,C0638,2024-11-01,2024-11-01,2024-01-19,Notebook,Fashion,327,1,UPI,Completed,30,Female,Unknown,MH,50,1644,No,327,2024.0,Friday,November
+1639,C0639,,,2024-02-01,Laptop Stand,Stationery,11754,2,Debit Card,Pending,42,Male,Unknown,WB,50,1467,Yes,23508,,,
+1640,C0640,,,2024-03-04,Tablet,Stationery,6460,1,Debit Card,Pending,30,others,Unknown,WB,100,1433,No,6460,,,
+1641,C0641,2024-04-01,,2024-01-12,Tablet,Stationery,2044,3,Cash,Pending,18,Male,Delhi,KA,50,1122,Yes,6132,2024.0,Monday,April
+1642,C0642,,,2024-02-23,Watch,Fashion,9834,3,UPI,Completed,30,Female,Chennai,MH,50,538,No,29502,,,
+1643,C0643,,,2024-02-20,Office Chair,unknown,10018,2,Credit Card,Completed,30,Male,Delhi,KA,50,1669,Yes,20036,,,
+1644,C0644,,,2024-02-26,Backpack,Home,2345,2,Debit Card,Completed,50,Female,Bangalore,KA,0,995,No,4690,,,
+1645,C0645,2024-07-02,,2024-02-13,Office Chair,Electronics,14400,4,UPI,Failed,30,Male,Mumbai,TN,-56,1024,No,-7936,2024.0,Tuesday,July
+1646,C0646,,,2024-02-19,Pen,unknown,10591,1,Credit Card,Completed,30,Male,Mumbai,TS,50,1807,Yes,10591,,,
+1647,C0647,2024-03-01,2024-03-01,2024-01-11,Shoes,Home,10809,4,Cash,Failed,30,Male,Unknown,KA,100,1024,No,-22300,2024.0,Friday,March
+1648,C0648,,,2024-01-26,Desk Lamp,Furniture,14435,3,UPI,Pending,30,Male,Hyderabad,MH,0,1741,No,-22231,,,
+1649,C0649,,,2024-02-17,Wireless Mouse,Stationery,14657,4,UPI,Failed,30,others,Mumbai,TN,0,1325,Yes,-6908,,,
+1650,C0650,,,2024-02-23,Headphones,unknown,10735,1,Debit Card,Failed,30,Male,Chennai,TN,-12,1212,Yes,10735,,,
+1651,C0651,2024-06-02,2024-06-02,2024-02-10,Office Chair,Home,7236,3,UPI,Failed,30,others,Chennai,DL,0,935,Yes,21708,2024.0,Sunday,June
+1652,C0652,,,2024-01-25,Office Chair,Electronics,669,3,Credit Card,Pending,30,others,Mumbai,DL,0,1644,No,2007,,,
+1653,C0653,2024-03-02,2024-03-02,2024-02-08,Watch,Furniture,14172,1,Debit Card,Completed,30,Female,Kolkata,WB,-12,499,No,14172,2024.0,Saturday,March
+1654,C0654,2024-03-02,2024-03-02,2024-02-12,Tablet,Stationery,2459,4,Cash,Failed,30,Male,Mumbai,DL,-56,1425,Yes,9836,2024.0,Saturday,March
+1655,C0655,2024-05-02,2024-05-02,2024-02-10,Pen,Furniture,7644,3,Debit Card,Pending,30,Male,Chennai,TN,50,236,Yes,22932,2024.0,Thursday,May
+1656,C0656,,,2024-01-28,Shoes,Fashion,8327,4,Debit Card,Pending,30,Male,Kolkata,MH,0,470,No,-32228,,,
+1657,C0657,2024-10-01,2024-10-01,2024-01-16,Pen,Fashion,3633,4,UPI,Pending,59,others,Hyderabad,TN,50,1328,Yes,14532,2024.0,Tuesday,October
+1658,C0658,2024-12-02,2024-12-02,2024-02-16,Wireless Mouse,Electronics,14125,4,Debit Card,Pending,30,Female,Hyderabad,TN,0,1640,Yes,-9036,2024.0,Monday,December
+1659,C0659,2024-08-01,2024-08-01,2024-01-17,Water Bottle,Furniture,11178,1,Debit Card,Completed,30,Male,Bangalore,TN,50,1949,No,11178,2024.0,Thursday,August
+1660,C0660,,,2024-01-17,Shoes,Fashion,2837,1,Credit Card,Completed,30,others,Hyderabad,MH,-56,595,No,2837,,,
+1661,C0661,,,2024-02-23,Desk Lamp,Electronics,10894,3,UPI,Failed,20,others,Hyderabad,KA,-56,1029,Yes,32682,,,
+1662,C0662,,,2024-01-25,Laptop Stand,Fashion,7828,1,Credit Card,Pending,30,Female,Unknown,TN,50,1676,No,7828,,,
+1663,C0663,,,2024-01-30,Tablet,Furniture,4419,1,Cash,Pending,30,Male,Delhi,WB,100,742,No,4419,,,
+1664,C0664,,,2024-02-03,Wireless Mouse,Electronics,3058,2,UPI,Completed,30,others,Bangalore,TN,-56,1131,Yes,6116,,,
+1665,C0665,,,2024-02-01,Backpack,Home,3749,3,UPI,Pending,30,Male,Chennai,TS,-56,364,No,11247,,,
+1666,C0666,2024-11-01,2024-11-01,2024-01-14,Headphones,Electronics,14262,2,UPI,Completed,30,others,Pune,DL,-12,1024,Yes,28524,2024.0,Friday,November
+1667,C0667,,,2024-01-22,Tablet,Fashion,1822,1,Debit Card,Pending,30,Male,Chennai,TN,0,1024,Yes,1822,,,
+1668,C0668,2024-04-01,2024-04-01,2024-01-09,Laptop Stand,unknown,2921,3,Credit Card,Completed,30,others,Kolkata,WB,0,1024,Yes,8763,2024.0,Monday,April
+1669,C0669,2024-04-02,,2024-02-10,Laptop Stand,Electronics,10692,1,Credit Card,Completed,30,Female,Delhi,WB,-56,1376,No,10692,2024.0,Tuesday,April
+1670,C0670,,,2024-03-01,Wireless Mouse,Fashion,12889,1,Credit Card,Failed,38,Female,Pune,WB,100,511,No,12889,,,
+1671,C0671,2024-04-01,2024-04-01,2024-01-10,Laptop Stand,unknown,8325,3,UPI,Completed,30,Female,Mumbai,KA,0,1977,No,24975,2024.0,Monday,April
+1672,C0672,2024-10-02,2024-10-02,2024-02-18,Notebook,Home,11807,1,Credit Card,Failed,30,Male,Hyderabad,DL,-12,885,No,11807,2024.0,Wednesday,October
+1673,C0673,,,2024-03-05,Notebook,unknown,2518,1,Cash,Failed,20,others,Unknown,MH,50,1440,No,2518,,,
+1674,C0674,,,2024-02-02,Pen,Stationery,13331,1,Debit Card,Failed,41,Female,Mumbai,KA,-56,585,Yes,13331,,,
+1675,C0675,2024-11-02,2024-11-02,2024-02-17,Water Bottle,Home,8170,1,Credit Card,Completed,30,Female,Chennai,TS,-12,1254,No,8170,2024.0,Saturday,November
+1676,C0676,,,2024-03-05,Shoes,Fashion,630,3,Cash,Completed,30,Male,Unknown,TN,100,874,No,1890,,,
+1677,C0677,,,2024-03-05,Office Chair,Fashion,12138,2,Credit Card,Completed,30,Male,Pune,DL,0,440,No,24276,,,
+1678,C0678,2024-08-02,2024-08-02,2024-02-16,Backpack,Home,11630,4,Cash,Completed,30,others,Hyderabad,KA,-12,433,Yes,-19016,2024.0,Friday,August
+1679,C0679,,,2024-02-27,Notebook,unknown,12301,4,Credit Card,Failed,55,others,Mumbai,WB,-56,1584,No,-16332,,,
+1680,C0680,2024-05-02,2024-05-02,2024-02-10,Notebook,Furniture,10230,1,Debit Card,Completed,30,Male,Bangalore,WB,0,1024,No,10230,2024.0,Thursday,May
+1681,C0681,,,2024-03-06,Notebook,Home,6730,4,UPI,Failed,30,others,Mumbai,KA,50,255,No,26920,,,
+1682,C0682,,,2024-03-03,Desk Lamp,Home,7264,2,Credit Card,Failed,53,Male,Pune,KA,50,1624,No,14528,,,
+1683,C0683,,,2024-01-24,Tablet,Electronics,8551,1,UPI,Pending,30,Male,Kolkata,TN,0,802,Yes,8551,,,
+1684,C0684,,,2024-01-22,Shoes,Furniture,3323,4,Credit Card,Failed,51,Male,Delhi,TS,0,816,No,13292,,,
+1685,C0685,2024-09-01,2024-09-01,2024-01-14,Headphones,unknown,3601,2,Cash,Completed,39,Male,Delhi,KA,0,554,No,7202,2024.0,Sunday,September
+1686,C0686,,,2024-01-22,Notebook,unknown,5804,1,Cash,Failed,30,Male,Delhi,KA,0,1024,Yes,5804,,,
+1687,C0687,2024-07-02,2024-07-02,2024-02-10,Shoes,Fashion,5360,1,UPI,Pending,30,Female,Delhi,KA,50,1154,Yes,5360,2024.0,Tuesday,July
+1688,C0688,2024-10-02,2024-10-02,2024-02-16,Laptop Stand,Electronics,4249,3,Credit Card,Pending,49,others,Unknown,MH,-56,1496,Yes,12747,2024.0,Wednesday,October
+1689,C0689,,,2024-03-03,T-shirt,Furniture,9248,3,Cash,Failed,56,Female,Kolkata,WB,0,558,No,27744,,,
+1690,C0690,,,2024-03-01,Desk Lamp,unknown,13100,1,Debit Card,Completed,30,others,Mumbai,WB,100,122,No,13100,,,
+1691,C0691,,,2024-01-20,Shoes,Home,9573,1,Debit Card,Failed,30,Male,Hyderabad,DL,50,1410,No,9573,,,
+1692,C0692,,,2024-02-27,Water Bottle,Electronics,2280,4,Credit Card,Pending,30,Male,Delhi,TN,0,1922,Yes,9120,,,
+1693,C0693,2024-03-01,2024-03-01,2024-01-10,Keyboard,Home,1617,4,UPI,Completed,30,Male,Mumbai,KA,0,1987,Yes,6468,2024.0,Friday,March
+1694,C0694,,,2024-02-25,Laptop Stand,Stationery,1957,3,Cash,Pending,30,Male,Hyderabad,TS,0,1024,Yes,5871,,,
+1695,C0695,,,2024-01-18,Pen,Electronics,1343,2,Cash,Completed,30,others,Bangalore,TS,-12,777,No,2686,,,
+1696,C0696,,,2024-03-04,Office Chair,Furniture,5047,1,Debit Card,Pending,30,Male,Hyderabad,TS,0,1241,No,5047,,,
+1697,C0697,,,2024-01-22,Notebook,unknown,1526,3,Cash,Failed,30,Male,Chennai,MH,0,439,No,4578,,,
+1698,C0698,2024-09-02,2024-09-02,2024-02-14,Watch,unknown,8900,4,Cash,Pending,30,Male,Hyderabad,KA,-56,940,Yes,-29936,2024.0,Monday,September
+1699,C0699,2024-12-02,,2024-02-16,Watch,Home,3781,3,Debit Card,Pending,21,Male,Mumbai,KA,0,477,No,11343,2024.0,Monday,December
+1700,C0700,,,2024-01-29,Backpack,Fashion,4458,1,Cash,Completed,30,others,Unknown,KA,-12,568,No,4458,,,
+1701,C0701,,,2024-01-21,Pen,Home,11939,4,UPI,Completed,36,Female,Chennai,DL,-56,1252,Yes,-17780,,,
+1702,C0702,,,2024-01-21,Water Bottle,Home,5181,2,UPI,Pending,30,Male,Hyderabad,TS,-12,1974,No,10362,,,
+1703,C0703,,,2024-01-30,Desk Lamp,unknown,8758,1,Debit Card,Pending,45,others,Kolkata,TN,50,895,No,8758,,,
+1704,C0704,2024-05-01,2024-05-01,2024-01-11,T-shirt,Home,3154,2,Credit Card,Completed,58,Female,Pune,TS,0,68,No,6308,2024.0,Wednesday,May
+1705,C0705,,,2024-01-27,T-shirt,Fashion,9715,2,Credit Card,Failed,30,others,Kolkata,TN,-12,501,Yes,19430,,,
+1706,C0706,2024-02-02,,2024-02-08,Laptop Stand,Stationery,3815,3,Credit Card,Pending,30,others,Pune,WB,50,264,No,11445,2024.0,Friday,February
+1707,C0707,,,2024-01-21,Keyboard,Stationery,8369,2,Cash,Failed,46,others,Unknown,TS,100,809,Yes,16738,,,
+1708,C0708,,,2024-01-24,Water Bottle,Electronics,2811,1,UPI,Completed,25,others,Pune,TS,0,267,Yes,2811,,,
+1709,C0709,,,2024-02-02,Desk Lamp,Home,10611,2,Credit Card,Pending,30,Female,Kolkata,KA,50,1485,No,21222,,,
+1710,C0710,2024-10-02,2024-10-02,2024-02-14,Notebook,Stationery,11787,4,UPI,Pending,58,Female,Chennai,DL,0,1804,Yes,-18388,2024.0,Wednesday,October
+1711,C0711,,,2024-02-25,T-shirt,Electronics,10676,2,Debit Card,Failed,51,others,Pune,WB,0,1418,No,21352,,,
+1712,C0712,2024-04-02,2024-04-02,2024-02-11,Pen,Stationery,10875,2,Debit Card,Completed,30,others,Hyderabad,TS,0,203,Yes,21750,2024.0,Tuesday,April
+1713,C0713,2024-12-02,2024-12-02,2024-02-19,Pen,Home,13006,3,Cash,Completed,55,others,Hyderabad,KA,0,69,No,-26518,2024.0,Monday,December
+1714,C0714,,,2024-02-02,Office Chair,Fashion,12740,4,Cash,Failed,30,Male,Bangalore,DL,-12,416,No,-14576,,,
+1715,C0715,2024-02-01,2024-02-01,2024-01-10,Shoes,Stationery,2899,2,Debit Card,Completed,30,Female,Mumbai,TS,-56,1207,Yes,5798,2024.0,Thursday,February
+1716,C0716,,,2024-01-21,T-shirt,Electronics,12410,1,Cash,Failed,30,Female,Hyderabad,TS,100,609,Yes,12410,,,
+1717,C0717,2024-06-01,2024-06-01,2024-01-11,Tablet,Furniture,4245,3,Cash,Pending,30,Female,Chennai,DL,50,462,Yes,12735,2024.0,Saturday,June
+1718,C0718,2024-04-01,2024-04-01,2024-01-09,Pen,Home,9419,1,Credit Card,Failed,30,Female,Kolkata,DL,50,870,Yes,9419,2024.0,Monday,April
+1719,C0719,,,2024-01-22,Office Chair,unknown,8801,1,Credit Card,Completed,39,others,Unknown,MH,100,917,No,8801,,,
+1720,C0720,2024-03-02,2024-03-02,2024-02-07,Pen,Stationery,6174,4,Credit Card,Failed,30,Female,Pune,DL,-12,930,No,24696,2024.0,Saturday,March
+1721,C0721,,,2024-02-19,Watch,Furniture,7354,4,Debit Card,Pending,36,others,Delhi,DL,-12,1024,No,29416,,,
+1722,C0722,2024-01-01,2024-01-01,2024-01-08,Wireless Mouse,Stationery,11386,1,UPI,Completed,59,Female,Pune,MH,100,977,Yes,11386,2024.0,Monday,January
+1723,C0723,2024-01-02,2024-01-02,2024-02-05,Pen,unknown,4987,2,Cash,Completed,44,others,Unknown,TN,-56,103,Yes,9974,2024.0,Tuesday,January
+1724,C0724,,,2024-02-27,Keyboard,Furniture,7724,1,UPI,Pending,30,others,Unknown,TN,-12,1997,No,7724,,,
+1725,C0725,,,2024-02-24,Pen,Electronics,3726,3,Debit Card,Completed,30,Female,Bangalore,TS,0,1996,Yes,11178,,,
+1726,C0726,,,2024-02-03,Headphones,Electronics,12098,3,Debit Card,Pending,58,Female,Chennai,TS,0,219,Yes,-29242,,,
+1727,C0727,,,2024-02-22,Headphones,Electronics,11046,3,Credit Card,Failed,30,Female,Hyderabad,TN,50,1509,Yes,-32398,,,
+1728,C0728,,,2024-02-21,Tablet,Furniture,6186,2,Cash,Pending,30,Male,Bangalore,MH,-56,348,No,12372,,,
+1729,C0729,,,2024-02-23,Shoes,unknown,8302,2,Debit Card,Pending,20,Male,Unknown,WB,-56,1903,Yes,16604,,,
+1730,C0730,,,2024-03-03,Headphones,Furniture,1601,2,Cash,Failed,30,Male,Kolkata,TN,100,1377,No,3202,,,
+1731,C0731,,,2024-02-29,Wireless Mouse,Fashion,9815,3,UPI,Pending,30,Male,Mumbai,WB,100,1237,No,29445,,,
+1732,C0732,,,2024-03-08,Desk Lamp,Home,14889,2,Debit Card,Completed,20,others,Unknown,TN,0,919,No,29778,,,
+1733,C0733,2024-01-01,2024-01-01,2024-01-08,Pen,Home,12063,4,Debit Card,Completed,30,others,Kolkata,TN,-12,770,No,-17284,2024.0,Monday,January
+1734,C0734,2024-09-01,,2024-01-14,Notebook,Stationery,8074,3,Debit Card,Failed,30,Female,Chennai,MH,0,914,Yes,24222,2024.0,Sunday,September
+1735,C0735,,,2024-02-26,Headphones,Home,1923,4,Cash,Completed,30,others,Mumbai,DL,0,819,Yes,7692,,,
+1736,C0736,,,2024-03-05,Wireless Mouse,Stationery,5357,2,UPI,Completed,30,Male,Kolkata,KA,0,469,No,10714,,,
+1737,C0737,,,2024-02-28,T-shirt,unknown,9600,4,UPI,Completed,30,others,Chennai,MH,-12,1939,Yes,-27136,,,
+1738,C0738,,,2024-01-28,Backpack,Home,7402,1,Debit Card,Pending,21,Female,Unknown,TS,100,1287,No,7402,,,
+1739,C0739,2024-07-01,2024-07-01,2024-01-12,Tablet,Fashion,13159,4,Debit Card,Failed,30,Female,Hyderabad,WB,-12,1037,No,-12900,2024.0,Monday,July
+1740,C0740,,,2024-01-20,Watch,Stationery,13311,2,Credit Card,Completed,18,others,Kolkata,DL,0,1687,Yes,26622,,,
+1741,C0741,2024-07-02,2024-07-02,2024-02-14,Office Chair,Electronics,694,1,Debit Card,Completed,27,Male,Hyderabad,TS,50,909,Yes,694,2024.0,Tuesday,July
+1742,C0742,,,2024-01-27,Office Chair,unknown,2718,3,UPI,Pending,30,others,Hyderabad,TN,-12,1668,No,8154,,,
+1743,C0743,2024-04-02,2024-04-02,2024-02-07,Notebook,Electronics,245,4,Cash,Pending,30,Male,Kolkata,KA,50,361,Yes,980,2024.0,Tuesday,April
+1744,C0744,2024-11-02,2024-11-02,2024-02-16,Tablet,Electronics,8518,1,UPI,Completed,41,Female,Mumbai,TN,50,202,Yes,8518,2024.0,Saturday,November
+1745,C0745,,,2024-02-23,Office Chair,Stationery,9813,2,UPI,Completed,30,others,Kolkata,TS,100,1250,Yes,19626,,,
+1746,C0746,2024-11-02,2024-11-02,2024-02-15,Water Bottle,Fashion,7074,1,UPI,Failed,26,Female,Chennai,TS,-56,1079,Yes,7074,2024.0,Saturday,November
+1747,C0747,,,2024-02-25,Keyboard,Fashion,7256,2,Debit Card,Pending,30,Male,Mumbai,TN,50,679,Yes,14512,,,
+1748,C0748,2024-05-01,,2024-01-09,Wireless Mouse,unknown,6269,3,Cash,Pending,30,others,Unknown,MH,100,463,No,18807,2024.0,Wednesday,May
+1749,C0749,,,2024-03-02,T-shirt,Home,13646,3,Debit Card,Failed,54,Male,Chennai,DL,100,1672,Yes,-24598,,,
+1750,C0750,,,2024-01-20,Keyboard,Stationery,12832,4,UPI,Failed,30,Female,Delhi,TN,0,1118,No,-14208,,,
+1751,C0751,,,2024-01-26,Pen,Fashion,4595,1,Debit Card,Pending,30,Female,Pune,TS,0,1024,Yes,4595,,,
+1752,C0752,,,2024-02-17,Wireless Mouse,Fashion,8962,2,Cash,Pending,30,others,Bangalore,MH,-12,987,No,17924,,,
+1753,C0753,,,2024-02-25,Tablet,Fashion,1723,3,Cash,Completed,30,others,Pune,KA,50,723,No,5169,,,
+1754,C0754,2024-09-01,2024-09-01,2024-01-16,Notebook,Home,7228,2,Cash,Failed,56,others,Hyderabad,WB,-12,296,No,14456,2024.0,Sunday,September
+1755,C0755,,,2024-02-22,T-shirt,Fashion,14503,3,Debit Card,Pending,30,others,Delhi,TN,100,1737,Yes,-22027,,,
+1756,C0756,2024-08-01,2024-08-01,2024-01-17,Office Chair,Fashion,8378,3,Cash,Failed,30,Male,Bangalore,TN,-12,1007,No,25134,2024.0,Thursday,August
+1757,C0757,2024-02-02,2024-02-02,2024-02-09,Wireless Mouse,Electronics,14715,4,Cash,Completed,30,Male,Kolkata,KA,-12,498,No,-6676,2024.0,Friday,February
+1758,C0758,,,2024-02-03,T-shirt,unknown,5668,1,Credit Card,Failed,30,Male,Unknown,WB,100,979,Yes,5668,,,
+1759,C0759,,,2024-02-07,Keyboard,unknown,10849,1,Debit Card,Pending,30,Male,Delhi,TN,-56,344,No,10849,,,
+1760,C0760,,,2024-01-28,T-shirt,Fashion,12408,1,Cash,Completed,30,others,Delhi,TN,0,1024,Yes,12408,,,
+1761,C0761,,,2024-01-31,Backpack,Fashion,5176,2,Credit Card,Failed,30,others,Mumbai,WB,-12,870,No,10352,,,
+1762,C0762,2024-01-01,2024-01-01,2024-01-04,Shoes,unknown,6364,1,Debit Card,Failed,30,others,Chennai,TN,100,1280,Yes,6364,2024.0,Monday,January
+1763,C0763,,,2024-02-03,Shoes,Stationery,10705,2,Debit Card,Failed,33,others,Chennai,KA,-12,74,Yes,21410,,,
+1764,C0764,,,2024-02-26,Water Bottle,Furniture,7310,1,Cash,Failed,30,Female,Pune,TN,0,385,No,7310,,,
+1765,C0765,2024-10-02,2024-10-02,2024-02-18,Office Chair,Stationery,11236,2,Debit Card,Completed,30,others,Pune,DL,-56,1272,Yes,22472,2024.0,Wednesday,October
+1766,C0766,,,2024-01-19,Pen,Furniture,708,2,Cash,Completed,30,others,Hyderabad,KA,0,478,No,1416,,,
+1767,C0767,,,2024-01-22,Shoes,unknown,3814,2,Debit Card,Pending,30,Male,Pune,MH,-12,106,No,7628,,,
+1768,C0768,2024-09-02,2024-09-02,2024-02-15,Wireless Mouse,Home,8625,4,Debit Card,Failed,30,Female,Unknown,MH,-12,1809,No,-31036,2024.0,Monday,September
+1769,C0769,2024-08-01,2024-08-01,2024-01-15,T-shirt,Home,11040,1,Cash,Failed,57,Female,Unknown,TS,-56,1024,No,11040,2024.0,Thursday,August
+1770,C0770,2024-05-02,2024-05-02,2024-02-13,Headphones,Furniture,14501,1,UPI,Pending,30,others,Mumbai,TN,50,1024,Yes,14501,2024.0,Thursday,May
+1771,C0771,2024-02-01,2024-02-01,2024-01-09,Laptop Stand,Electronics,8231,3,Cash,Completed,30,Male,Kolkata,DL,100,270,No,24693,2024.0,Thursday,February
+1772,C0772,,,2024-03-07,Keyboard,Fashion,10612,3,UPI,Failed,30,Male,Pune,WB,50,1024,Yes,31836,,,
+1773,C0773,,,2024-02-29,Headphones,Stationery,10863,4,Debit Card,Pending,30,others,Hyderabad,TN,-12,1195,Yes,-22084,,,
+1774,C0774,,,2024-02-07,Notebook,Furniture,3356,2,Cash,Pending,30,others,Delhi,TN,0,397,No,6712,,,
+1775,C0775,,,2024-02-08,Pen,Stationery,11817,3,Credit Card,Failed,30,others,Chennai,DL,-12,1209,No,-30085,,,
+1776,C0776,2024-09-01,2024-09-01,2024-01-14,Headphones,Electronics,1942,4,Debit Card,Failed,30,others,Bangalore,MH,-12,1553,No,7768,2024.0,Sunday,September
+1777,C0777,,,2024-03-03,Office Chair,Stationery,14870,3,UPI,Pending,46,Male,Kolkata,WB,-56,620,No,-20926,,,
+1778,C0778,2024-07-01,2024-07-01,2024-01-13,Pen,Furniture,1975,1,Debit Card,Failed,30,Female,Bangalore,DL,-12,1473,No,1975,2024.0,Monday,July
+1779,C0779,,,2024-01-30,Office Chair,Stationery,1862,4,UPI,Failed,43,Female,Kolkata,KA,0,853,Yes,7448,,,
+1780,C0780,2024-11-02,2024-11-02,2024-02-18,Backpack,Stationery,9735,2,Cash,Failed,30,Female,Kolkata,DL,50,893,Yes,19470,2024.0,Saturday,November
+1781,C0781,2024-11-02,2024-11-02,2024-02-18,T-shirt,unknown,6460,2,Cash,Completed,30,others,Hyderabad,TS,-56,1593,No,12920,2024.0,Saturday,November
+1782,C0782,2024-09-02,2024-09-02,2024-02-14,Headphones,Stationery,7454,3,Credit Card,Failed,30,Male,Delhi,TN,100,1679,No,22362,2024.0,Monday,September
+1783,C0783,,,2024-02-06,Shoes,Home,12732,3,Debit Card,Completed,30,others,Pune,WB,-12,642,Yes,-27340,,,
+1784,C0784,,,2024-01-31,Notebook,Fashion,6589,3,Credit Card,Failed,30,Female,Mumbai,TS,100,840,Yes,19767,,,
+1785,C0785,,,2024-01-22,Keyboard,Fashion,433,2,Debit Card,Failed,30,Female,Chennai,MH,0,554,Yes,866,,,
+1786,C0786,,,2024-02-23,Pen,Fashion,11535,1,UPI,Pending,30,others,Unknown,KA,-12,1039,Yes,11535,,,
+1787,C0787,,,2024-02-18,Tablet,unknown,972,4,UPI,Failed,30,Female,Unknown,WB,-56,1863,No,3888,,,
+1788,C0788,2024-10-01,2024-10-01,2024-01-19,Backpack,Stationery,9216,3,Debit Card,Pending,30,Female,Bangalore,DL,50,1553,Yes,27648,2024.0,Tuesday,October
+1789,C0789,,,2024-01-31,Pen,unknown,3990,4,UPI,Completed,30,Female,Kolkata,WB,0,210,Yes,15960,,,
+1790,C0790,,,2024-02-04,Pen,Home,6768,2,Cash,Pending,30,Female,Kolkata,DL,50,942,No,13536,,,
+1791,C0791,,,2024-01-30,Shoes,unknown,2925,4,Credit Card,Failed,23,Male,Pune,TS,-12,1290,Yes,11700,,,
+1792,C0792,,,2024-03-02,Notebook,Fashion,11817,4,Credit Card,Completed,30,Male,Delhi,MH,0,504,Yes,-18268,,,
+1793,C0793,2024-09-02,2024-09-02,2024-02-13,Shoes,Home,2428,1,Credit Card,Completed,30,others,Bangalore,TN,-56,737,No,2428,2024.0,Monday,September
+1794,C0794,,,2024-02-05,Notebook,Home,9356,4,Credit Card,Pending,30,Male,Mumbai,TS,50,1024,Yes,-28112,,,
+1795,C0795,2024-03-01,2024-03-01,2024-01-08,Pen,Electronics,14036,3,Cash,Failed,30,others,Kolkata,WB,50,1473,Yes,-23428,2024.0,Friday,March
+1796,C0796,,,2024-01-18,Shoes,Furniture,13349,3,UPI,Failed,38,others,Delhi,WB,50,548,No,-25489,,,
+1797,C0797,,,2024-03-02,Headphones,Electronics,13665,1,Debit Card,Completed,30,Male,Delhi,TN,50,647,No,13665,,,
+1798,C0798,2024-07-02,,2024-02-13,Office Chair,Fashion,3554,4,Cash,Completed,53,Female,Unknown,WB,-12,1768,No,14216,2024.0,Tuesday,July
+1799,C0799,,,2024-01-21,Backpack,Fashion,11668,3,UPI,Completed,30,Male,Kolkata,TS,0,758,Yes,-30532,,,
+1800,C0800,,,2024-01-25,Tablet,Electronics,12676,1,Credit Card,Completed,21,Female,Bangalore,KA,0,1646,Yes,12676,,,
+1801,C0801,,,2024-02-05,Notebook,Furniture,10972,2,UPI,Pending,30,Female,Chennai,DL,-56,622,No,21944,,,
+1802,C0802,2024-12-02,2024-12-02,2024-02-18,Headphones,Stationery,2308,3,UPI,Failed,30,Female,Kolkata,KA,-12,700,No,6924,2024.0,Monday,December
+1803,C0803,,,2024-02-22,Keyboard,unknown,7926,3,UPI,Completed,30,others,Hyderabad,MH,50,1024,No,23778,,,
+1804,C0804,,,2024-02-26,Pen,unknown,13923,4,Cash,Failed,59,Male,Delhi,WB,0,1541,No,-9844,,,
+1805,C0805,2024-07-02,2024-07-02,2024-02-12,Shoes,Fashion,4433,3,UPI,Pending,30,Female,Unknown,TS,-56,1024,No,13299,2024.0,Tuesday,July
+1806,C0806,,,2024-02-02,Shoes,Stationery,7081,3,Debit Card,Failed,30,others,Kolkata,DL,0,326,No,21243,,,
+1807,C0807,,,2024-02-16,T-shirt,unknown,620,3,Cash,Pending,30,Male,Bangalore,MH,0,1050,No,1860,,,
+1808,C0808,,,2024-02-29,Laptop Stand,unknown,13170,4,Cash,Failed,24,Male,Pune,KA,0,1333,Yes,-12856,,,
+1809,C0809,2024-01-01,2024-01-01,2024-01-09,Headphones,Fashion,12743,2,Debit Card,Completed,30,Male,Pune,TN,100,1024,No,25486,2024.0,Monday,January
+1810,C0810,,,2024-02-03,Office Chair,Furniture,11717,2,UPI,Pending,50,others,Unknown,MH,0,424,Yes,23434,,,
+1811,C0811,,,2024-03-07,Watch,Furniture,1369,2,UPI,Completed,30,Male,Unknown,TN,100,1024,No,2738,,,
+1812,C0812,,,2024-02-05,Backpack,Electronics,7373,4,UPI,Pending,43,Male,Mumbai,WB,0,1024,Yes,29492,,,
+1813,C0813,,,2024-02-06,Office Chair,Fashion,1907,1,Cash,Failed,55,others,Kolkata,TS,0,1907,No,1907,,,
+1814,C0814,2024-05-02,2024-05-02,2024-02-10,Headphones,Fashion,9852,4,UPI,Failed,57,Female,Pune,WB,-56,1024,Yes,-26128,2024.0,Thursday,May
+1815,C0815,2024-12-02,2024-12-02,2024-02-19,Watch,unknown,7225,1,Credit Card,Pending,30,others,Mumbai,WB,0,1035,Yes,7225,2024.0,Monday,December
+1816,C0816,,,2024-02-05,Desk Lamp,Furniture,12965,3,UPI,Failed,30,Male,Delhi,TN,0,991,Yes,-26641,,,
+1817,C0817,2024-12-02,2024-12-02,2024-02-21,Tablet,Furniture,9196,3,Cash,Pending,30,Male,Hyderabad,KA,50,1254,Yes,27588,2024.0,Monday,December
+1818,C0818,,,2024-01-28,Pen,Furniture,12516,4,Credit Card,Failed,54,Male,Unknown,DL,50,1307,Yes,-15472,,,
+1819,C0819,,,2024-01-22,Watch,Electronics,7481,3,UPI,Failed,30,Female,Unknown,TS,-12,934,Yes,22443,,,
+1820,C0820,,,2024-02-06,Office Chair,Home,14765,3,Credit Card,Failed,29,Male,Delhi,MH,100,994,Yes,-21241,,,
+1821,C0821,,,2024-01-25,Water Bottle,Electronics,6084,2,Cash,Completed,30,others,Delhi,WB,0,1171,No,12168,,,
+1822,C0822,,,2024-02-27,Pen,Stationery,2667,2,Debit Card,Failed,37,Male,Chennai,TN,-12,99,No,5334,,,
+1823,C0823,2024-07-02,2024-07-02,2024-02-14,Keyboard,Electronics,13120,1,Debit Card,Completed,37,others,Chennai,KA,50,1024,Yes,13120,2024.0,Tuesday,July
+1824,C0824,2024-03-01,2024-03-01,2024-01-06,Headphones,Furniture,14169,4,Debit Card,Completed,30,Male,Chennai,DL,-12,285,Yes,-8860,2024.0,Friday,March
+1825,C0825,,,2024-03-03,Water Bottle,Furniture,8351,4,Cash,Pending,25,Male,Bangalore,DL,100,1166,No,-32132,,,
+1826,C0826,,,2024-02-06,Watch,unknown,7637,1,Cash,Pending,30,others,Chennai,WB,100,85,No,7637,,,
+1827,C0827,2024-06-02,2024-06-02,2024-02-13,Headphones,Stationery,11536,2,UPI,Completed,55,Female,Mumbai,TN,50,432,Yes,23072,2024.0,Sunday,June
+1828,C0828,,,2024-01-30,Pen,unknown,12368,3,Debit Card,Failed,28,Female,Delhi,DL,50,1375,No,-28432,,,
+1829,C0829,2024-01-02,2024-01-02,2024-02-09,Wireless Mouse,unknown,14577,2,Cash,Failed,27,Female,Delhi,DL,-12,1497,Yes,29154,2024.0,Tuesday,January
+1830,C0830,,,2024-02-23,Office Chair,Furniture,3233,4,Credit Card,Pending,30,Female,Hyderabad,TN,-56,1218,Yes,12932,,,
+1831,C0831,2024-01-01,2024-01-01,2024-01-07,Water Bottle,unknown,4970,3,Cash,Pending,59,Male,Kolkata,DL,-56,230,No,14910,2024.0,Monday,January
+1832,C0832,,,2024-02-29,Office Chair,Electronics,11079,1,Cash,Completed,42,others,Hyderabad,MH,100,737,Yes,11079,,,
+1833,C0833,,,2024-01-26,Backpack,Fashion,13273,1,UPI,Completed,32,others,Mumbai,TN,-56,155,Yes,13273,,,
+1834,C0834,,,2024-01-24,Desk Lamp,Stationery,11138,4,Debit Card,Pending,30,others,Delhi,TN,100,89,Yes,-20984,,,
+1835,C0835,,,2024-01-26,Pen,Electronics,7174,2,Credit Card,Pending,30,Female,Kolkata,MH,50,1024,No,14348,,,
+1836,C0836,,,2024-01-22,T-shirt,Home,3159,3,Cash,Pending,30,Male,Unknown,TN,-12,810,Yes,9477,,,
+1837,C0837,2024-04-02,2024-04-02,2024-02-11,Backpack,Electronics,236,1,Cash,Pending,49,Male,Unknown,TN,50,879,Yes,236,2024.0,Tuesday,April
+1838,C0838,2024-09-02,,2024-02-16,Desk Lamp,Fashion,9090,1,UPI,Completed,54,others,Mumbai,KA,-56,1024,Yes,9090,2024.0,Monday,September
+1839,C0839,2024-06-01,2024-06-01,2024-01-15,Notebook,unknown,13354,4,Cash,Pending,30,Female,Pune,DL,-56,1024,Yes,-12120,2024.0,Saturday,June
+1840,C0840,,,2024-01-22,Notebook,Furniture,6189,3,UPI,Completed,25,Male,Delhi,DL,-56,1866,Yes,18567,,,
+1841,C0841,,,2024-01-21,Water Bottle,unknown,102,2,UPI,Pending,30,Male,Mumbai,DL,100,1485,No,204,,,
+1842,C0842,2024-03-01,2024-03-01,2024-01-07,Backpack,Furniture,769,2,UPI,Completed,30,Male,Hyderabad,MH,0,1070,No,1538,2024.0,Friday,March
+1843,C0843,2024-07-02,2024-07-02,2024-02-12,Laptop Stand,Electronics,10295,2,Debit Card,Failed,30,Female,Pune,KA,100,1684,No,20590,2024.0,Tuesday,July
+1844,C0844,2024-10-01,2024-10-01,2024-01-17,Laptop Stand,Stationery,7293,1,Debit Card,Completed,30,Male,Unknown,TN,50,398,No,7293,2024.0,Tuesday,October
+1845,C0845,2024-05-01,,2024-01-12,T-shirt,unknown,3466,3,UPI,Failed,58,Female,Hyderabad,KA,0,336,Yes,10398,2024.0,Wednesday,May
+1846,C0846,,,2024-01-28,T-shirt,Home,3608,3,Credit Card,Pending,30,Female,Delhi,MH,0,437,No,10824,,,
+1847,C0847,,,2024-01-17,Backpack,Fashion,8162,4,Credit Card,Pending,30,Male,Pune,WB,0,386,Yes,32648,,,
+1848,C0848,,,2024-02-26,Wireless Mouse,unknown,960,1,UPI,Completed,30,Female,Bangalore,KA,0,1993,No,960,,,
+1849,C0849,,,2024-03-04,Water Bottle,Stationery,4254,3,Credit Card,Failed,30,others,Unknown,WB,0,1849,No,12762,,,
+1850,C0850,,,2024-03-05,Notebook,Home,4926,3,Cash,Completed,30,Female,Hyderabad,TS,50,1570,No,14778,,,
+1851,C0851,,,2024-02-04,Wireless Mouse,Stationery,3393,3,Credit Card,Completed,19,Female,Unknown,DL,100,807,Yes,10179,,,
+1852,C0852,,,2024-01-23,Laptop Stand,unknown,3407,3,Credit Card,Completed,30,Female,Chennai,KA,100,657,Yes,10221,,,
+1853,C0853,,,2024-02-23,Pen,unknown,2878,3,Credit Card,Failed,30,Male,Bangalore,DL,-12,655,No,8634,,,
+1854,C0854,,,2024-01-26,Notebook,Fashion,11225,3,UPI,Failed,30,Female,Delhi,KA,0,1274,Yes,-31861,,,
+1855,C0855,,,2024-02-28,Water Bottle,Stationery,6672,1,Credit Card,Failed,30,others,Hyderabad,TN,0,433,No,6672,,,
+1856,C0856,,,2024-02-25,Headphones,Electronics,1898,4,UPI,Pending,26,Male,Mumbai,WB,0,1767,Yes,7592,,,
+1857,C0857,,,2024-02-22,Wireless Mouse,Stationery,2836,3,UPI,Completed,51,Female,Mumbai,MH,-56,1793,Yes,8508,,,
+1858,C0858,2024-09-01,2024-09-01,2024-01-17,Laptop Stand,Electronics,1554,1,Cash,Pending,30,others,Chennai,WB,100,1066,Yes,1554,2024.0,Sunday,September
+1859,C0859,,,2024-03-05,Backpack,Electronics,9586,3,UPI,Pending,30,Female,Hyderabad,TN,100,1115,No,28758,,,
+1860,C0860,,,2024-02-27,Wireless Mouse,Home,6466,1,UPI,Failed,30,Female,Mumbai,DL,-12,555,Yes,6466,,,
+1861,C0861,,,2024-02-05,Office Chair,Electronics,8665,3,Cash,Pending,30,others,Kolkata,DL,0,391,Yes,25995,,,
+1862,C0862,,,2024-02-27,Water Bottle,Fashion,8734,4,UPI,Completed,30,Female,Pune,MH,0,1024,No,-30600,,,
+1863,C0863,2024-10-02,2024-10-02,2024-02-15,Water Bottle,Fashion,13732,3,UPI,Failed,41,Male,Kolkata,TS,-56,866,No,-24340,2024.0,Wednesday,October
+1864,C0864,,,2024-01-27,T-shirt,Fashion,9328,4,Debit Card,Completed,30,Female,Delhi,DL,100,920,No,-28224,,,
+1865,C0865,,,2024-02-02,Keyboard,unknown,9271,3,Debit Card,Failed,30,others,Unknown,TS,-12,1101,No,27813,,,
+1866,C0866,2024-02-01,2024-02-01,2024-01-10,T-shirt,Furniture,7588,4,Debit Card,Completed,30,Female,Chennai,WB,0,1799,No,30352,2024.0,Thursday,February
+1867,C0867,,,2024-01-31,Notebook,Home,11989,2,Credit Card,Pending,30,Male,Pune,WB,50,357,Yes,23978,,,
+1868,C0868,,,2024-03-01,Shoes,Furniture,1301,3,Cash,Completed,30,others,Hyderabad,TN,0,1259,No,3903,,,
+1869,C0869,,,2024-03-07,Desk Lamp,Fashion,4941,1,Cash,Pending,30,others,Chennai,WB,50,259,No,4941,,,
+1870,C0870,,,2024-02-23,Pen,Electronics,13305,4,Cash,Pending,33,Male,Mumbai,DL,-12,419,Yes,-12316,,,
+1871,C0871,2024-04-01,2024-04-01,2024-01-11,Shoes,Stationery,9164,1,Cash,Failed,33,Female,Mumbai,DL,-56,233,Yes,9164,2024.0,Monday,April
+1872,C0872,2024-12-01,2024-12-01,2024-01-21,Shoes,Home,8778,3,Credit Card,Failed,30,Female,Hyderabad,DL,-12,1652,Yes,26334,2024.0,Sunday,December
+1873,C0873,,,2024-03-03,Notebook,Furniture,1146,2,Cash,Failed,37,others,Kolkata,WB,0,1433,Yes,2292,,,
+1874,C0874,2024-10-01,2024-10-01,2024-01-17,Keyboard,Furniture,4297,1,Cash,Failed,30,Male,Delhi,TN,-56,1356,No,4297,2024.0,Tuesday,October
+1875,C0875,,,2024-01-21,Tablet,Stationery,12797,1,Cash,Pending,30,Male,Delhi,DL,50,1760,Yes,12797,,,
+1876,C0876,2024-03-02,2024-03-02,2024-02-09,Notebook,unknown,7045,4,Credit Card,Pending,30,Male,Chennai,TN,0,1205,No,28180,2024.0,Saturday,March
+1877,C0877,,,2024-01-28,Notebook,Furniture,9511,1,Credit Card,Completed,30,others,Delhi,DL,0,719,No,9511,,,
+1878,C0878,2024-03-01,2024-03-01,2024-01-11,Desk Lamp,Fashion,13322,4,Debit Card,Pending,30,others,Delhi,TS,0,1542,No,-12248,2024.0,Friday,March
+1879,C0879,2024-02-02,2024-02-02,2024-02-10,Shoes,Furniture,11456,2,Cash,Completed,30,others,Bangalore,MH,50,1375,Yes,22912,2024.0,Friday,February
+1880,C0880,,,2024-01-28,Backpack,Home,11179,1,Debit Card,Completed,23,others,Hyderabad,TN,50,674,Yes,11179,,,
+1881,C0881,2024-12-02,2024-12-02,2024-02-20,Tablet,Stationery,140,2,Cash,Pending,30,others,Chennai,TN,100,788,No,280,2024.0,Monday,December
+1882,C0882,,,2024-01-29,Shoes,Stationery,11865,2,Debit Card,Pending,27,Female,Unknown,TN,50,394,No,23730,,,
+1883,C0883,,,2024-02-26,Shoes,Furniture,4718,4,UPI,Completed,22,Male,Bangalore,TS,100,1963,Yes,18872,,,
+1884,C0884,,,2024-02-21,Laptop Stand,unknown,14441,3,Cash,Completed,30,others,Unknown,KA,0,1934,Yes,-22213,,,
+1885,C0885,2024-05-01,2024-05-01,2024-01-10,Notebook,Home,11041,2,Debit Card,Pending,30,Female,Kolkata,WB,-56,1024,Yes,22082,2024.0,Wednesday,May
+1886,C0886,2024-09-02,2024-09-02,2024-02-16,Tablet,Home,2061,4,Credit Card,Completed,30,Male,Unknown,TS,-56,1675,No,8244,2024.0,Monday,September
+1887,C0887,,,2024-01-22,Watch,unknown,7086,2,Cash,Pending,30,Male,Hyderabad,DL,-56,1024,Yes,14172,,,
+1888,C0888,,,2024-03-02,Headphones,Stationery,8856,3,Cash,Pending,30,Female,Bangalore,WB,100,1769,Yes,26568,,,
+1889,C0889,,,2024-02-23,Desk Lamp,Stationery,7050,4,Debit Card,Completed,30,others,Pune,TS,100,1512,Yes,28200,,,
+1890,C0890,,,2024-01-25,Watch,Home,3954,1,Credit Card,Pending,59,Female,Unknown,WB,0,743,Yes,3954,,,
+1891,C0891,2024-11-02,2024-11-02,2024-02-14,Notebook,Home,4167,2,Cash,Pending,30,others,Unknown,DL,0,1281,No,8334,2024.0,Saturday,November
+1892,C0892,2024-08-01,2024-08-01,2024-01-12,Office Chair,Home,4674,2,Debit Card,Pending,43,Male,Hyderabad,MH,0,1726,Yes,9348,2024.0,Thursday,August
+1893,C0893,,,2024-01-21,Wireless Mouse,Electronics,4641,2,UPI,Failed,23,Male,Unknown,WB,0,212,Yes,9282,,,
+1894,C0894,,,2024-02-23,Pen,Home,12992,2,Cash,Failed,44,Female,Mumbai,MH,-12,1024,No,25984,,,
+1895,C0895,,,2024-01-20,Backpack,Stationery,1065,3,UPI,Pending,23,others,Mumbai,TN,100,1024,Yes,3195,,,
+1896,C0896,2024-05-01,2024-05-01,2024-01-10,T-shirt,Fashion,8034,3,Cash,Failed,30,Female,Delhi,KA,100,75,Yes,24102,2024.0,Wednesday,May
+1897,C0897,,,2024-02-20,Wireless Mouse,Fashion,11845,2,Debit Card,Failed,30,others,Bangalore,MH,100,1024,Yes,23690,,,
+1898,C0898,,,2024-03-04,Keyboard,Furniture,9653,1,Cash,Failed,30,others,Pune,TN,-56,1535,Yes,9653,,,
+1899,C0899,,,2024-01-21,Watch,Electronics,11176,3,UPI,Failed,30,others,Chennai,DL,0,624,Yes,-32008,,,
+1900,C0900,2024-12-02,2024-12-02,2024-02-20,Headphones,Electronics,10708,1,UPI,Pending,30,Male,Hyderabad,TN,50,1988,No,10708,2024.0,Monday,December
+1901,C0901,,,2024-01-26,Shoes,Furniture,12769,4,Credit Card,Failed,30,Male,Delhi,MH,0,1024,Yes,-14460,,,
+1902,C0902,,,2024-01-31,Office Chair,Electronics,12482,3,UPI,Pending,18,others,Delhi,TS,0,404,No,-28090,,,
+1903,C0903,2024-01-02,2024-01-02,2024-02-05,Desk Lamp,Furniture,9393,2,Cash,Completed,30,Male,Unknown,KA,-56,929,Yes,18786,2024.0,Tuesday,January
+1904,C0904,,,2024-01-23,Tablet,unknown,857,3,Cash,Pending,33,Male,Kolkata,TN,0,1024,No,2571,,,
+1905,C0905,,,2024-02-04,Keyboard,Fashion,4574,2,UPI,Completed,45,others,Delhi,TN,-56,1937,No,9148,,,
+1906,C0906,,,2024-02-20,Office Chair,Stationery,807,4,UPI,Pending,41,others,Mumbai,KA,0,1856,No,3228,,,
+1907,C0907,2024-12-02,2024-12-02,2024-02-17,Backpack,Home,3608,1,Credit Card,Failed,30,Male,Unknown,KA,50,1849,No,3608,2024.0,Monday,December
+1908,C0908,2024-07-01,,2024-01-13,Water Bottle,Furniture,5294,1,Credit Card,Failed,33,others,Chennai,DL,50,847,Yes,5294,2024.0,Monday,July
+1909,C0909,2024-10-01,2024-10-01,2024-01-15,Water Bottle,Fashion,5366,1,Credit Card,Failed,30,others,Mumbai,MH,100,472,No,5366,2024.0,Tuesday,October
+1910,C0910,,,2024-03-06,Water Bottle,Furniture,7599,1,Debit Card,Failed,30,others,Mumbai,WB,50,1024,No,7599,,,
+1911,C0911,2024-05-01,2024-05-01,2024-01-10,Notebook,Fashion,2591,4,UPI,Pending,30,Female,Hyderabad,TN,-56,1166,No,10364,2024.0,Wednesday,May
+1912,C0912,,,2024-01-28,Tablet,Fashion,3267,3,Credit Card,Pending,30,Male,Pune,DL,-56,1963,Yes,9801,,,
+1913,C0913,2024-01-02,2024-01-02,2024-02-08,Backpack,Home,9467,4,Debit Card,Completed,23,Male,Delhi,KA,100,673,No,-27668,2024.0,Tuesday,January
+1914,C0914,,,2024-03-03,Tablet,unknown,3227,3,UPI,Completed,30,Female,Delhi,WB,100,1169,Yes,9681,,,
+1915,C0915,2024-04-01,,2024-01-12,Laptop Stand,Home,11138,1,UPI,Pending,30,others,Delhi,TS,0,1974,No,11138,2024.0,Monday,April
+1916,C0916,2024-01-02,,2024-02-07,Watch,Fashion,7751,1,Cash,Failed,37,Female,Chennai,TN,100,199,No,7751,2024.0,Tuesday,January
+1917,C0917,,,2024-02-24,Office Chair,unknown,1022,3,Cash,Completed,30,Female,Hyderabad,MH,-12,1588,No,3066,,,
+1918,C0918,2024-09-01,2024-09-01,2024-01-14,Office Chair,Home,13891,1,Debit Card,Completed,30,others,Hyderabad,MH,-12,890,Yes,13891,2024.0,Sunday,September
+1919,C0919,,,2024-01-29,Office Chair,Fashion,174,3,Credit Card,Pending,22,others,Mumbai,TN,-12,1120,Yes,522,,,
+1920,C0920,,,2024-02-26,Office Chair,Electronics,3021,2,UPI,Failed,42,Female,Hyderabad,DL,0,1659,Yes,6042,,,
+1921,C0921,,,2024-01-18,Wireless Mouse,Furniture,11807,2,Cash,Pending,30,Male,Pune,TN,-56,424,Yes,23614,,,
+1922,C0922,2024-10-02,2024-10-02,2024-02-15,Water Bottle,Electronics,8357,4,UPI,Failed,30,others,Bangalore,TN,50,1851,Yes,-32108,2024.0,Wednesday,October
+1923,C0923,2024-04-02,2024-04-02,2024-02-11,T-shirt,Home,1670,1,UPI,Failed,30,Female,Pune,DL,100,734,No,1670,2024.0,Tuesday,April
+1924,C0924,2024-07-01,2024-07-01,2024-01-12,Notebook,Fashion,13809,2,Debit Card,Completed,19,Female,Mumbai,TS,0,893,Yes,27618,2024.0,Monday,July
+1925,C0925,,,2024-03-02,Water Bottle,Furniture,6247,3,Debit Card,Completed,28,Female,Kolkata,MH,50,833,Yes,18741,,,
+1926,C0926,,,2024-02-24,Keyboard,Stationery,12820,1,Cash,Completed,43,others,Delhi,TN,100,705,No,12820,,,
+1927,C0927,2024-06-01,2024-06-01,2024-01-12,Backpack,Furniture,4636,3,Credit Card,Completed,59,Female,Bangalore,TS,100,1024,Yes,13908,2024.0,Saturday,June
+1928,C0928,2024-12-01,2024-12-01,2024-01-18,Backpack,Fashion,5927,2,Debit Card,Pending,30,Male,Kolkata,DL,100,876,No,11854,2024.0,Sunday,December
+1929,C0929,,,2024-02-04,Keyboard,Home,2109,1,Cash,Pending,34,Male,Hyderabad,KA,-56,1136,No,2109,,,
+1930,C0930,,,2024-01-24,Watch,unknown,139,4,Debit Card,Failed,30,Female,Delhi,TS,100,845,Yes,556,,,
+1931,C0931,,,2024-02-29,Headphones,Stationery,9167,3,Credit Card,Pending,33,Male,Kolkata,DL,50,1855,No,27501,,,
+1932,C0932,2024-10-01,2024-10-01,2024-01-19,Headphones,Home,7397,4,UPI,Pending,30,others,Hyderabad,WB,100,846,Yes,29588,2024.0,Tuesday,October
+1933,C0933,2024-03-01,2024-03-01,2024-01-11,Wireless Mouse,Furniture,12255,4,Debit Card,Completed,30,others,Unknown,DL,-12,510,No,-16516,2024.0,Friday,March
+1934,C0934,2024-11-02,2024-11-02,2024-02-18,Tablet,Furniture,10316,3,Cash,Pending,30,others,Kolkata,KA,-12,1733,Yes,30948,2024.0,Saturday,November
+1935,C0935,,,2024-02-01,Office Chair,Home,4019,2,Cash,Pending,30,others,Delhi,MH,100,833,Yes,8038,,,
+1936,C0936,,,2024-01-24,Headphones,Electronics,94,3,Debit Card,Completed,30,others,Pune,DL,-12,83,Yes,282,,,
+1937,C0937,,,2024-01-22,T-shirt,Fashion,14229,2,Credit Card,Completed,53,Female,Mumbai,TN,100,890,No,28458,,,
+1938,C0938,2024-08-02,2024-08-02,2024-02-15,Keyboard,Stationery,13911,2,Debit Card,Pending,32,others,Pune,WB,-56,490,Yes,27822,2024.0,Friday,August
+1939,C0939,,,2024-01-26,Backpack,Home,3171,2,Cash,Failed,22,Male,Hyderabad,TS,-12,965,Yes,6342,,,
+1940,C0940,,,2024-01-29,Headphones,Furniture,3798,2,Debit Card,Pending,30,others,Unknown,TS,0,1024,Yes,7596,,,
+1941,C0941,,,2024-02-06,Pen,Fashion,5979,1,Credit Card,Failed,30,Female,Chennai,DL,0,1680,No,5979,,,
+1942,C0942,2024-07-01,,2024-01-13,Notebook,Home,10767,3,Credit Card,Pending,30,Female,Unknown,DL,50,490,No,32301,2024.0,Monday,July
+1943,C0943,,,2024-01-26,Headphones,Furniture,9872,1,Credit Card,Completed,49,Male,Chennai,TN,50,1907,Yes,9872,,,
+1944,C0944,,,2024-03-04,Pen,unknown,6387,4,Debit Card,Pending,41,others,Delhi,TS,0,1858,Yes,25548,,,
+1945,C0945,2024-01-02,2024-01-02,2024-02-09,Pen,Home,976,3,Debit Card,Completed,41,Female,Delhi,DL,100,178,Yes,2928,2024.0,Tuesday,January
+1946,C0946,2024-11-01,2024-11-01,2024-01-20,Water Bottle,Home,10293,3,Cash,Completed,30,Male,Kolkata,WB,-56,1952,No,30879,2024.0,Friday,November
+1947,C0947,,,2024-02-24,Backpack,Stationery,7442,3,UPI,Failed,45,others,Hyderabad,WB,-56,1041,No,22326,,,
+1948,C0948,2024-01-01,2024-01-01,2024-01-09,T-shirt,unknown,5350,2,Debit Card,Completed,30,others,Delhi,MH,0,1459,No,10700,2024.0,Monday,January
+1949,C0949,2024-11-02,,2024-02-17,Notebook,unknown,4092,4,UPI,Pending,30,Female,Kolkata,MH,50,542,Yes,16368,2024.0,Saturday,November
+1950,C0950,2024-03-01,2024-03-01,2024-01-09,Watch,unknown,2892,1,Cash,Failed,30,Female,Pune,MH,50,1890,Yes,2892,2024.0,Friday,March
+1951,C0951,,,2024-01-23,Watch,Home,2127,4,Cash,Completed,55,Female,Hyderabad,TN,50,1869,Yes,8508,,,
+1952,C0952,,,2024-01-29,Wireless Mouse,unknown,8685,2,Debit Card,Completed,30,Male,Unknown,DL,-56,1810,Yes,17370,,,
+1953,C0953,,,2024-01-17,Office Chair,Electronics,2400,1,Credit Card,Pending,30,Male,Unknown,DL,0,1310,No,2400,,,
+1954,C0954,,,2024-01-28,Notebook,Home,6947,3,Credit Card,Failed,44,others,Kolkata,TS,0,1626,Yes,20841,,,
+1955,C0955,,,2024-01-21,Watch,Stationery,11914,2,UPI,Completed,30,Female,Chennai,KA,50,1497,Yes,23828,,,
+1956,C0956,2024-09-01,,2024-01-13,Shoes,Stationery,8763,4,Credit Card,Failed,51,others,Unknown,TS,50,1761,Yes,-30484,2024.0,Sunday,September
+1957,C0957,,,2024-01-28,Desk Lamp,Stationery,4723,1,UPI,Failed,53,Female,Delhi,TN,100,1481,No,4723,,,
+1958,C0958,,,2024-02-29,Watch,Fashion,9936,1,Debit Card,Failed,30,others,Mumbai,WB,0,1267,No,9936,,,
+1959,C0959,,,2024-02-06,Office Chair,Stationery,10902,4,Credit Card,Failed,30,others,Chennai,TN,-56,174,Yes,-21928,,,
+1960,C0960,2024-08-02,2024-08-02,2024-02-12,Backpack,Stationery,2719,2,Debit Card,Completed,54,Female,Kolkata,TS,-56,1731,No,5438,2024.0,Friday,August
+1961,C0961,,,2024-01-29,Laptop Stand,unknown,5297,2,Credit Card,Failed,29,Female,Chennai,KA,100,1223,No,10594,,,
+1962,C0962,,,2024-03-03,Backpack,Home,9950,4,UPI,Pending,39,Male,Kolkata,TN,0,255,No,-25736,,,
+1963,C0963,,,2024-01-22,Shoes,Furniture,4585,1,Credit Card,Pending,30,Female,Unknown,WB,100,990,Yes,4585,,,
+1964,C0964,2024-05-02,2024-05-02,2024-02-11,Laptop Stand,Furniture,712,4,Debit Card,Completed,30,Female,Chennai,DL,-12,748,Yes,2848,2024.0,Thursday,May
+1965,C0965,2024-05-01,2024-05-01,2024-01-10,Office Chair,Furniture,5631,3,Credit Card,Pending,30,Female,Bangalore,WB,-12,1791,Yes,16893,2024.0,Wednesday,May
+1966,C0966,2024-06-01,2024-06-01,2024-01-13,Water Bottle,Electronics,7816,2,Cash,Failed,30,others,Delhi,TN,50,1631,Yes,15632,2024.0,Saturday,June
+1967,C0967,2024-01-02,2024-01-02,2024-02-09,Headphones,Electronics,11714,1,UPI,Completed,51,Male,Delhi,KA,50,1024,Yes,11714,2024.0,Tuesday,January
+1968,C0968,2024-05-01,,2024-01-10,Desk Lamp,Fashion,421,3,UPI,Pending,30,others,Bangalore,TS,0,817,No,1263,2024.0,Wednesday,May
+1969,C0969,,,2024-03-05,Office Chair,unknown,914,1,UPI,Completed,30,Male,Kolkata,DL,-56,1428,Yes,914,,,
+1970,C0970,,,2024-01-26,Backpack,Home,6444,4,Debit Card,Failed,30,others,Chennai,MH,-56,1718,Yes,25776,,,
+1971,C0971,2024-09-01,2024-09-01,2024-01-12,Laptop Stand,Fashion,7824,2,Cash,Failed,19,Male,Hyderabad,DL,50,886,Yes,15648,2024.0,Sunday,September
+1972,C0972,,,2024-03-05,Wireless Mouse,unknown,14457,3,Credit Card,Failed,30,Male,Chennai,TN,-12,1797,Yes,-22165,,,
+1973,C0973,,,2024-02-20,Keyboard,Stationery,14296,3,Cash,Completed,41,others,Hyderabad,TS,0,1998,Yes,-22648,,,
+1974,C0974,,,2024-02-29,Shoes,Electronics,11845,2,Credit Card,Failed,20,Female,Hyderabad,TN,0,242,Yes,23690,,,
+1975,C0975,,,2024-03-01,Shoes,Electronics,6018,2,UPI,Failed,30,others,Chennai,WB,0,901,No,12036,,,
+1976,C0976,2024-06-01,2024-06-01,2024-01-11,Pen,unknown,3794,3,Credit Card,Completed,52,Female,Bangalore,KA,-12,758,No,11382,2024.0,Saturday,June
+1977,C0977,,,2024-02-02,Laptop Stand,Electronics,3194,3,Cash,Failed,30,Female,Mumbai,TS,0,292,No,9582,,,
+1978,C0978,,,2024-03-01,Pen,Stationery,6878,3,Credit Card,Completed,30,others,Pune,TN,-56,1982,No,20634,,,
+1979,C0979,,,2024-03-06,Watch,Fashion,10341,3,Cash,Completed,39,others,Pune,MH,0,1116,No,31023,,,
+1980,C0980,,,2024-01-24,Water Bottle,Stationery,3873,3,Cash,Failed,30,Female,Bangalore,DL,100,1992,No,11619,,,
+1981,C0981,2024-12-02,2024-12-02,2024-02-18,Pen,Stationery,4282,4,Credit Card,Completed,30,others,Mumbai,DL,-12,801,No,17128,2024.0,Monday,December
+1982,C0982,2024-08-02,2024-08-02,2024-02-16,Headphones,Home,5376,3,Cash,Completed,30,others,Pune,TN,50,1852,Yes,16128,2024.0,Friday,August
+1983,C0983,,,2024-02-01,Headphones,Home,11095,2,Cash,Pending,30,others,Unknown,TS,0,1521,Yes,22190,,,
+1984,C0984,2024-06-01,2024-06-01,2024-01-13,Backpack,Home,4887,1,Credit Card,Failed,30,others,Bangalore,TS,50,1293,No,4887,2024.0,Saturday,June
+1985,C0985,2024-01-01,2024-01-01,2024-01-08,Headphones,Fashion,14437,2,Debit Card,Pending,30,Female,Hyderabad,MH,100,316,No,28874,2024.0,Monday,January
+1986,C0986,2024-08-02,2024-08-02,2024-02-14,Shoes,Fashion,10186,4,Debit Card,Pending,30,Male,Hyderabad,TS,-56,1943,No,-24792,2024.0,Friday,August
+1987,C0987,,,2024-02-22,Office Chair,Furniture,1702,1,UPI,Failed,30,others,Unknown,TS,-12,769,Yes,1702,,,
+1988,C0988,,,2024-02-29,Pen,Fashion,8622,2,Credit Card,Completed,21,Female,Delhi,KA,-56,1148,No,17244,,,
+1989,C0989,2024-01-02,2024-01-02,2024-02-05,Headphones,Home,10812,4,UPI,Failed,58,Male,Bangalore,DL,-56,1288,No,-22288,2024.0,Tuesday,January
+1990,C0990,,,2024-02-20,T-shirt,Electronics,7757,3,Debit Card,Pending,30,others,Delhi,KA,-56,970,No,23271,,,
+1991,C0991,,,2024-02-28,T-shirt,Furniture,7058,4,Debit Card,Failed,30,Male,Pune,DL,0,383,No,28232,,,
+1992,C0992,2024-04-02,2024-04-02,2024-02-11,Notebook,Home,322,3,UPI,Pending,33,others,Mumbai,TS,100,1823,No,966,2024.0,Tuesday,April
+1993,C0993,,,2024-02-06,Office Chair,Fashion,14464,2,Cash,Failed,42,others,Hyderabad,WB,0,996,No,28928,,,
+1994,C0994,2024-07-02,2024-07-02,2024-02-13,Tablet,unknown,13920,1,Credit Card,Pending,55,others,Delhi,DL,-56,1393,No,13920,2024.0,Tuesday,July
+1995,C0995,,,2024-01-27,Notebook,unknown,3640,2,Credit Card,Completed,30,others,Mumbai,MH,100,1795,No,7280,,,
+1996,C0996,,,2024-02-22,Tablet,Home,12987,1,Credit Card,Completed,24,Female,Pune,WB,50,1569,Yes,12987,,,
+1997,C0997,,,2024-02-25,T-shirt,Home,13157,1,Debit Card,Pending,18,Female,Chennai,WB,50,1821,Yes,13157,,,
+1998,C0998,,,2024-02-29,Pen,Furniture,9154,4,Credit Card,Completed,43,Female,Delhi,MH,0,1333,Yes,-28920,,,
+1999,C0999,2024-01-01,2024-01-01,2024-01-07,Water Bottle,Stationery,12794,1,Cash,Completed,30,Female,Kolkata,WB,-12,1593,No,12794,2024.0,Monday,January
+2000,C1000,,,2024-02-01,Shoes,Fashion,14307,4,Credit Card,Pending,44,Male,Kolkata,TS,-56,1617,Yes,-8308,,,
+2001,C1001,,,2024-01-18,Laptop Stand,Electronics,5325,4,Cash,Completed,30,Female,Hyderabad,WB,100,577,Yes,21300,,,
+2002,C1002,2024-04-02,2024-04-02,2024-02-11,Desk Lamp,Furniture,7404,3,UPI,Pending,30,others,Pune,DL,0,470,Yes,22212,2024.0,Tuesday,April
+2003,C1003,,,2024-01-23,Pen,Electronics,8161,3,Cash,Pending,30,Male,Chennai,WB,-56,1717,No,24483,,,
+2004,C1004,,,2024-02-05,Headphones,Home,5235,4,UPI,Completed,30,others,Pune,MH,0,271,No,20940,,,
+2005,C1005,2024-05-02,2024-05-02,2024-02-10,T-shirt,Fashion,742,3,Credit Card,Pending,24,Male,Delhi,TS,100,302,No,2226,2024.0,Thursday,May
+2006,C1006,2024-01-01,2024-01-01,2024-01-07,Desk Lamp,Furniture,10123,3,Debit Card,Completed,43,Male,Hyderabad,TS,0,1822,No,30369,2024.0,Monday,January
+2007,C1007,2024-06-01,2024-06-01,2024-01-13,Wireless Mouse,Fashion,9977,4,Debit Card,Pending,39,Male,Mumbai,MH,50,68,No,-25628,2024.0,Saturday,June
+2008,C1008,2024-06-02,2024-06-02,2024-02-14,Tablet,unknown,13903,1,Credit Card,Completed,59,others,Hyderabad,TS,0,82,No,13903,2024.0,Sunday,June
+2009,C1009,2024-10-01,2024-10-01,2024-01-16,T-shirt,Furniture,7847,2,Credit Card,Failed,30,Female,Pune,WB,50,1496,No,15694,2024.0,Tuesday,October
+2010,C1010,2024-09-01,,2024-01-17,Backpack,Electronics,9085,3,Credit Card,Pending,46,others,Chennai,KA,-12,1234,Yes,27255,2024.0,Sunday,September
+2011,C1011,2024-12-02,2024-12-02,2024-02-20,Headphones,Stationery,8512,2,Debit Card,Completed,30,others,Pune,TS,0,1958,Yes,17024,2024.0,Monday,December
+2012,C1012,,,2024-02-18,Watch,Furniture,2356,3,UPI,Failed,30,others,Unknown,TN,-56,1821,No,7068,,,
+2013,C1013,2024-07-02,2024-07-02,2024-02-11,Pen,Furniture,14749,3,UPI,Completed,30,Male,Unknown,TS,50,427,No,-21289,2024.0,Tuesday,July
+2014,C1014,2024-11-01,,2024-01-17,Shoes,Stationery,11509,1,Debit Card,Failed,30,others,Delhi,DL,50,654,No,11509,2024.0,Friday,November
+2015,C1015,,,2024-01-29,Laptop Stand,Home,3293,3,Credit Card,Completed,30,Female,Hyderabad,TN,0,1499,No,9879,,,
+2016,C1016,,,2024-01-30,Tablet,Fashion,11398,3,UPI,Failed,30,others,Hyderabad,TN,100,1936,No,-31342,,,
+2017,C1017,,,2024-01-22,Watch,Electronics,8465,4,Debit Card,Failed,30,others,Unknown,DL,-12,1003,Yes,-31676,,,
+2018,C1018,,,2024-02-22,Pen,unknown,2824,1,Cash,Pending,30,others,Hyderabad,DL,-12,1126,Yes,2824,,,
+2019,C1019,2024-01-02,2024-01-02,2024-02-07,Keyboard,unknown,11564,3,Debit Card,Completed,30,Female,Bangalore,TN,-56,974,Yes,-30844,2024.0,Tuesday,January
+2020,C1020,,,2024-03-06,Laptop Stand,unknown,13700,2,Cash,Failed,30,Male,Pune,TS,-56,78,Yes,27400,,,
+2021,C1021,,,2024-01-23,Pen,Electronics,2720,2,UPI,Pending,30,Male,Hyderabad,WB,0,1422,No,5440,,,
+2022,C1022,,,2024-01-25,Headphones,Electronics,8581,3,Debit Card,Completed,21,others,Hyderabad,TS,0,1764,No,25743,,,
+2023,C1023,,,2024-01-30,Tablet,Furniture,13497,3,Credit Card,Completed,30,Male,Hyderabad,TN,-56,1406,Yes,-25045,,,
+2024,C1024,2024-03-01,2024-03-01,2024-01-09,Water Bottle,Fashion,6527,1,Cash,Failed,30,Male,Chennai,TN,50,64,Yes,6527,2024.0,Friday,March
+2025,C1025,2024-07-01,2024-07-01,2024-01-12,Keyboard,Fashion,3546,2,UPI,Failed,30,others,Chennai,TS,-56,162,No,7092,2024.0,Monday,July
+2026,C1026,2024-06-02,,2024-02-10,Pen,Furniture,9756,4,Credit Card,Failed,30,Female,Kolkata,MH,100,1001,Yes,-26512,2024.0,Sunday,June
+2027,C1027,,,2024-02-22,Laptop Stand,Home,14397,1,Debit Card,Completed,30,Female,Kolkata,WB,50,1773,No,14397,,,
+2028,C1028,,,2024-01-30,Keyboard,Fashion,8661,1,UPI,Pending,30,Female,Unknown,TS,0,1024,Yes,8661,,,
+2029,C1029,2024-12-02,2024-12-02,2024-02-20,Desk Lamp,unknown,9692,1,Debit Card,Failed,30,Female,Mumbai,MH,0,1263,No,9692,2024.0,Monday,December
+2030,C1030,,,2024-01-21,Wireless Mouse,unknown,10947,3,Debit Card,Failed,30,Male,Bangalore,WB,50,1024,Yes,-32695,,,
+2031,C1031,,,2024-02-25,Keyboard,Fashion,14617,4,UPI,Pending,30,Male,Delhi,TN,50,781,No,-7068,,,
+2032,C1032,2024-02-02,2024-02-02,2024-02-06,Keyboard,Furniture,5139,4,UPI,Failed,20,others,Mumbai,MH,0,1024,Yes,20556,2024.0,Friday,February
+2033,C1033,,,2024-02-03,Keyboard,Fashion,3390,1,Cash,Failed,30,Male,Delhi,TN,-56,197,Yes,3390,,,
+2034,C1034,,,2024-02-28,Tablet,Home,9331,2,Debit Card,Failed,30,Male,Kolkata,MH,50,544,Yes,18662,,,
+2035,C1035,,,2024-01-17,Office Chair,unknown,3560,3,Debit Card,Completed,36,Male,Delhi,TN,0,84,Yes,10680,,,
+2036,C1036,2024-08-02,2024-08-02,2024-02-12,Keyboard,unknown,6943,2,Cash,Pending,30,others,Kolkata,WB,-12,282,Yes,13886,2024.0,Friday,August
+2037,C1037,2024-01-01,,2024-01-08,Keyboard,Furniture,11176,2,Cash,Failed,30,others,Hyderabad,MH,0,1513,No,22352,2024.0,Monday,January
+2038,C1038,,,2024-02-29,Tablet,Home,6269,3,Debit Card,Pending,45,Female,Mumbai,TS,0,1933,Yes,18807,,,
+2039,C1039,,,2024-03-05,Shoes,Fashion,3012,4,Debit Card,Failed,30,Female,Kolkata,TS,-12,459,Yes,12048,,,
+2040,C1040,2024-04-02,2024-04-02,2024-02-10,Headphones,Home,1241,4,UPI,Pending,55,Female,Mumbai,KA,100,1024,No,4964,2024.0,Tuesday,April
+2041,C1041,,,2024-01-20,Headphones,Stationery,6503,2,Credit Card,Pending,30,Female,Bangalore,WB,0,1024,No,13006,,,
+2042,C1042,,,2024-02-05,Shoes,Fashion,8926,2,UPI,Completed,30,others,Hyderabad,DL,0,285,Yes,17852,,,
+2043,C1043,,,2024-03-04,Office Chair,unknown,2891,4,Debit Card,Failed,38,Male,Chennai,KA,100,1994,No,11564,,,
+2044,C1044,2024-10-02,2024-10-02,2024-02-15,Headphones,unknown,12401,3,UPI,Completed,30,Male,Unknown,DL,0,1425,No,-28333,2024.0,Wednesday,October
+2045,C1045,,,2024-02-04,Pen,Furniture,3779,3,Credit Card,Completed,30,others,Delhi,MH,0,1298,No,11337,,,
+2046,C1046,,,2024-01-26,Pen,Fashion,4958,4,Cash,Completed,30,Female,Hyderabad,WB,-56,1161,No,19832,,,
+2047,C1047,,,2024-02-27,Headphones,Furniture,731,3,Cash,Pending,37,Male,Unknown,TS,100,396,Yes,2193,,,
+2048,C1048,2024-06-01,2024-06-01,2024-01-11,Tablet,Fashion,4390,1,UPI,Pending,30,Female,Kolkata,KA,0,582,Yes,4390,2024.0,Saturday,June
+2049,C1049,,,2024-02-02,Headphones,unknown,11490,3,Cash,Completed,30,Female,Unknown,KA,-12,150,No,-31066,,,
+2050,C1050,,,2024-02-29,Pen,Furniture,11714,4,Cash,Completed,30,Male,Bangalore,TN,100,1610,Yes,-18680,,,
+2051,C1051,,,2024-03-02,Tablet,unknown,2231,3,Debit Card,Completed,55,Female,Pune,DL,0,951,Yes,6693,,,
+2052,C1052,,,2024-02-20,Desk Lamp,Fashion,13529,3,Credit Card,Pending,30,others,Kolkata,TN,50,1298,No,-24949,,,
+2053,C1053,,,2024-01-30,Tablet,Stationery,6129,1,Cash,Pending,30,Male,Bangalore,KA,0,1822,Yes,6129,,,
+2054,C1054,2024-04-02,2024-04-02,2024-02-08,Desk Lamp,Furniture,6165,1,Credit Card,Failed,30,Female,Delhi,WB,-56,394,No,6165,2024.0,Tuesday,April
+2055,C1055,,,2024-01-24,Keyboard,Fashion,14276,3,Credit Card,Failed,30,Female,Kolkata,KA,50,1098,Yes,-22708,,,
+2056,C1056,,,2024-01-22,Watch,Stationery,11130,1,UPI,Failed,30,Male,Bangalore,KA,50,1988,No,11130,,,
+2057,C1057,2024-02-02,2024-02-02,2024-02-09,Desk Lamp,Fashion,1512,2,Credit Card,Completed,30,Female,Unknown,DL,50,394,No,3024,2024.0,Friday,February
+2058,C1058,,,2024-02-22,Backpack,Electronics,5803,2,Debit Card,Completed,30,Male,Chennai,WB,-12,922,Yes,11606,,,
+2059,C1059,,,2024-02-23,Tablet,Fashion,1083,2,Cash,Completed,30,others,Mumbai,WB,-12,1005,No,2166,,,
+2060,C1060,,,2024-01-27,Wireless Mouse,Home,528,3,Credit Card,Failed,30,Female,Bangalore,WB,50,240,No,1584,,,
+2061,C1061,2024-09-02,2024-09-02,2024-02-16,Pen,Stationery,13498,2,Credit Card,Completed,30,others,Unknown,WB,0,1282,No,26996,2024.0,Monday,September
+2062,C1062,,,2024-01-23,Backpack,unknown,6058,4,Cash,Failed,30,others,Kolkata,TS,-12,296,Yes,24232,,,
+2063,C1063,2024-05-01,2024-05-01,2024-01-11,Headphones,Stationery,672,2,Cash,Failed,46,Male,Hyderabad,WB,0,574,No,1344,2024.0,Wednesday,May
+2064,C1064,2024-04-01,2024-04-01,2024-01-12,Laptop Stand,Stationery,11502,3,UPI,Completed,30,others,Kolkata,MH,0,1024,No,-31030,2024.0,Monday,April
+2065,C1065,2024-08-01,2024-08-01,2024-01-13,Notebook,Stationery,13327,1,Credit Card,Completed,30,Male,Mumbai,KA,-12,1684,No,13327,2024.0,Thursday,August
+2066,C1066,2024-06-02,2024-06-02,2024-02-10,Watch,Electronics,9429,4,UPI,Failed,30,Male,Delhi,MH,0,1341,Yes,-27820,2024.0,Sunday,June
+2067,C1067,2024-06-02,,2024-02-13,Notebook,Stationery,12329,1,Cash,Pending,30,Female,Chennai,DL,0,1024,Yes,12329,2024.0,Sunday,June
+2068,C1068,2024-02-01,2024-02-01,2024-01-09,Keyboard,Home,840,3,Debit Card,Failed,30,Female,Hyderabad,WB,50,1905,No,2520,2024.0,Thursday,February
+2069,C1069,2024-08-02,2024-08-02,2024-02-15,Pen,Home,11519,2,Debit Card,Pending,22,Female,Chennai,WB,-56,784,No,23038,2024.0,Friday,August
+2070,C1070,,,2024-01-31,T-shirt,Stationery,9029,4,UPI,Completed,30,others,Hyderabad,TN,-56,542,Yes,-29420,,,
+2071,C1071,2024-02-01,2024-02-01,2024-01-09,Headphones,Stationery,13995,3,UPI,Completed,30,Male,Delhi,KA,-12,1179,Yes,-23551,2024.0,Thursday,February
+2072,C1072,,,2024-03-01,Wireless Mouse,Furniture,10987,3,Debit Card,Failed,30,Male,Bangalore,TN,100,1660,No,-32575,,,
+2073,C1073,,,2024-02-28,Wireless Mouse,Electronics,14087,3,Debit Card,Pending,30,Male,Hyderabad,WB,-12,943,Yes,-23275,,,
+2074,C1074,,,2024-02-20,Notebook,unknown,2421,3,Cash,Pending,30,Male,Bangalore,TS,0,1565,No,7263,,,
+2075,C1075,,,2024-02-29,Wireless Mouse,Home,5636,2,Debit Card,Pending,53,others,Bangalore,WB,0,1592,Yes,11272,,,
+2076,C1076,,,2024-02-04,Pen,Stationery,1217,3,Credit Card,Pending,57,others,Pune,TN,100,1764,Yes,3651,,,
+2077,C1077,2024-08-01,2024-08-01,2024-01-15,T-shirt,Stationery,6788,2,UPI,Completed,30,others,Unknown,TS,0,1776,Yes,13576,2024.0,Thursday,August
+2078,C1078,,,2024-02-19,Pen,Stationery,10835,4,Credit Card,Completed,30,Male,Bangalore,TN,100,1024,No,-22196,,,
+2079,C1079,2024-06-01,2024-06-01,2024-01-14,T-shirt,Home,3247,1,UPI,Failed,30,others,Hyderabad,TS,0,735,No,3247,2024.0,Saturday,June
+2080,C1080,,,2024-01-30,Office Chair,unknown,11696,3,UPI,Completed,51,others,Chennai,KA,100,1357,No,-30448,,,
+2081,C1081,2024-03-01,,2024-01-12,Desk Lamp,Fashion,6271,3,Cash,Pending,43,Female,Kolkata,KA,0,1024,Yes,18813,2024.0,Friday,March
+2082,C1082,,,2024-02-22,Shoes,Stationery,13689,3,Credit Card,Pending,30,Female,Pune,MH,-56,1185,Yes,-24469,,,
+2083,C1083,2024-01-02,2024-01-02,2024-02-07,Desk Lamp,unknown,13688,1,Cash,Completed,30,Male,Pune,WB,0,718,No,13688,2024.0,Tuesday,January
+2084,C1084,2024-08-01,2024-08-01,2024-01-15,Keyboard,Home,11348,3,Cash,Failed,30,others,Kolkata,TS,-12,1024,No,-31492,2024.0,Thursday,August
+2085,C1085,,,2024-02-28,Notebook,Furniture,14386,3,Credit Card,Completed,33,Male,Unknown,DL,-56,1303,Yes,-22378,,,
+2086,C1086,2024-07-01,2024-07-01,2024-01-12,Notebook,Furniture,13484,3,Debit Card,Failed,30,Male,Unknown,DL,-12,1958,Yes,-25084,2024.0,Monday,July
+2087,C1087,2024-02-02,2024-02-02,2024-02-09,Desk Lamp,Electronics,2262,1,UPI,Pending,34,Male,Hyderabad,TS,0,1812,Yes,2262,2024.0,Friday,February
+2088,C1088,,,2024-02-22,Pen,Furniture,421,3,Cash,Failed,30,Female,Hyderabad,DL,100,1024,Yes,1263,,,
+2089,C1089,,,2024-02-29,Shoes,Home,1390,3,UPI,Completed,48,others,Delhi,KA,50,1858,No,4170,,,
+2090,C1090,,,2024-03-06,Headphones,Electronics,9315,2,Credit Card,Failed,30,Male,Mumbai,WB,-12,1571,Yes,18630,,,
+2091,C1091,,,2024-01-22,Keyboard,Stationery,6464,2,Credit Card,Pending,30,Female,Chennai,TS,0,296,Yes,12928,,,
+2092,C1092,2024-08-01,,2024-01-15,Headphones,Home,4847,3,Cash,Pending,30,Female,Delhi,MH,100,1434,No,14541,2024.0,Thursday,August
+2093,C1093,2024-03-02,2024-03-02,2024-02-09,Headphones,Fashion,13090,1,Credit Card,Failed,18,others,Bangalore,MH,-56,595,Yes,13090,2024.0,Saturday,March
+2094,C1094,,,2024-01-19,Laptop Stand,Electronics,7315,2,UPI,Pending,30,Male,Delhi,TN,-12,1024,No,14630,,,
+2095,C1095,,,2024-02-07,Keyboard,Home,9162,2,UPI,Failed,31,Female,Kolkata,MH,0,441,Yes,18324,,,
+2096,C1096,,,2024-02-01,Notebook,Electronics,13718,2,Credit Card,Completed,42,others,Delhi,KA,-12,1641,Yes,27436,,,
+2097,C1097,,,2024-02-05,Water Bottle,Fashion,2694,1,UPI,Pending,30,Female,Kolkata,KA,0,340,Yes,2694,,,
+2098,C1098,2024-06-02,2024-06-02,2024-02-11,Wireless Mouse,Electronics,3249,1,Debit Card,Pending,34,Female,Bangalore,WB,-56,897,No,3249,2024.0,Sunday,June
+2099,C1099,,,2024-03-04,Keyboard,Furniture,646,3,Credit Card,Pending,51,Male,Bangalore,TN,0,911,No,1938,,,
+2100,C1100,2024-06-01,2024-06-01,2024-01-09,Keyboard,Stationery,6518,1,UPI,Completed,37,Female,Unknown,TN,0,1024,No,6518,2024.0,Saturday,June
+2101,C1101,,,2024-01-21,Headphones,Furniture,11478,4,Cash,Completed,30,Male,Chennai,KA,0,758,No,-19624,,,
+2102,C1102,2024-11-02,2024-11-02,2024-02-15,Desk Lamp,Furniture,8506,3,UPI,Pending,53,Female,Mumbai,MH,0,1415,No,25518,2024.0,Saturday,November
+2103,C1103,,,2024-01-27,Pen,Stationery,9704,1,Debit Card,Completed,30,Male,Bangalore,DL,50,300,No,9704,,,
+2104,C1104,,,2024-02-19,Water Bottle,Furniture,10616,1,Cash,Failed,50,Male,Chennai,KA,-12,562,Yes,10616,,,
+2105,C1105,,,2024-01-28,Tablet,Electronics,7500,3,Cash,Completed,30,Female,Unknown,MH,50,210,Yes,22500,,,
+2106,C1106,,,2024-02-01,Notebook,Fashion,3560,4,UPI,Completed,23,Female,Delhi,DL,100,367,No,14240,,,
+2107,C1107,,,2024-01-21,Watch,unknown,11163,4,Cash,Pending,30,others,Mumbai,MH,-12,1513,Yes,-20884,,,
+2108,C1108,,,2024-01-26,Shoes,Home,6306,1,Credit Card,Failed,30,others,Chennai,KA,0,238,Yes,6306,,,
+2109,C1109,2024-11-02,2024-11-02,2024-02-15,T-shirt,Home,968,2,Debit Card,Pending,30,Male,Unknown,TN,0,811,No,1936,2024.0,Saturday,November
+2110,C1110,2024-03-02,,2024-02-10,Headphones,Fashion,10100,3,UPI,Pending,30,Female,Kolkata,MH,50,1691,Yes,30300,2024.0,Saturday,March
+2111,C1111,2024-07-01,2024-07-01,2024-01-12,Desk Lamp,Home,242,4,Debit Card,Failed,30,others,Delhi,MH,0,966,No,968,2024.0,Monday,July
+2112,C1112,,,2024-01-30,Wireless Mouse,Furniture,5932,3,UPI,Failed,29,others,Pune,KA,100,1371,Yes,17796,,,
+2113,C1113,,,2024-02-28,Office Chair,Electronics,6153,3,Debit Card,Pending,30,Male,Kolkata,MH,50,889,Yes,18459,,,
+2114,C1114,2024-01-01,2024-01-01,2024-01-05,Headphones,unknown,3490,4,Cash,Failed,30,Female,Unknown,DL,0,132,Yes,13960,2024.0,Monday,January
+2115,C1115,,,2024-01-27,Headphones,unknown,9192,4,UPI,Pending,52,Male,Pune,WB,-56,623,Yes,-28768,,,
+2116,C1116,,,2024-02-04,Water Bottle,Furniture,11525,2,Debit Card,Pending,46,Male,Kolkata,TS,100,1572,No,23050,,,
+2117,C1117,2024-10-02,2024-10-02,2024-02-15,Wireless Mouse,Electronics,6130,3,Credit Card,Failed,47,others,Mumbai,WB,50,161,No,18390,2024.0,Wednesday,October
+2118,C1118,,,2024-01-24,Desk Lamp,Fashion,4418,2,Debit Card,Failed,31,others,Chennai,TN,0,1024,No,8836,,,
+2119,C1119,,,2024-01-28,Office Chair,Home,1960,3,UPI,Pending,30,Male,Delhi,MH,0,1876,No,5880,,,
+2120,C1120,,,2024-02-22,Water Bottle,Stationery,13157,1,Debit Card,Pending,46,Male,Chennai,TS,0,1024,Yes,13157,,,
+2121,C1121,2024-06-01,2024-06-01,2024-01-09,Office Chair,Electronics,228,1,Credit Card,Failed,30,others,Kolkata,TS,0,1024,Yes,228,2024.0,Saturday,June
+2122,C1122,,,2024-01-27,Laptop Stand,Home,110,2,Cash,Pending,57,Male,Chennai,KA,0,587,Yes,220,,,
+2123,C1123,,,2024-01-22,Keyboard,Electronics,635,4,Credit Card,Pending,34,Male,Mumbai,WB,-56,1962,No,2540,,,
+2124,C1124,,,2024-03-07,Notebook,Stationery,3448,4,Credit Card,Completed,30,Female,Kolkata,MH,-56,1235,Yes,13792,,,
+2125,C1125,,,2024-02-21,Backpack,Stationery,5375,2,Cash,Pending,33,Male,Mumbai,KA,0,376,Yes,10750,,,
+2126,C1126,2024-01-02,2024-01-02,2024-02-07,Office Chair,Home,9275,2,Cash,Failed,34,others,Chennai,KA,-56,534,No,18550,2024.0,Tuesday,January
+2127,C1127,2024-12-01,2024-12-01,2024-01-16,Pen,Stationery,8370,2,Debit Card,Completed,23,Male,Hyderabad,TN,-12,1024,Yes,16740,2024.0,Sunday,December
+2128,C1128,,,2024-01-27,Tablet,Fashion,11410,3,Cash,Completed,30,Male,Unknown,WB,50,1483,No,-31306,,,
+2129,C1129,,,2024-01-21,Desk Lamp,Stationery,76,2,Cash,Pending,30,Male,Delhi,DL,-56,1024,No,152,,,
+2130,C1130,2024-05-02,2024-05-02,2024-02-10,Backpack,Fashion,12522,1,Credit Card,Failed,30,Female,Hyderabad,MH,0,1640,Yes,12522,2024.0,Thursday,May
+2131,C1131,,,2024-03-05,Pen,Home,3275,3,Cash,Completed,32,Female,Delhi,MH,0,628,Yes,9825,,,
+2132,C1132,,,2024-01-27,Watch,Furniture,13970,1,Debit Card,Completed,30,Male,Pune,KA,-56,1024,No,13970,,,
+2133,C1133,,,2024-01-30,Office Chair,Stationery,7531,4,UPI,Completed,30,Female,Hyderabad,TN,-12,1024,Yes,30124,,,
+2134,C1134,,,2024-01-23,Keyboard,Furniture,3694,2,Debit Card,Pending,49,others,Pune,KA,0,567,No,7388,,,
+2135,C1135,2024-08-02,,2024-02-13,Wireless Mouse,Furniture,4371,2,UPI,Failed,30,others,Pune,DL,100,966,No,8742,2024.0,Friday,August
+2136,C1136,,,2024-03-03,Wireless Mouse,Furniture,10363,3,Debit Card,Completed,30,Female,Mumbai,DL,0,1892,Yes,31089,,,
+2137,C1137,2024-12-01,2024-12-01,2024-01-17,Water Bottle,Home,333,1,Debit Card,Completed,19,Male,Kolkata,WB,50,688,No,333,2024.0,Sunday,December
+2138,C1138,2024-05-02,2024-05-02,2024-02-13,Office Chair,Furniture,3722,3,UPI,Completed,39,Female,Chennai,MH,-12,1585,No,11166,2024.0,Thursday,May
+2139,C1139,,,2024-01-31,Office Chair,Electronics,2171,1,Cash,Pending,30,others,Delhi,KA,0,225,Yes,2171,,,
+2140,C1140,2024-12-02,,2024-02-15,Office Chair,Fashion,12766,4,UPI,Completed,30,others,Unknown,TN,-12,415,Yes,-14472,2024.0,Monday,December
+2141,C1141,,,2024-02-28,Headphones,Stationery,4873,1,Credit Card,Failed,19,others,Mumbai,MH,-56,1425,Yes,4873,,,
+2142,C1142,,,2024-03-01,Tablet,Electronics,2933,1,Cash,Failed,30,others,Pune,TN,50,166,No,2933,,,
+2143,C1143,,,2024-02-24,Desk Lamp,Electronics,1788,1,UPI,Pending,30,Female,Delhi,MH,0,1987,Yes,1788,,,
+2144,C1144,,,2024-02-28,Laptop Stand,Fashion,8094,1,Credit Card,Pending,30,Female,Chennai,TS,50,1627,No,8094,,,
+2145,C1145,,,2024-02-24,Tablet,unknown,13443,1,Cash,Pending,26,Female,Chennai,TS,-56,1087,Yes,13443,,,
+2146,C1146,,,2024-02-24,Water Bottle,Stationery,7555,3,Debit Card,Pending,37,Female,Unknown,WB,-12,1449,Yes,22665,,,
+2147,C1147,,,2024-03-03,Watch,Home,14650,1,Cash,Completed,32,Female,Bangalore,TN,-56,204,No,14650,,,
+2148,C1148,,,2024-01-20,Notebook,Fashion,2955,4,Cash,Failed,43,others,Delhi,DL,-56,778,Yes,11820,,,
+2149,C1149,,,2024-02-02,Shoes,Electronics,6531,4,Debit Card,Pending,30,others,Chennai,KA,50,499,Yes,26124,,,
+2150,C1150,2024-02-02,2024-02-02,2024-02-08,T-shirt,unknown,4418,4,Credit Card,Completed,30,Male,Pune,TN,100,637,Yes,17672,2024.0,Friday,February
+2151,C1151,,,2024-02-25,Laptop Stand,Electronics,6044,1,Credit Card,Pending,30,Male,Unknown,MH,-56,1428,No,6044,,,
+2152,C1152,2024-08-01,2024-08-01,2024-01-14,Keyboard,Electronics,7105,4,Cash,Failed,30,others,Delhi,MH,-56,610,No,28420,2024.0,Thursday,August
+2153,C1153,,,2024-01-30,Pen,unknown,7417,1,Cash,Failed,56,Female,Mumbai,KA,100,909,Yes,7417,,,
+2154,C1154,2024-06-01,2024-06-01,2024-01-11,Headphones,Home,9599,3,Cash,Pending,43,Female,Hyderabad,KA,-12,139,Yes,28797,2024.0,Saturday,June
+2155,C1155,,,2024-01-19,Pen,Stationery,4683,1,Cash,Completed,30,Male,Bangalore,TN,-12,1024,Yes,4683,,,
+2156,C1156,2024-03-01,2024-03-01,2024-01-07,Shoes,Furniture,2556,2,Debit Card,Pending,31,Male,Delhi,TN,50,669,Yes,5112,2024.0,Friday,March
+2157,C1157,,,2024-02-05,Desk Lamp,Furniture,4875,4,UPI,Completed,30,Male,Chennai,TS,0,830,No,19500,,,
+2158,C1158,,,2024-01-19,Pen,Fashion,11037,2,Cash,Failed,38,Male,Hyderabad,WB,100,973,No,22074,,,
+2159,C1159,,,2024-02-22,Pen,Fashion,1530,3,Credit Card,Failed,32,Male,Pune,WB,0,1278,No,4590,,,
+2160,C1160,,,2024-01-29,Office Chair,unknown,6323,4,Credit Card,Failed,30,Male,Chennai,WB,-12,1772,No,25292,,,
+2161,C1161,,,2024-02-23,Shoes,unknown,12121,2,UPI,Completed,53,Male,Delhi,KA,0,127,Yes,24242,,,
+2162,C1162,,,2024-01-22,Water Bottle,Furniture,11869,1,Credit Card,Pending,23,Female,Mumbai,TS,0,1265,No,11869,,,
+2163,C1163,2024-05-02,2024-05-02,2024-02-10,Wireless Mouse,Furniture,573,4,Credit Card,Failed,47,Male,Unknown,TN,50,1446,No,2292,2024.0,Thursday,May
+2164,C1164,,,2024-02-27,Keyboard,unknown,1847,4,Debit Card,Completed,44,Male,Mumbai,DL,50,614,Yes,7388,,,
+2165,C1165,2024-12-02,,2024-02-17,Headphones,Home,11382,3,Credit Card,Completed,30,Male,Delhi,TN,100,241,No,-31390,2024.0,Monday,December
+2166,C1166,2024-03-01,2024-03-01,2024-01-11,Wireless Mouse,Stationery,584,1,Cash,Pending,30,Male,Unknown,MH,0,1082,Yes,584,2024.0,Friday,March
+2167,C1167,,,2024-01-24,Laptop Stand,Furniture,6135,1,Cash,Failed,30,Female,Unknown,TN,-12,454,No,6135,,,
+2168,C1168,2024-08-01,2024-08-01,2024-01-11,Tablet,Home,11580,2,Cash,Pending,30,Male,Kolkata,WB,100,1691,Yes,23160,2024.0,Thursday,August
+2169,C1169,,,2024-01-29,Notebook,Stationery,4776,2,Credit Card,Completed,30,Male,Chennai,TN,50,827,Yes,9552,,,
+2170,C1170,2024-12-01,,2024-01-19,Water Bottle,Electronics,10408,2,Credit Card,Failed,30,Male,Kolkata,TN,-12,1024,Yes,20816,2024.0,Sunday,December
+2171,C1171,2024-10-02,2024-10-02,2024-02-15,Office Chair,Stationery,1986,1,Credit Card,Pending,20,others,Delhi,WB,50,1007,No,1986,2024.0,Wednesday,October
+2172,C1172,,,2024-02-05,Headphones,Electronics,6973,3,Debit Card,Completed,30,Female,Mumbai,TN,50,987,No,20919,,,
+2173,C1173,,,2024-01-18,Pen,Furniture,5254,2,UPI,Completed,21,Female,Pune,KA,50,899,Yes,10508,,,
+2174,C1174,2024-05-01,,2024-01-11,Shoes,Furniture,3133,1,UPI,Pending,30,Female,Unknown,TN,-12,915,No,3133,2024.0,Wednesday,May
+2175,C1175,2024-06-01,2024-06-01,2024-01-11,Keyboard,unknown,11580,3,Credit Card,Failed,30,Male,Bangalore,WB,-56,890,Yes,-30796,2024.0,Saturday,June
+2176,C1176,2024-02-01,2024-02-01,2024-01-08,Tablet,Stationery,10925,1,Credit Card,Pending,30,Male,Pune,MH,100,1595,No,10925,2024.0,Thursday,February
+2177,C1177,,,2024-01-25,Backpack,Fashion,4605,1,Cash,Failed,31,Female,Chennai,WB,-12,801,Yes,4605,,,
+2178,C1178,,,2024-03-02,Notebook,Furniture,9095,1,Credit Card,Completed,30,others,Unknown,DL,100,728,No,9095,,,
+2179,C1179,,,2024-01-25,Desk Lamp,Stationery,13490,2,UPI,Failed,30,others,Hyderabad,WB,0,1024,No,26980,,,
+2180,C1180,2024-07-02,2024-07-02,2024-02-15,Backpack,Fashion,13917,2,Debit Card,Failed,27,Male,Bangalore,KA,-12,1448,Yes,27834,2024.0,Tuesday,July
+2181,C1181,,,2024-03-02,Headphones,Electronics,13412,2,Debit Card,Pending,30,Male,Kolkata,TS,0,969,No,26824,,,
+2182,C1182,,,2024-02-28,Pen,Stationery,5417,2,Cash,Completed,30,Female,Unknown,MH,0,106,Yes,10834,,,
+2183,C1183,2024-08-02,2024-08-02,2024-02-13,Desk Lamp,Stationery,13379,4,Credit Card,Completed,30,Male,Bangalore,WB,0,874,Yes,-12020,2024.0,Friday,August
+2184,C1184,,,2024-02-27,Headphones,Fashion,5755,2,Credit Card,Failed,30,Female,Hyderabad,KA,-56,593,No,11510,,,
+2185,C1185,2024-11-02,2024-11-02,2024-02-15,Headphones,Fashion,4988,3,UPI,Completed,30,Female,Hyderabad,TN,-56,106,No,14964,2024.0,Saturday,November
+2186,C1186,,,2024-02-29,Headphones,Electronics,5968,4,Credit Card,Failed,30,others,Unknown,DL,-12,1305,Yes,23872,,,
+2187,C1187,2024-02-02,2024-02-02,2024-02-06,Backpack,Furniture,12867,3,Debit Card,Failed,50,others,Bangalore,MH,0,278,No,-26935,2024.0,Friday,February
+2188,C1188,2024-03-02,2024-03-02,2024-02-10,Watch,Home,13219,1,Cash,Failed,30,others,Mumbai,MH,0,671,No,13219,2024.0,Saturday,March
+2189,C1189,,,2024-01-30,Keyboard,Stationery,358,2,Cash,Failed,30,Female,Chennai,TN,50,485,No,716,,,
+2190,C1190,,,2024-02-24,T-shirt,Electronics,3307,2,Debit Card,Completed,30,Female,Chennai,KA,100,1234,No,6614,,,
+2191,C1191,,,2024-02-19,Wireless Mouse,Electronics,11355,3,Debit Card,Pending,30,others,Unknown,WB,-56,790,Yes,-31471,,,
+2192,C1192,,,2024-02-05,Backpack,Furniture,9544,3,UPI,Completed,33,Male,Bangalore,KA,50,882,No,28632,,,
+2193,C1193,2024-12-01,,2024-01-20,Wireless Mouse,Home,13354,4,UPI,Failed,30,others,Pune,TS,-12,106,No,-12120,2024.0,Sunday,December
+2194,C1194,,,2024-02-21,Backpack,unknown,5583,2,Cash,Completed,30,Male,Hyderabad,MH,0,1412,Yes,11166,,,
+2195,C1195,,,2024-02-04,Shoes,Electronics,2713,3,Debit Card,Pending,30,Male,Hyderabad,DL,100,947,Yes,8139,,,
+2196,C1196,2024-11-01,2024-11-01,2024-01-19,Notebook,Electronics,14870,2,UPI,Failed,30,Female,Delhi,TS,-56,1331,Yes,29740,2024.0,Friday,November
+2197,C1197,2024-06-02,2024-06-02,2024-02-12,Notebook,Fashion,3209,4,Credit Card,Failed,30,others,Unknown,MH,-56,1224,Yes,12836,2024.0,Sunday,June
+2198,C1198,2024-09-02,2024-09-02,2024-02-16,Laptop Stand,Fashion,8570,4,Credit Card,Failed,30,others,Hyderabad,TS,0,1024,No,-31256,2024.0,Monday,September
+2199,C1199,2024-06-02,2024-06-02,2024-02-13,Water Bottle,Stationery,11643,4,UPI,Failed,30,Male,Pune,KA,0,1242,No,-18964,2024.0,Sunday,June
